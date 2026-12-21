@@ -15,6 +15,11 @@ env/
 # which are already committed as individual files.
 results/**/*_figures_tables.zip
 
+# ---- Raw dataset archive ----
+# Full raw landmark dataset (4,236 clips, ~96 MB). The notebooks do not use it:
+# they read the 2,484 de-duplicated clips already committed in data/landmarks/.
+Dataset - Landmarks.zip
+
 # ---- Quick-test runs (QUICK_TEST = True) ----
 results/*quick*/
 results/*QUICK*/

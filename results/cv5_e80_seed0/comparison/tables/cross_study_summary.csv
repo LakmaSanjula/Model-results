@@ -1,0 +1,4 @@
+model,setting,Top-1 accuracy,Top-5 accuracy,Macro F1
+ST-GCN pose-only (previous study),pose only · 121 signs · held-out test · 3 seeds,0.6853377265238879,0.8962108731466228,0.646468221849421
+BiGRU,pose + hands · 83 signs · 5-fold CV,0.9182769726247987,0.9798711755233495,0.9141248666612748
+ST-GCN,pose + hands · 83 signs · 5-fold CV,0.8900966183574879,0.9762479871175523,0.8849790553031662

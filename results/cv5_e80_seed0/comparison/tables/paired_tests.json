@@ -1,0 +1,26 @@
+{
+ "both correct": 2119,
+ "only BiGRU correct": 162,
+ "only ST-GCN correct": 92,
+ "both wrong": 111,
+ "McNemar exact p": 1.328561661411844e-05,
+ "fold accuracies BiGRU": [
+  0.9295774647887324,
+  0.9255533199195171,
+  0.9154929577464789,
+  0.8933601609657947,
+  0.9274193548387096
+ ],
+ "fold accuracies ST-GCN": [
+  0.903420523138833,
+  0.8832997987927566,
+  0.89738430583501,
+  0.8853118712273642,
+  0.8810483870967742
+ ],
+ "paired t-test p (folds)": 0.01740367568598329,
+ "Wilcoxon p (per-sign accuracy)": 0.0010787521597690676,
+ "signs better with BiGRU": 46,
+ "signs better with ST-GCN": 17,
+ "signs tied": 20
+}
