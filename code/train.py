@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Train the sign classifier on extracted landmarks.
+
+  cv     k-fold cross-validation -> per-sign accuracy report (used to prune the vocabulary)
+  final  train one model on all data -> model.pt for the live app
+
+Usage:
+  python train.py cv    --out runs/cv1
+  python train.py final --out runs/final1 --epochs 100
+Runs on CPU or GPU (auto-detected), so it works unchanged on Colab.
+"""
+import argparse
+import collections
+import csv
+import hashlib
+import json
+import os
+import time
+
+import numpy as np
+import torch
+import torch.nn as nn
+
+from features import FEAT_DIM, T, clip_features, fix_length
+
+
+# ---------------------------------------------------------------- data
+def load_dataset(vocab_path, lmk_root, csv_root):
+    vocab = json.load(open(vocab_path))
+    signs, merge = set(vocab["signs"]), vocab.get("merge", {})
+    items = []  # (label, npz path, content hash)
+    for dp, _, fns in os.walk(csv_root):
+        for f in sorted(fns):
+            if not f.endswith(".csv"):
+                continue
+            rel = os.path.relpath(os.path.join(dp, f), csv_root)
+            folder = rel.split(os.sep)[1]
+            label = merge.get(folder, folder)
+            h = hashlib.md5(open(os.path.join(dp, f), "rb").read()).hexdigest()
+            items.append((label, folder, os.path.join(lmk_root, rel[:-4] + ".npz"), h))
+    # identical recordings filed under different output labels are ambiguous -> drop all copies;
+    # identical recordings under the same label -> keep one
+    labels_of = collections.defaultdict(set)
+    for label, _, _, h in items:
+        labels_of[h].add(label)
+    seen, data = set(), []
+    for label, folder, path, h in items:
+        if label not in signs or len(labels_of[h]) > 1 or h in seen:
+            continue
+        seen.add(h)
+        d = np.load(path)
+        data.append((label, d["pose"], d["left_hand"], d["right_hand"]))
+    missing = signs - {d[0] for d in data}
+    if missing:
+        raise SystemExit(f"signs with no data: {sorted(missing)}")
+    return data
+
+
+def augment(pose, left, right, rng):
+    pose, left, right = pose.copy(), left.copy(), right.copy()
+    # same random 2D similarity transform for body and hands (camera distance / tilt / position)
+    ang = np.deg2rad(rng.uniform(-10, 10)); sc = rng.uniform(0.85, 1.15)
+    R = sc * np.array([[np.cos(ang), -np.sin(ang)], [np.sin(ang), np.cos(ang)]])
+    shift = rng.uniform(-0.05, 0.05, 2); c = np.array([0.5, 0.5])
+    for a in (pose, left, right):
+        a[..., :2] = (a[..., :2] - c) @ R.T + c + shift
+    # speed change: resample to 80-120% of original length
+    F = len(pose); n = int(np.clip(round(F * rng.uniform(0.8, 1.2)), 16, 48))
+    src = np.linspace(0, F - 1, n); lo = np.floor(src).astype(int); hi = np.minimum(lo + 1, F - 1)
+    w = (src - lo)[:, None, None]
+    pose, left, right = [a[lo] * (1 - w) + a[hi] * w for a in (pose, left, right)]  # NaN stays NaN
+    # simulate missed hand detections
+    for a in (left, right):
+        a[rng.random(len(a)) < 0.1] = np.nan
+    # small landmark jitter
+    for a in (pose, left, right):
+        a[..., :2] += rng.normal(0, 0.003, a[..., :2].shape)
+    return pose, left, right
+
+
+def make_input(sample, rng=None):
+    _, pose, left, right = sample
+    if rng is not None:
+        pose, left, right = augment(pose, left, right, rng)
+    x = clip_features(pose, left, right)
+    if rng is not None and len(x) > T:
+        s = rng.integers(0, len(x) - T + 1)
+        return x[s:s + T]
+    return fix_length(x)
+
+
+# ---------------------------------------------------------------- model
+class SignGRU(nn.Module):
+    def __init__(self, n_classes, feat_dim=FEAT_DIM, hidden=128):
+        super().__init__()
+        self.norm = nn.LayerNorm(feat_dim)
+        self.inp = nn.Sequential(nn.Linear(feat_dim, hidden), nn.ReLU(), nn.Dropout(0.2))
+        self.gru = nn.GRU(hidden, hidden, 2, batch_first=True, bidirectional=True, dropout=0.3)
+        self.head = nn.Sequential(nn.Dropout(0.4), nn.Linear(4 * hidden, n_classes))
+
+    def forward(self, x):
+        h, _ = self.gru(self.inp(self.norm(x)))          # (B, T, 2*hidden)
+        return self.head(torch.cat([h.mean(1), h.max(1).values], 1))  # mean + max pooling over time
+
+
+def train_model(train, classes, epochs, device, seed, log=None):
+    torch.manual_seed(seed); rng = np.random.default_rng(seed)
+    ci = {c: i for i, c in enumerate(classes)}
+    model = SignGRU(len(classes)).to(device)
+    opt = torch.optim.AdamW(model.parameters(), 2e-3, weight_decay=1e-2)
+    steps = epochs * ((len(train) + 63) // 64)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, 2e-3, total_steps=steps, pct_start=0.1)
+    y_all = np.array([ci[s[0]] for s in train])
+    for ep in range(1, epochs + 1):
+        model.train(); order = rng.permutation(len(train)); tot = 0.0
+        for i in range(0, len(order), 64):
+            b = order[i:i + 64]
+            xb = torch.tensor(np.stack([make_input(train[j], rng) for j in b])).to(device)
+            yb = torch.tensor(y_all[b]).to(device)
+            loss = nn.functional.cross_entropy(model(xb), yb, label_smoothing=0.1)
+            opt.zero_grad(); loss.backward(); opt.step(); sched.step(); tot += loss.item() * len(b)
+        if log and (ep % 20 == 0 or ep == epochs):
+            log(f"    epoch {ep}/{epochs} loss {tot / len(train):.3f}")
+    return model
+
+
+@torch.no_grad()
+def predict(model, samples, device):
+    model.eval()
+    x = torch.tensor(np.stack([make_input(s) for s in samples])).to(device)
+    return torch.softmax(model(x), 1).cpu().numpy()
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("mode", choices=["cv", "final"])
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--vocab", default="vocabulary.json")
+    ap.add_argument("--landmarks", default="Dataset - Landmarks")
+    ap.add_argument("--csv", default="Dataset - MP - CSV", help="only used to detect duplicate recordings")
+    ap.add_argument("--epochs", type=int, default=100)
+    ap.add_argument("--folds", type=int, default=5)
+    ap.add_argument("--seed", type=int, default=0)
+    a = ap.parse_args()
+
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    torch.set_num_threads(os.cpu_count())
+    os.makedirs(a.out, exist_ok=True)
+    logf = open(os.path.join(a.out, "log.txt"), "a")
+
+    def log(m):
+        print(m, flush=True); logf.write(m + "\n"); logf.flush()
+
+    data = load_dataset(a.vocab, a.landmarks, a.csv)
+    classes = sorted({d[0] for d in data})
+    y = np.array([d[0] for d in data])
+    log(f"{a.mode}: {len(classes)} signs, {len(data)} clips, device={device}")
+    t0 = time.time()
+
+    if a.mode == "cv":
+        from sklearn.model_selection import StratifiedKFold
+        P = np.zeros((len(data), len(classes)), np.float32)
+        for k, (tr, va) in enumerate(StratifiedKFold(a.folds, shuffle=True, random_state=a.seed).split(y, y), 1):
+            log(f"fold {k}/{a.folds}  ({(time.time() - t0) / 60:.1f} min elapsed)")
+            m = train_model([data[i] for i in tr], classes, a.epochs, device, a.seed + k, log)
+            P[va] = predict(m, [data[i] for i in va], device)
+            log(f"  fold {k} accuracy {(P[va].argmax(1) == np.searchsorted(classes, y[va])).mean():.3f}")
+        yi = np.searchsorted(classes, y); pred = P.argmax(1)
+        top5 = (np.argsort(-P, 1)[:, :5] == yi[:, None]).any(1).mean()
+        log(f"OVERALL top1 {(pred == yi).mean():.3f}  top5 {top5:.3f}  ({(time.time() - t0) / 60:.1f} min)")
+        rows = []
+        for i, c in enumerate(classes):
+            s = yi == i
+            conf = collections.Counter(classes[j] for j in pred[s] if j != i).most_common(3)
+            rows.append({"sign": c, "clips": int(s.sum()), "accuracy": round(float((pred[s] == i).mean()), 3),
+                         "precision": round(float((yi[pred == i] == i).mean()) if (pred == i).any() else 0.0, 3),
+                         "confused_with": "; ".join(f"{n} ({k})" for n, k in conf)})
+        rows.sort(key=lambda r: r["accuracy"])
+        with open(os.path.join(a.out, "per_sign.csv"), "w", newline="") as f:
+            w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
+        json.dump({"top1": float((pred == yi).mean()), "top5": float(top5), "signs": len(classes),
+                   "clips": len(data), "epochs": a.epochs, "folds": a.folds},
+                  open(os.path.join(a.out, "metrics.json"), "w"), indent=1)
+    else:
+        m = train_model(data, classes, a.epochs, device, a.seed, log)
+        torch.save({"state_dict": m.cpu().state_dict(), "classes": classes, "feat_dim": FEAT_DIM, "T": T},
+                   os.path.join(a.out, "model.pt"))
+        log(f"saved {os.path.join(a.out, 'model.pt')} ({(time.time() - t0) / 60:.1f} min)")
+
+
+if __name__ == "__main__":
+    main()

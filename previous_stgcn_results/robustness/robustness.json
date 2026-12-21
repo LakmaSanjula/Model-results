@@ -1,0 +1,122 @@
+{
+  "checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed42_best.pt",
+  "split": "test",
+  "policy": {
+    "method": "softmax",
+    "threshold": 0.922656238079071,
+    "target_risk": 0.05
+  },
+  "note": "Synthetic perturbations of preprocessed skeletons; not a real unseen-signer test.",
+  "results": [
+    {
+      "condition": "clean",
+      "accuracy": 0.6886326194398682,
+      "top5_accuracy": 0.9044481054365733,
+      "ece": 0.04698821028335485,
+      "auto_accept_rate": 0.2981878088962109,
+      "selective_risk": 0.027624309392265192,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8978583196046128
+    },
+    {
+      "condition": "noise_0.02",
+      "accuracy": 0.6655683690280065,
+      "top5_accuracy": 0.9077429983525536,
+      "ece": 0.05755337687359609,
+      "auto_accept_rate": 0.2504118616144975,
+      "selective_risk": 0.02631578947368421,
+      "meets_target_risk": true,
+      "system_accuracy": 0.9028006589785832
+    },
+    {
+      "condition": "noise_0.05",
+      "accuracy": 0.4052718286655684,
+      "top5_accuracy": 0.6902800658978583,
+      "ece": 0.13317334110644544,
+      "auto_accept_rate": 0.085667215815486,
+      "selective_risk": 0.057692307692307696,
+      "meets_target_risk": false,
+      "system_accuracy": 0.6886326194398682
+    },
+    {
+      "condition": "yaw_15deg",
+      "accuracy": 0.6655683690280065,
+      "top5_accuracy": 0.899505766062603,
+      "ece": 0.07433305113673017,
+      "auto_accept_rate": 0.28171334431630973,
+      "selective_risk": 0.017543859649122806,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8962108731466227
+    },
+    {
+      "condition": "yaw_30deg",
+      "accuracy": 0.6095551894563427,
+      "top5_accuracy": 0.8649093904448105,
+      "ece": 0.06368050973438943,
+      "auto_accept_rate": 0.19110378912685339,
+      "selective_risk": 0.017241379310344827,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8632619439868204
+    },
+    {
+      "condition": "tilt_10deg",
+      "accuracy": 0.6606260296540363,
+      "top5_accuracy": 0.8929159802306426,
+      "ece": 0.05881705786879413,
+      "auto_accept_rate": 0.2751235584843493,
+      "selective_risk": 0.029940119760479042,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8879736408566722
+    },
+    {
+      "condition": "speed_0.75x",
+      "accuracy": 0.6260296540362438,
+      "top5_accuracy": 0.8780889621087314,
+      "ece": 0.059582990736898524,
+      "auto_accept_rate": 0.23887973640856672,
+      "selective_risk": 0.027586206896551724,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8747940691927513
+    },
+    {
+      "condition": "speed_1.33x",
+      "accuracy": 0.6474464579901154,
+      "top5_accuracy": 0.8896210873146623,
+      "ece": 0.045141063372817834,
+      "auto_accept_rate": 0.20757825370675453,
+      "selective_risk": 0.023809523809523808,
+      "meets_target_risk": true,
+      "system_accuracy": 0.886326194398682
+    },
+    {
+      "condition": "fps_drop_25pct",
+      "accuracy": 0.6441515650741351,
+      "top5_accuracy": 0.8797364085667215,
+      "ece": 0.04827816570806738,
+      "auto_accept_rate": 0.26194398682042835,
+      "selective_risk": 0.031446540880503145,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8747940691927513
+    },
+    {
+      "condition": "hand_occlusion_30pct",
+      "accuracy": 0.5469522240527183,
+      "top5_accuracy": 0.8187808896210873,
+      "ece": 0.06665761992212574,
+      "auto_accept_rate": 0.17462932454695224,
+      "selective_risk": 0.02830188679245283,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8138385502471169
+    },
+    {
+      "condition": "offset_0.1",
+      "accuracy": 0.6639209225700164,
+      "top5_accuracy": 0.8929159802306426,
+      "ece": 0.04143617030914375,
+      "auto_accept_rate": 0.2685337726523888,
+      "selective_risk": 0.024539877300613498,
+      "meets_target_risk": true,
+      "system_accuracy": 0.8896210873146623
+    }
+  ]
+}

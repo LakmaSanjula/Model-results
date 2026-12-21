@@ -1,0 +1,6 @@
+final: 83 signs, 2484 clips, device=cpu
+    epoch 20/80 loss 1.020
+    epoch 40/80 loss 0.862
+    epoch 60/80 loss 0.822
+    epoch 80/80 loss 0.818
+saved runs/final_83signs/model.pt (14.1 min)

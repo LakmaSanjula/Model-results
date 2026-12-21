@@ -1,0 +1,84 @@
+sign,clips,accuracy,precision,confused_with
+1. one,20,0.65,0.765,2. two (5); Cry (1); Plane (1)
+Ring,20,0.65,0.812,Cook (3); Help (2); Technology (1)
+Cut,32,0.656,0.778,Ring (2); Day (1); Help (1)
+Book,16,0.688,1.0,Meet (4); Boat (1)
+Purple,29,0.724,0.875,White (3); Cry (2); Red (2)
+Monday,24,0.75,0.9,Cry (2); White (1); Sell (1)
+Time,25,0.76,0.864,Hour (5); Road (1)
+Help,30,0.767,0.885,Crocodile (3); Write (2); Technology (2)
+Fight,26,0.769,0.833,Meet (4); Good (1); Write (1)
+Technology,20,0.8,0.696,Crocodile (1); Cut (1); I (1)
+Sell,26,0.808,0.955,Cook (1); Come (1); You (1)
+Elder bro,25,0.84,1.0,Green (2); Elder sister (2)
+I,39,0.846,0.892,Doctor (1); Today (1); Good (1)
+My,26,0.846,0.957,I (2); See (1); Thank you (1)
+Meet,34,0.853,0.784,Fight (2); 1. one (1); Crocodile (1)
+Drink,41,0.854,0.921,Hello (2); Plane (1); Fever (1)
+Fever,21,0.857,0.857,Cry (1); Yellow (1); Drink (1)
+Want,22,0.864,0.95,Thank you (2); Technology (1)
+2. two,23,0.87,0.8,Hello (1); Fast (1); 1. one (1)
+You,62,0.871,0.931,Tell (1); Today (1); Hello (1)
+Teach,24,0.875,0.913,Fight (2); Walk (1)
+Beautiful,33,0.879,0.967,See (2); Good (1); Son (1)
+Go,34,0.882,0.968,Money (2); Monday (1); Skirt (1)
+Again,26,0.885,0.92,Cut (2); Write (1)
+Write,35,0.886,0.886,Crocodile (1); Want (1); Cut (1)
+Doctor,18,0.889,0.941,Fever (1); Cry (1)
+Black,28,0.893,0.962,Cry (1); Yellow (1); Ceiling fan (1)
+Suit,19,0.895,1.0,Eat (1); Us (1)
+White,48,0.896,0.915,Sleep (1); Eat (1); Technology (1)
+Child,29,0.897,0.897,Day (1); You (1); Clothing (1)
+Wrong,20,0.9,0.947,Fast (1); Beautiful (1)
+Boat,21,0.905,0.905,Time (2)
+Man,53,0.906,0.941,Purple (2); Son (2); Red (1)
+See,32,0.906,0.853,Eat (1); Thank you (1); You (1)
+Cat,22,0.909,0.909,Crocodile (1); Squirrel (1)
+Day,22,0.909,0.87,1. one (1); Cut (1)
+Pocket,22,0.909,1.0,Walk (1); Eat (1)
+Squirrel,23,0.913,0.913,Cat (2)
+Younger bro,23,0.913,0.913,Green (1); Son (1)
+Grand father,26,0.923,1.0,Look (1); Man (1)
+Play,26,0.923,1.0,Camera (1); Again (1)
+Red,26,0.923,0.889,Younger bro (1); Location (1)
+Sleep,26,0.923,0.923,Crocodile (2)
+Son,26,0.923,0.857,Drink (1); Man (1)
+Cry,27,0.926,0.735,Fever (1); Run (1)
+Green,28,0.929,0.867,Younger bro (1); Hello (1)
+Eat,44,0.932,0.891,Ring (1); Thank you (1); Cry (1)
+Plane,30,0.933,0.933,Drink (1); Player (1)
+Yellow,48,0.938,0.938,Eat (1); Monday (1); Man (1)
+Tell,35,0.943,0.892,Look (1); Yellow (1)
+Today,36,0.944,0.944,Hour (1); Black (1)
+Clothing,20,0.95,0.95,House (1)
+Player,20,0.95,0.95,Alright (1)
+Road,20,0.95,0.95,Skirt (1)
+Shirt,20,0.95,0.95,Child (1)
+Fast,21,0.952,0.909,Child (1)
+Paint,21,0.952,1.0,House (1)
+Crocodile,22,0.955,0.7,Technology (1)
+Good,66,0.955,0.955,Cut (1); I (1); You (1)
+Run,26,0.962,0.926,Money (1)
+Look,27,0.963,0.897,Tell (1)
+Mother,28,0.964,1.0,Green (1)
+Hour,35,0.971,0.829,Time (1)
+Money,37,0.973,0.878,Go (1)
+Hello,101,0.99,0.952,Skirt (1)
+Thank you,116,0.991,0.943,Skirt (1)
+Alright,21,1.0,0.955,
+Camera,19,1.0,0.95,
+Ceiling fan,16,1.0,0.941,
+Come,34,1.0,0.971,
+Cook,27,1.0,0.844,
+Elder sister,26,1.0,0.929,
+Elephant,24,1.0,1.0,
+Hat,20,1.0,1.0,
+He,23,1.0,1.0,
+Healthy,21,1.0,1.0,
+House,59,1.0,0.952,
+January,28,1.0,1.0,
+Location,22,1.0,0.957,
+Shop,22,1.0,1.0,
+Skirt,21,1.0,0.84,
+Us,24,1.0,0.96,
+Walk,26,1.0,0.897,

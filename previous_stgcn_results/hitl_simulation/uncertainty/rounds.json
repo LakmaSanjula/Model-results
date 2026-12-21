@@ -1,0 +1,156 @@
+[
+  {
+    "round": 0,
+    "retrained": false,
+    "promoted": null,
+    "active_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed42_best.pt",
+    "test_accuracy": 0.6886326194398682,
+    "test_f1_macro": 0.657217026101121,
+    "test_system_accuracy": 0.8978583196046128,
+    "test_auto_accept_rate": 0.2981878088962109
+  },
+  {
+    "round": 1,
+    "chunk": {
+      "n_samples": 108,
+      "auto_accept_rate": 0.3148148148148148,
+      "auto_accept_accuracy": 0.9705882352941176,
+      "verify_rate": 0.6851851851851851,
+      "n_verified": 65,
+      "model_only_accuracy": 0.6851851851851852,
+      "system_accuracy": 0.9074074074074074
+    },
+    "trigger": "new_verified_count",
+    "memory_size": 65,
+    "retrained": true,
+    "promoted": false,
+    "n_replay": 65,
+    "forgetting_vs_previous": {
+      "mean_drop_all_classes": 0.0,
+      "mean_drop_well_performing": 0.0,
+      "backward_transfer_well_performing": 0.0,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    },
+    "active_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed42_best.pt",
+    "test_accuracy": 0.6886326194398682,
+    "test_f1_macro": 0.657217026101121,
+    "test_system_accuracy": 0.8978583196046128,
+    "test_auto_accept_rate": 0.2981878088962109,
+    "forgetting_vs_base": {
+      "mean_drop_all_classes": 0.0,
+      "mean_drop_well_performing": 0.0,
+      "backward_transfer_well_performing": 0.0,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    }
+  },
+  {
+    "round": 2,
+    "chunk": {
+      "n_samples": 108,
+      "auto_accept_rate": 0.2777777777777778,
+      "auto_accept_accuracy": 1.0,
+      "verify_rate": 0.7222222222222222,
+      "n_verified": 64,
+      "model_only_accuracy": 0.6759259259259259,
+      "system_accuracy": 0.8703703703703703
+    },
+    "trigger": "new_verified_count",
+    "memory_size": 129,
+    "retrained": true,
+    "promoted": true,
+    "n_replay": 128,
+    "forgetting_vs_previous": {
+      "mean_drop_all_classes": 0.018093698133223826,
+      "mean_drop_well_performing": 0.025273895790200136,
+      "backward_transfer_well_performing": -0.01921328972959408,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    },
+    "active_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/results/hitl_simulation/uncertainty/round02_deployed.pt",
+    "test_accuracy": 0.6836902800658978,
+    "test_f1_macro": 0.6523205345999145,
+    "test_system_accuracy": 0.8929159802306426,
+    "test_auto_accept_rate": 0.34761120263591433,
+    "forgetting_vs_base": {
+      "mean_drop_all_classes": 0.018093698133223826,
+      "mean_drop_well_performing": 0.025273895790200136,
+      "backward_transfer_well_performing": -0.01921328972959408,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    }
+  },
+  {
+    "round": 3,
+    "chunk": {
+      "n_samples": 108,
+      "auto_accept_rate": 0.3611111111111111,
+      "auto_accept_accuracy": 0.9487179487179487,
+      "verify_rate": 0.6388888888888888,
+      "n_verified": 60,
+      "model_only_accuracy": 0.6851851851851852,
+      "system_accuracy": 0.8981481481481481
+    },
+    "trigger": "new_verified_count",
+    "memory_size": 189,
+    "retrained": true,
+    "promoted": false,
+    "n_replay": 185,
+    "forgetting_vs_previous": {
+      "mean_drop_all_classes": 0.0,
+      "mean_drop_well_performing": 0.0,
+      "backward_transfer_well_performing": 0.0,
+      "n_well_performing_classes": 45,
+      "well_performing_threshold": 0.8
+    },
+    "active_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/results/hitl_simulation/uncertainty/round02_deployed.pt",
+    "test_accuracy": 0.6836902800658978,
+    "test_f1_macro": 0.6523205345999145,
+    "test_system_accuracy": 0.8929159802306426,
+    "test_auto_accept_rate": 0.34761120263591433,
+    "forgetting_vs_base": {
+      "mean_drop_all_classes": 0.018093698133223826,
+      "mean_drop_well_performing": 0.025273895790200136,
+      "backward_transfer_well_performing": -0.01921328972959408,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    }
+  },
+  {
+    "round": 4,
+    "chunk": {
+      "n_samples": 107,
+      "auto_accept_rate": 0.308411214953271,
+      "auto_accept_accuracy": 0.9696969696969697,
+      "verify_rate": 0.691588785046729,
+      "n_verified": 58,
+      "model_only_accuracy": 0.6074766355140186,
+      "system_accuracy": 0.8411214953271028
+    },
+    "trigger": "new_verified_count",
+    "memory_size": 247,
+    "retrained": true,
+    "promoted": true,
+    "n_replay": 238,
+    "forgetting_vs_previous": {
+      "mean_drop_all_classes": 0.02860094451003542,
+      "mean_drop_well_performing": 0.03931216931216931,
+      "backward_transfer_well_performing": -0.03834598573729009,
+      "n_well_performing_classes": 45,
+      "well_performing_threshold": 0.8
+    },
+    "active_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/results/hitl_simulation/uncertainty/round04_deployed.pt",
+    "test_accuracy": 0.685337726523888,
+    "test_f1_macro": 0.6484595361982636,
+    "test_system_accuracy": 0.8978583196046128,
+    "test_auto_accept_rate": 0.3640856672158155,
+    "forgetting_vs_base": {
+      "mean_drop_all_classes": 0.02984574713823726,
+      "mean_drop_well_performing": 0.04916968599033816,
+      "backward_transfer_well_performing": -0.04727574659639877,
+      "n_well_performing_classes": 48,
+      "well_performing_threshold": 0.8
+    }
+  }
+]

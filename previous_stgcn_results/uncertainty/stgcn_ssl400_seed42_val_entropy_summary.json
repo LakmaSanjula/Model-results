@@ -1,0 +1,19 @@
+{
+  "method_name": "entropy",
+  "score_name": "predictive_entropy",
+  "higher_is_more_confident": false,
+  "num_samples": 303,
+  "accuracy": 0.6765676567656765,
+  "mean_confidence": 0.6799790115639714,
+  "mean_uncertainty": 1.0237957781485032,
+  "mean_inference_time": 0.00206303968647106,
+  "ece": 0.043248314275206486,
+  "brier": 0.4436756694876877,
+  "passes": null,
+  "temperature": null,
+  "mc_score": null,
+  "aurc": 0.11611274804444213,
+  "auroc_misclassification": 0.8424589347934296,
+  "ece_confidence_source": "max_probability",
+  "records_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/uncertainty/stgcn_ssl400_seed42_val_entropy_records.json"
+}

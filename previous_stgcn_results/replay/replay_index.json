@@ -1,0 +1,5037 @@
+{
+  "updated_at": "2026-11-04T08:56:51.553234+00:00",
+  "num_entries": 260,
+  "class_counts": {
+    "1. one": 1,
+    "2. two": 3,
+    "3. three": 2,
+    "4. four": 2,
+    "5. five": 2,
+    "8. eight": 1,
+    "Alright": 1,
+    "Bag": 1,
+    "Beautiful": 4,
+    "Bed": 1,
+    "Black": 4,
+    "Boat": 1,
+    "Bro": 1,
+    "Camera": 2,
+    "Can": 2,
+    "Cat": 2,
+    "Ceiling fan": 2,
+    "Cell phone": 2,
+    "Change": 1,
+    "Child": 3,
+    "Clothing": 2,
+    "Cold": 1,
+    "Come": 5,
+    "Computer": 1,
+    "Cook": 2,
+    "Cough": 2,
+    "Crocodile": 2,
+    "Cry": 3,
+    "Cut": 4,
+    "Day": 3,
+    "Deaf": 3,
+    "Deep": 2,
+    "Doctor": 2,
+    "Drink": 5,
+    "Eat": 4,
+    "Elder bro": 2,
+    "Elder sister": 4,
+    "Elephant": 2,
+    "Equal": 2,
+    "Fast": 1,
+    "Fever": 3,
+    "Fight": 2,
+    "Full": 1,
+    "Give": 1,
+    "Go": 4,
+    "Good": 3,
+    "Grand father": 3,
+    "Green": 3,
+    "Gun": 2,
+    "Hard": 1,
+    "Hat": 2,
+    "Healthy": 2,
+    "Hello": 7,
+    "Help": 4,
+    "Hour": 3,
+    "House": 3,
+    "I": 1,
+    "January": 3,
+    "Key": 2,
+    "Location": 1,
+    "Lock": 2,
+    "Look": 2,
+    "Man": 3,
+    "Meet": 4,
+    "Monday": 2,
+    "Money": 5,
+    "Mother": 3,
+    "Paint": 1,
+    "Play": 3,
+    "Player": 2,
+    "Pocket": 2,
+    "Point": 1,
+    "Purple": 4,
+    "Radio": 1,
+    "Red": 2,
+    "Rich": 2,
+    "Ring": 2,
+    "Road": 2,
+    "Run": 4,
+    "See": 4,
+    "Sell": 2,
+    "Shop": 1,
+    "Sleep": 3,
+    "Son": 3,
+    "Squirrel": 3,
+    "Suit": 1,
+    "Table": 2,
+    "Teach": 2,
+    "Technology": 2,
+    "Telephone": 1,
+    "Tell": 4,
+    "Thank you": 3,
+    "Time": 2,
+    "Today": 2,
+    "Tomorrow": 3,
+    "Us": 3,
+    "Walk": 1,
+    "Want": 2,
+    "Wash": 1,
+    "Wednesday": 3,
+    "White": 5,
+    "Window": 1,
+    "Write": 4,
+    "Yellow": 3,
+    "Yesterday": 2,
+    "You": 6,
+    "Younger bro": 3
+  },
+  "entries": [
+    {
+      "sample_id": "Numbers/1. one/1. one_010",
+      "verified_label": 0,
+      "verified_name": "1. one",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__1. one__1. one_010.npy",
+      "original_prediction": 0,
+      "confidence": 0.38759124279022217,
+      "uncertainty": 1.4499354362487793,
+      "score": 0.38759124279022217,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.324241+00:00",
+      "ingested_at": "2026-11-04T08:55:57.674013+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/2. two/2. two_015",
+      "verified_label": 1,
+      "verified_name": "2. two",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__2. two__2. two_015.npy",
+      "original_prediction": 1,
+      "confidence": 0.578876793384552,
+      "uncertainty": 1.2884413003921509,
+      "score": 0.578876793384552,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.336514+00:00",
+      "ingested_at": "2026-11-04T08:55:57.677092+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/2. two/2. two_019",
+      "verified_label": 1,
+      "verified_name": "2. two",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__2. two__2. two_019.npy",
+      "original_prediction": 1,
+      "confidence": 0.428359717130661,
+      "uncertainty": 1.461403727531433,
+      "score": 0.428359717130661,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.341972+00:00",
+      "ingested_at": "2026-11-04T08:55:57.680064+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/2. two/2. two_016",
+      "verified_label": 1,
+      "verified_name": "2. two",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__2. two__2. two_016.npy",
+      "original_prediction": 2,
+      "confidence": 0.32434576749801636,
+      "uncertainty": 1.4929749965667725,
+      "score": 0.32434576749801636,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.347245+00:00",
+      "ingested_at": "2026-11-04T08:55:57.682951+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/3. three/3. three_010",
+      "verified_label": 2,
+      "verified_name": "3. three",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__3. three__3. three_010.npy",
+      "original_prediction": 4,
+      "confidence": 0.26431578397750854,
+      "uncertainty": 1.9425675868988037,
+      "score": 0.26431578397750854,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.352490+00:00",
+      "ingested_at": "2026-11-04T08:55:57.686174+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/3. three/3. three_011",
+      "verified_label": 2,
+      "verified_name": "3. three",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__3. three__3. three_011.npy",
+      "original_prediction": 4,
+      "confidence": 0.4097834527492523,
+      "uncertainty": 1.60734224319458,
+      "score": 0.4097834527492523,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.357944+00:00",
+      "ingested_at": "2026-11-04T08:55:57.689060+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/4. four/4. four_004",
+      "verified_label": 3,
+      "verified_name": "4. four",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__4. four__4. four_004.npy",
+      "original_prediction": 0,
+      "confidence": 0.3096265494823456,
+      "uncertainty": 1.976775050163269,
+      "score": 0.3096265494823456,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.363245+00:00",
+      "ingested_at": "2026-11-04T08:55:57.691972+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/4. four/4. four_001",
+      "verified_label": 3,
+      "verified_name": "4. four",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__4. four__4. four_001.npy",
+      "original_prediction": 4,
+      "confidence": 0.5137673616409302,
+      "uncertainty": 1.7914862632751465,
+      "score": 0.5137673616409302,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.369087+00:00",
+      "ingested_at": "2026-11-04T08:55:57.694996+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/5. five/5. five_004",
+      "verified_label": 4,
+      "verified_name": "5. five",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__5. five__5. five_004.npy",
+      "original_prediction": 1,
+      "confidence": 0.46400782465934753,
+      "uncertainty": 1.9409475326538086,
+      "score": 0.46400782465934753,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.374401+00:00",
+      "ingested_at": "2026-11-04T08:55:57.697929+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/5. five/5. five_013",
+      "verified_label": 4,
+      "verified_name": "5. five",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__5. five__5. five_013.npy",
+      "original_prediction": 5,
+      "confidence": 0.40096208453178406,
+      "uncertainty": 1.6537435054779053,
+      "score": 0.40096208453178406,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.379524+00:00",
+      "ingested_at": "2026-11-04T08:55:57.700889+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/8. eight/8. eight_010",
+      "verified_label": 5,
+      "verified_name": "8. eight",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__8. eight__8. eight_010.npy",
+      "original_prediction": 3,
+      "confidence": 0.3023800849914551,
+      "uncertainty": 1.6253228187561035,
+      "score": 0.3023800849914551,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.384971+00:00",
+      "ingested_at": "2026-11-04T08:55:57.703873+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Alright/Alright_021",
+      "verified_label": 7,
+      "verified_name": "Alright",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Alright__Alright_021.npy",
+      "original_prediction": 93,
+      "confidence": 0.44029635190963745,
+      "uncertainty": 1.3075597286224365,
+      "score": 0.44029635190963745,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.404776+00:00",
+      "ingested_at": "2026-11-04T08:55:57.707062+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Bag/Bag_004",
+      "verified_label": 8,
+      "verified_name": "Bag",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Bag__Bag_004.npy",
+      "original_prediction": 8,
+      "confidence": 0.865048885345459,
+      "uncertainty": 0.4216061234474182,
+      "score": 0.865048885345459,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.423746+00:00",
+      "ingested_at": "2026-11-04T08:55:57.710362+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Beautiful/Beautiful_020",
+      "verified_label": 9,
+      "verified_name": "Beautiful",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Beautiful__Beautiful_020.npy",
+      "original_prediction": 103,
+      "confidence": 0.3992602825164795,
+      "uncertainty": 1.930772066116333,
+      "score": 0.3992602825164795,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.432147+00:00",
+      "ingested_at": "2026-11-04T08:55:57.713417+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Beautiful/Beautiful_012",
+      "verified_label": 9,
+      "verified_name": "Beautiful",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Beautiful__Beautiful_012.npy",
+      "original_prediction": 9,
+      "confidence": 0.8401476740837097,
+      "uncertainty": 0.8352231979370117,
+      "score": 0.8401476740837097,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.440789+00:00",
+      "ingested_at": "2026-11-04T08:55:57.716205+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Beautiful/Beautiful_006",
+      "verified_label": 9,
+      "verified_name": "Beautiful",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Beautiful__Beautiful_006.npy",
+      "original_prediction": 9,
+      "confidence": 0.8082384467124939,
+      "uncertainty": 0.6888957023620605,
+      "score": 0.8082384467124939,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.446646+00:00",
+      "ingested_at": "2026-11-04T08:55:57.718935+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Beautiful/Beautiful_021",
+      "verified_label": 9,
+      "verified_name": "Beautiful",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Beautiful__Beautiful_021.npy",
+      "original_prediction": 9,
+      "confidence": 0.5301921367645264,
+      "uncertainty": 0.9869564771652222,
+      "score": 0.5301921367645264,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.452980+00:00",
+      "ingested_at": "2026-11-04T08:55:57.721796+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Bed/Bed_009",
+      "verified_label": 10,
+      "verified_name": "Bed",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Bed__Bed_009.npy",
+      "original_prediction": 10,
+      "confidence": 0.6661983132362366,
+      "uncertainty": 0.829443097114563,
+      "score": 0.6661983132362366,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.458849+00:00",
+      "ingested_at": "2026-11-04T08:55:57.724417+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Black/Black_027",
+      "verified_label": 11,
+      "verified_name": "Black",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Black__Black_027.npy",
+      "original_prediction": 11,
+      "confidence": 0.8179851770401001,
+      "uncertainty": 0.8812494277954102,
+      "score": 0.8179851770401001,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.467826+00:00",
+      "ingested_at": "2026-11-04T08:55:57.727289+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Black/Black_018",
+      "verified_label": 11,
+      "verified_name": "Black",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Black__Black_018.npy",
+      "original_prediction": 11,
+      "confidence": 0.7548701763153076,
+      "uncertainty": 0.9193505644798279,
+      "score": 0.7548701763153076,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.473243+00:00",
+      "ingested_at": "2026-11-04T08:55:57.730508+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Black/Black_001",
+      "verified_label": 11,
+      "verified_name": "Black",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Black__Black_001.npy",
+      "original_prediction": 72,
+      "confidence": 0.5533344745635986,
+      "uncertainty": 1.376915693283081,
+      "score": 0.5533344745635986,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:07.478723+00:00",
+      "ingested_at": "2026-11-04T08:55:57.733668+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Black/Black_025",
+      "verified_label": 11,
+      "verified_name": "Black",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Black__Black_025.npy",
+      "original_prediction": 11,
+      "confidence": 0.7956011295318604,
+      "uncertainty": 0.897638201713562,
+      "score": 0.7956011295318604,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.447392+00:00",
+      "ingested_at": "2026-11-04T08:55:57.736585+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Vehicles/Boat/Boat_001",
+      "verified_label": 12,
+      "verified_name": "Boat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Vehicles__Boat__Boat_001.npy",
+      "original_prediction": 12,
+      "confidence": 0.7583470940589905,
+      "uncertainty": 1.1090729236602783,
+      "score": 0.7583470940589905,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.471863+00:00",
+      "ingested_at": "2026-11-04T08:55:57.739538+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Bro/Bro_004",
+      "verified_label": 14,
+      "verified_name": "Bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Bro__Bro_004.npy",
+      "original_prediction": 14,
+      "confidence": 0.8800016641616821,
+      "uncertainty": 0.3708156645298004,
+      "score": 0.8800016641616821,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.483507+00:00",
+      "ingested_at": "2026-11-04T08:55:57.742269+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Camera/Camera_009",
+      "verified_label": 15,
+      "verified_name": "Camera",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Camera__Camera_009.npy",
+      "original_prediction": 15,
+      "confidence": 0.637313723564148,
+      "uncertainty": 1.1761332750320435,
+      "score": 0.637313723564148,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.491908+00:00",
+      "ingested_at": "2026-11-04T08:55:57.745022+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Camera/Camera_007",
+      "verified_label": 15,
+      "verified_name": "Camera",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Camera__Camera_007.npy",
+      "original_prediction": 15,
+      "confidence": 0.9176250696182251,
+      "uncertainty": 0.43883776664733887,
+      "score": 0.9176250696182251,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.497005+00:00",
+      "ingested_at": "2026-11-04T08:55:57.747603+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adverb/Can/Can_010",
+      "verified_label": 16,
+      "verified_name": "Can",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adverb__Can__Can_010.npy",
+      "original_prediction": 4,
+      "confidence": 0.34777477383613586,
+      "uncertainty": 2.080890655517578,
+      "score": 0.34777477383613586,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.502303+00:00",
+      "ingested_at": "2026-11-04T08:55:57.750330+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adverb/Can/Can_011",
+      "verified_label": 16,
+      "verified_name": "Can",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adverb__Can__Can_011.npy",
+      "original_prediction": 16,
+      "confidence": 0.40683433413505554,
+      "uncertainty": 1.8121118545532227,
+      "score": 0.40683433413505554,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.508987+00:00",
+      "ingested_at": "2026-11-04T08:55:57.753256+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Cat/Cat_004",
+      "verified_label": 17,
+      "verified_name": "Cat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Cat__Cat_004.npy",
+      "original_prediction": 115,
+      "confidence": 0.7852338552474976,
+      "uncertainty": 0.9530102014541626,
+      "score": 0.7852338552474976,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.519803+00:00",
+      "ingested_at": "2026-11-04T08:55:57.756147+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Cat/Cat_009",
+      "verified_label": 17,
+      "verified_name": "Cat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Cat__Cat_009.npy",
+      "original_prediction": 30,
+      "confidence": 0.3638453185558319,
+      "uncertainty": 1.632893443107605,
+      "score": 0.3638453185558319,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.527884+00:00",
+      "ingested_at": "2026-11-04T08:55:57.759050+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Ceiling fan/Ceiling fan_012",
+      "verified_label": 18,
+      "verified_name": "Ceiling fan",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Ceiling fan__Ceiling fan_012.npy",
+      "original_prediction": 18,
+      "confidence": 0.7866970896720886,
+      "uncertainty": 0.6423443555831909,
+      "score": 0.7866970896720886,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.534458+00:00",
+      "ingested_at": "2026-11-04T08:55:57.762095+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Ceiling fan/Ceiling fan_003",
+      "verified_label": 18,
+      "verified_name": "Ceiling fan",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Ceiling fan__Ceiling fan_003.npy",
+      "original_prediction": 18,
+      "confidence": 0.8842475414276123,
+      "uncertainty": 0.46548113226890564,
+      "score": 0.8842475414276123,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.540649+00:00",
+      "ingested_at": "2026-11-04T08:55:57.764890+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Cell phone/Cell phone_011",
+      "verified_label": 19,
+      "verified_name": "Cell phone",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Cell phone__Cell phone_011.npy",
+      "original_prediction": 19,
+      "confidence": 0.8287508487701416,
+      "uncertainty": 0.6904692649841309,
+      "score": 0.8287508487701416,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.547079+00:00",
+      "ingested_at": "2026-11-04T08:55:57.767517+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Cell phone/Cell phone_004",
+      "verified_label": 19,
+      "verified_name": "Cell phone",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Cell phone__Cell phone_004.npy",
+      "original_prediction": 19,
+      "confidence": 0.7123075127601624,
+      "uncertainty": 1.0063159465789795,
+      "score": 0.7123075127601624,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.553601+00:00",
+      "ingested_at": "2026-11-04T08:55:57.770384+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Change/Change_009",
+      "verified_label": 20,
+      "verified_name": "Change",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Change__Change_009.npy",
+      "original_prediction": 110,
+      "confidence": 0.5756379961967468,
+      "uncertainty": 1.719280481338501,
+      "score": 0.5756379961967468,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.573344+00:00",
+      "ingested_at": "2026-11-04T08:55:57.773147+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Child/Child_015",
+      "verified_label": 21,
+      "verified_name": "Child",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Child__Child_015.npy",
+      "original_prediction": 21,
+      "confidence": 0.8322836756706238,
+      "uncertainty": 0.8540796041488647,
+      "score": 0.8322836756706238,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.578453+00:00",
+      "ingested_at": "2026-11-04T08:55:57.776106+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Child/Child_014",
+      "verified_label": 21,
+      "verified_name": "Child",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Child__Child_014.npy",
+      "original_prediction": 21,
+      "confidence": 0.8515147566795349,
+      "uncertainty": 0.7792767286300659,
+      "score": 0.8515147566795349,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.586940+00:00",
+      "ingested_at": "2026-11-04T08:55:57.779115+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Child/Child_008",
+      "verified_label": 21,
+      "verified_name": "Child",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Child__Child_008.npy",
+      "original_prediction": 21,
+      "confidence": 0.359308660030365,
+      "uncertainty": 1.8519684076309204,
+      "score": 0.359308660030365,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.592181+00:00",
+      "ingested_at": "2026-11-04T08:55:57.782032+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Clothing/Clothing_009",
+      "verified_label": 22,
+      "verified_name": "Clothing",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Clothing__Clothing_009.npy",
+      "original_prediction": 22,
+      "confidence": 0.879568338394165,
+      "uncertainty": 0.5777291655540466,
+      "score": 0.879568338394165,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.600152+00:00",
+      "ingested_at": "2026-11-04T08:55:57.784971+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Clothing/Clothing_007",
+      "verified_label": 22,
+      "verified_name": "Clothing",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Clothing__Clothing_007.npy",
+      "original_prediction": 22,
+      "confidence": 0.7485429048538208,
+      "uncertainty": 0.8440752029418945,
+      "score": 0.7485429048538208,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.605917+00:00",
+      "ingested_at": "2026-11-04T08:55:57.787917+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Cold/Cold_006",
+      "verified_label": 23,
+      "verified_name": "Cold",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Cold__Cold_006.npy",
+      "original_prediction": 23,
+      "confidence": 0.4656314253807068,
+      "uncertainty": 1.5107736587524414,
+      "score": 0.4656314253807068,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.614697+00:00",
+      "ingested_at": "2026-11-04T08:55:57.790887+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Come/Come_004",
+      "verified_label": 24,
+      "verified_name": "Come",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Come__Come_004.npy",
+      "original_prediction": 24,
+      "confidence": 0.6982526779174805,
+      "uncertainty": 0.9892624616622925,
+      "score": 0.6982526779174805,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.619638+00:00",
+      "ingested_at": "2026-11-04T08:55:57.793759+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Come/Come_007",
+      "verified_label": 24,
+      "verified_name": "Come",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Come__Come_007.npy",
+      "original_prediction": 9,
+      "confidence": 0.18905414640903473,
+      "uncertainty": 2.2544074058532715,
+      "score": 0.18905414640903473,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:19.625010+00:00",
+      "ingested_at": "2026-11-04T08:55:57.796536+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Come/Come_029",
+      "verified_label": 24,
+      "verified_name": "Come",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Come__Come_029.npy",
+      "original_prediction": 77,
+      "confidence": 0.4083108603954315,
+      "uncertainty": 2.0639381408691406,
+      "score": 0.4083108603954315,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:30.997023+00:00",
+      "ingested_at": "2026-11-04T08:55:57.799226+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Come/Come_024",
+      "verified_label": 24,
+      "verified_name": "Come",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Come__Come_024.npy",
+      "original_prediction": 24,
+      "confidence": 0.4280765950679779,
+      "uncertainty": 2.0865397453308105,
+      "score": 0.4280765950679779,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.025725+00:00",
+      "ingested_at": "2026-11-04T08:55:57.802083+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Come/Come_012",
+      "verified_label": 24,
+      "verified_name": "Come",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Come__Come_012.npy",
+      "original_prediction": 106,
+      "confidence": 0.4336567223072052,
+      "uncertainty": 1.777296781539917,
+      "score": 0.4336567223072052,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.034244+00:00",
+      "ingested_at": "2026-11-04T08:55:57.804692+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Nouns/Computer/Computer_012",
+      "verified_label": 25,
+      "verified_name": "Computer",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Computer__Computer_012.npy",
+      "original_prediction": 25,
+      "confidence": 0.9084240198135376,
+      "uncertainty": 0.47396376729011536,
+      "score": 0.9084240198135376,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.041622+00:00",
+      "ingested_at": "2026-11-04T08:55:57.807582+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cook/Cook_010",
+      "verified_label": 26,
+      "verified_name": "Cook",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cook__Cook_010.npy",
+      "original_prediction": 26,
+      "confidence": 0.40629300475120544,
+      "uncertainty": 1.4251511096954346,
+      "score": 0.40629300475120544,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.050424+00:00",
+      "ingested_at": "2026-11-04T08:55:57.810412+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cook/Cook_012",
+      "verified_label": 26,
+      "verified_name": "Cook",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cook__Cook_012.npy",
+      "original_prediction": 26,
+      "confidence": 0.7336970567703247,
+      "uncertainty": 0.8640943765640259,
+      "score": 0.7336970567703247,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.056952+00:00",
+      "ingested_at": "2026-11-04T08:55:57.813107+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cough/Cough_018",
+      "verified_label": 27,
+      "verified_name": "Cough",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cough__Cough_018.npy",
+      "original_prediction": 27,
+      "confidence": 0.2602098286151886,
+      "uncertainty": 2.18315052986145,
+      "score": 0.2602098286151886,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.068069+00:00",
+      "ingested_at": "2026-11-04T08:55:57.816193+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cough/Cough_016",
+      "verified_label": 27,
+      "verified_name": "Cough",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cough__Cough_016.npy",
+      "original_prediction": 70,
+      "confidence": 0.3796018958091736,
+      "uncertainty": 1.8105748891830444,
+      "score": 0.3796018958091736,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.073492+00:00",
+      "ingested_at": "2026-11-04T08:55:57.818951+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Crocodile/Crocodile_019",
+      "verified_label": 28,
+      "verified_name": "Crocodile",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Crocodile__Crocodile_019.npy",
+      "original_prediction": 28,
+      "confidence": 0.4655693471431732,
+      "uncertainty": 1.0627843141555786,
+      "score": 0.4655693471431732,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.081943+00:00",
+      "ingested_at": "2026-11-04T08:55:57.821874+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Crocodile/Crocodile_022",
+      "verified_label": 28,
+      "verified_name": "Crocodile",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Crocodile__Crocodile_022.npy",
+      "original_prediction": 45,
+      "confidence": 0.7883352041244507,
+      "uncertainty": 0.7657264471054077,
+      "score": 0.7883352041244507,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.090507+00:00",
+      "ingested_at": "2026-11-04T08:55:57.824592+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cry/Cry_007",
+      "verified_label": 29,
+      "verified_name": "Cry",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cry__Cry_007.npy",
+      "original_prediction": 29,
+      "confidence": 0.4736539125442505,
+      "uncertainty": 1.4441454410552979,
+      "score": 0.4736539125442505,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.099339+00:00",
+      "ingested_at": "2026-11-04T08:55:57.827380+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cry/Cry_009",
+      "verified_label": 29,
+      "verified_name": "Cry",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cry__Cry_009.npy",
+      "original_prediction": 90,
+      "confidence": 0.3947516083717346,
+      "uncertainty": 1.9257633686065674,
+      "score": 0.3947516083717346,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.104614+00:00",
+      "ingested_at": "2026-11-04T08:55:57.830190+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cry/Cry_026",
+      "verified_label": 29,
+      "verified_name": "Cry",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cry__Cry_026.npy",
+      "original_prediction": 16,
+      "confidence": 0.4868939518928528,
+      "uncertainty": 1.556072473526001,
+      "score": 0.4868939518928528,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.110103+00:00",
+      "ingested_at": "2026-11-04T08:55:57.833157+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cut/Cut_013",
+      "verified_label": 30,
+      "verified_name": "Cut",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cut__Cut_013.npy",
+      "original_prediction": 30,
+      "confidence": 0.8529984951019287,
+      "uncertainty": 0.6300498247146606,
+      "score": 0.8529984951019287,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.126909+00:00",
+      "ingested_at": "2026-11-04T08:55:57.838206+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cut/Cut_012",
+      "verified_label": 30,
+      "verified_name": "Cut",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cut__Cut_012.npy",
+      "original_prediction": 30,
+      "confidence": 0.8484067916870117,
+      "uncertainty": 0.6963164806365967,
+      "score": 0.8484067916870117,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.135288+00:00",
+      "ingested_at": "2026-11-04T08:55:57.841184+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cut/Cut_005",
+      "verified_label": 30,
+      "verified_name": "Cut",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cut__Cut_005.npy",
+      "original_prediction": 30,
+      "confidence": 0.5850071310997009,
+      "uncertainty": 1.5824425220489502,
+      "score": 0.5850071310997009,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.140944+00:00",
+      "ingested_at": "2026-11-04T08:55:57.843942+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Cut/Cut_023",
+      "verified_label": 30,
+      "verified_name": "Cut",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Cut__Cut_023.npy",
+      "original_prediction": 30,
+      "confidence": 0.9022618532180786,
+      "uncertainty": 0.4989195764064789,
+      "score": 0.9022618532180786,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.147006+00:00",
+      "ingested_at": "2026-11-04T08:55:57.847252+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Day/Day_009",
+      "verified_label": 31,
+      "verified_name": "Day",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Day__Day_009.npy",
+      "original_prediction": 31,
+      "confidence": 0.39866676926612854,
+      "uncertainty": 1.909024715423584,
+      "score": 0.39866676926612854,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.152226+00:00",
+      "ingested_at": "2026-11-04T08:55:57.850067+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Day/Day_012",
+      "verified_label": 31,
+      "verified_name": "Day",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Day__Day_012.npy",
+      "original_prediction": 31,
+      "confidence": 0.7031795978546143,
+      "uncertainty": 0.9186185002326965,
+      "score": 0.7031795978546143,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.157678+00:00",
+      "ingested_at": "2026-11-04T08:55:57.852900+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Day/Day_003",
+      "verified_label": 31,
+      "verified_name": "Day",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Day__Day_003.npy",
+      "original_prediction": 31,
+      "confidence": 0.7174746990203857,
+      "uncertainty": 1.1318159103393555,
+      "score": 0.7174746990203857,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.162917+00:00",
+      "ingested_at": "2026-11-04T08:55:57.855963+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Deaf/Deaf_009",
+      "verified_label": 32,
+      "verified_name": "Deaf",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Deaf__Deaf_009.npy",
+      "original_prediction": 32,
+      "confidence": 0.53642737865448,
+      "uncertainty": 1.5449943542480469,
+      "score": 0.53642737865448,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.168210+00:00",
+      "ingested_at": "2026-11-04T08:55:57.858699+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Deaf/Deaf_002",
+      "verified_label": 32,
+      "verified_name": "Deaf",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Deaf__Deaf_002.npy",
+      "original_prediction": 32,
+      "confidence": 0.5527125000953674,
+      "uncertainty": 1.7416688203811646,
+      "score": 0.5527125000953674,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.173331+00:00",
+      "ingested_at": "2026-11-04T08:55:57.861541+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Deaf/Deaf_019",
+      "verified_label": 32,
+      "verified_name": "Deaf",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Deaf__Deaf_019.npy",
+      "original_prediction": 32,
+      "confidence": 0.874360978603363,
+      "uncertainty": 0.6529702544212341,
+      "score": 0.874360978603363,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.178732+00:00",
+      "ingested_at": "2026-11-04T08:55:57.864350+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Deep/Deep_008",
+      "verified_label": 33,
+      "verified_name": "Deep",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Deep__Deep_008.npy",
+      "original_prediction": 33,
+      "confidence": 0.3928823471069336,
+      "uncertainty": 1.6284164190292358,
+      "score": 0.3928823471069336,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.183987+00:00",
+      "ingested_at": "2026-11-04T08:55:57.867182+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Deep/Deep_003",
+      "verified_label": 33,
+      "verified_name": "Deep",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Deep__Deep_003.npy",
+      "original_prediction": 97,
+      "confidence": 0.6173823475837708,
+      "uncertainty": 0.7587321996688843,
+      "score": 0.6173823475837708,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:31.190272+00:00",
+      "ingested_at": "2026-11-04T08:55:57.869989+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Doctor/Doctor_008",
+      "verified_label": 35,
+      "verified_name": "Doctor",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Doctor__Doctor_008.npy",
+      "original_prediction": 73,
+      "confidence": 0.39970457553863525,
+      "uncertainty": 1.5986897945404053,
+      "score": 0.39970457553863525,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.374332+00:00",
+      "ingested_at": "2026-11-04T08:55:57.872700+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Doctor/Doctor_004",
+      "verified_label": 35,
+      "verified_name": "Doctor",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Doctor__Doctor_004.npy",
+      "original_prediction": 70,
+      "confidence": 0.7262203693389893,
+      "uncertainty": 1.0283077955245972,
+      "score": 0.7262203693389893,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.380487+00:00",
+      "ingested_at": "2026-11-04T08:55:57.875372+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Drink/Drink_029",
+      "verified_label": 36,
+      "verified_name": "Drink",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Drink__Drink_029.npy",
+      "original_prediction": 36,
+      "confidence": 0.9061190485954285,
+      "uncertainty": 0.464175820350647,
+      "score": 0.9061190485954285,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.385982+00:00",
+      "ingested_at": "2026-11-04T08:55:57.878250+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Drink/Drink_014",
+      "verified_label": 36,
+      "verified_name": "Drink",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Drink__Drink_014.npy",
+      "original_prediction": 68,
+      "confidence": 0.6545181274414062,
+      "uncertainty": 1.235529899597168,
+      "score": 0.6545181274414062,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.391386+00:00",
+      "ingested_at": "2026-11-04T08:55:57.881035+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Drink/Drink_017",
+      "verified_label": 36,
+      "verified_name": "Drink",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Drink__Drink_017.npy",
+      "original_prediction": 36,
+      "confidence": 0.5094069242477417,
+      "uncertainty": 2.0917930603027344,
+      "score": 0.5094069242477417,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.396637+00:00",
+      "ingested_at": "2026-11-04T08:55:57.883613+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Verbs/Drink/Drink_015",
+      "verified_label": 36,
+      "verified_name": "Drink",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Drink__Drink_015.npy",
+      "original_prediction": 68,
+      "confidence": 0.7669080495834351,
+      "uncertainty": 0.7608137130737305,
+      "score": 0.7669080495834351,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.405142+00:00",
+      "ingested_at": "2026-11-04T08:55:57.886793+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Drink/Drink_018",
+      "verified_label": 36,
+      "verified_name": "Drink",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Drink__Drink_018.npy",
+      "original_prediction": 36,
+      "confidence": 0.3717746138572693,
+      "uncertainty": 1.9874402284622192,
+      "score": 0.3717746138572693,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.411605+00:00",
+      "ingested_at": "2026-11-04T08:55:57.889532+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Eat/Eat_024",
+      "verified_label": 37,
+      "verified_name": "Eat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Eat__Eat_024.npy",
+      "original_prediction": 70,
+      "confidence": 0.8079543113708496,
+      "uncertainty": 0.7977496981620789,
+      "score": 0.8079543113708496,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.421547+00:00",
+      "ingested_at": "2026-11-04T08:55:57.892614+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Eat/Eat_010",
+      "verified_label": 37,
+      "verified_name": "Eat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Eat__Eat_010.npy",
+      "original_prediction": 37,
+      "confidence": 0.904952883720398,
+      "uncertainty": 0.4760112762451172,
+      "score": 0.904952883720398,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.427495+00:00",
+      "ingested_at": "2026-11-04T08:55:57.895562+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Eat/Eat_025",
+      "verified_label": 37,
+      "verified_name": "Eat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Eat__Eat_025.npy",
+      "original_prediction": 113,
+      "confidence": 0.43536800146102905,
+      "uncertainty": 2.019770622253418,
+      "score": 0.43536800146102905,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.435944+00:00",
+      "ingested_at": "2026-11-04T08:55:57.898382+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Eat/Eat_015",
+      "verified_label": 37,
+      "verified_name": "Eat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Eat__Eat_015.npy",
+      "original_prediction": 37,
+      "confidence": 0.27983736991882324,
+      "uncertainty": 2.0228030681610107,
+      "score": 0.27983736991882324,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.441318+00:00",
+      "ingested_at": "2026-11-04T08:55:57.901266+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder bro/Elder bro_001",
+      "verified_label": 38,
+      "verified_name": "Elder bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder bro__Elder bro_001.npy",
+      "original_prediction": 36,
+      "confidence": 0.4392754137516022,
+      "uncertainty": 1.8130764961242676,
+      "score": 0.4392754137516022,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.447096+00:00",
+      "ingested_at": "2026-11-04T08:55:57.904063+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder bro/Elder bro_021",
+      "verified_label": 38,
+      "verified_name": "Elder bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder bro__Elder bro_021.npy",
+      "original_prediction": 39,
+      "confidence": 0.3643057644367218,
+      "uncertainty": 1.3395940065383911,
+      "score": 0.3643057644367218,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.464513+00:00",
+      "ingested_at": "2026-11-04T08:55:57.906996+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder sister/Elder sister_007",
+      "verified_label": 39,
+      "verified_name": "Elder sister",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder sister__Elder sister_007.npy",
+      "original_prediction": 39,
+      "confidence": 0.8603637218475342,
+      "uncertainty": 0.6279789209365845,
+      "score": 0.8603637218475342,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.476249+00:00",
+      "ingested_at": "2026-11-04T08:55:57.910884+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder sister/Elder sister_015",
+      "verified_label": 39,
+      "verified_name": "Elder sister",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder sister__Elder sister_015.npy",
+      "original_prediction": 39,
+      "confidence": 0.5766347050666809,
+      "uncertainty": 1.2437244653701782,
+      "score": 0.5766347050666809,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.481941+00:00",
+      "ingested_at": "2026-11-04T08:55:57.913521+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder sister/Elder sister_016",
+      "verified_label": 39,
+      "verified_name": "Elder sister",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder sister__Elder sister_016.npy",
+      "original_prediction": 39,
+      "confidence": 0.751396894454956,
+      "uncertainty": 0.8451417684555054,
+      "score": 0.751396894454956,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.487447+00:00",
+      "ingested_at": "2026-11-04T08:55:57.916600+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Elder sister/Elder sister_017",
+      "verified_label": 39,
+      "verified_name": "Elder sister",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Elder sister__Elder sister_017.npy",
+      "original_prediction": 39,
+      "confidence": 0.7471568584442139,
+      "uncertainty": 0.9414927959442139,
+      "score": 0.7471568584442139,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.492880+00:00",
+      "ingested_at": "2026-11-04T08:55:57.919403+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Elephant/Elephant_023",
+      "verified_label": 40,
+      "verified_name": "Elephant",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Elephant__Elephant_023.npy",
+      "original_prediction": 40,
+      "confidence": 0.5476589202880859,
+      "uncertainty": 1.2219440937042236,
+      "score": 0.5476589202880859,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.498212+00:00",
+      "ingested_at": "2026-11-04T08:55:57.922264+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Elephant/Elephant_003",
+      "verified_label": 40,
+      "verified_name": "Elephant",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Elephant__Elephant_003.npy",
+      "original_prediction": 100,
+      "confidence": 0.6496957540512085,
+      "uncertainty": 1.4696909189224243,
+      "score": 0.6496957540512085,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.503989+00:00",
+      "ingested_at": "2026-11-04T08:55:57.925070+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/Equal/Equal_003",
+      "verified_label": 41,
+      "verified_name": "Equal",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__Equal__Equal_003.npy",
+      "original_prediction": 41,
+      "confidence": 0.5238199234008789,
+      "uncertainty": 0.7824921607971191,
+      "score": 0.5238199234008789,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.512673+00:00",
+      "ingested_at": "2026-11-04T08:55:57.928336+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Numbers/Equal/Equal_012",
+      "verified_label": 41,
+      "verified_name": "Equal",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Numbers__Equal__Equal_012.npy",
+      "original_prediction": 41,
+      "confidence": 0.8615589737892151,
+      "uncertainty": 0.5114233493804932,
+      "score": 0.8615589737892151,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.522328+00:00",
+      "ingested_at": "2026-11-04T08:55:57.931332+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Fast/Fast_006",
+      "verified_label": 42,
+      "verified_name": "Fast",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Fast__Fast_006.npy",
+      "original_prediction": 71,
+      "confidence": 0.2841431796550751,
+      "uncertainty": 1.8435642719268799,
+      "score": 0.2841431796550751,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:42.533757+00:00",
+      "ingested_at": "2026-11-04T08:55:57.934533+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Fever/Fever_006",
+      "verified_label": 44,
+      "verified_name": "Fever",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Fever__Fever_006.npy",
+      "original_prediction": 83,
+      "confidence": 0.6320033073425293,
+      "uncertainty": 1.4563769102096558,
+      "score": 0.6320033073425293,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.555807+00:00",
+      "ingested_at": "2026-11-04T08:55:57.937449+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Fever/Fever_019",
+      "verified_label": 44,
+      "verified_name": "Fever",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Fever__Fever_019.npy",
+      "original_prediction": 70,
+      "confidence": 0.5425496101379395,
+      "uncertainty": 1.4432990550994873,
+      "score": 0.5425496101379395,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.562394+00:00",
+      "ingested_at": "2026-11-04T08:55:57.940233+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Fever/Fever_021",
+      "verified_label": 44,
+      "verified_name": "Fever",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Fever__Fever_021.npy",
+      "original_prediction": 83,
+      "confidence": 0.3583035171031952,
+      "uncertainty": 1.780831217765808,
+      "score": 0.3583035171031952,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.567751+00:00",
+      "ingested_at": "2026-11-04T08:55:57.943017+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Fight/Fight_017",
+      "verified_label": 45,
+      "verified_name": "Fight",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Fight__Fight_017.npy",
+      "original_prediction": 45,
+      "confidence": 0.46420079469680786,
+      "uncertainty": 1.3512988090515137,
+      "score": 0.46420079469680786,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.576295+00:00",
+      "ingested_at": "2026-11-04T08:55:57.945869+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Fight/Fight_006",
+      "verified_label": 45,
+      "verified_name": "Fight",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Fight__Fight_006.npy",
+      "original_prediction": 45,
+      "confidence": 0.7561805248260498,
+      "uncertainty": 1.0097991228103638,
+      "score": 0.7561805248260498,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.584633+00:00",
+      "ingested_at": "2026-11-04T08:55:57.948553+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Full/Full_001",
+      "verified_label": 46,
+      "verified_name": "Full",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Full__Full_001.npy",
+      "original_prediction": 17,
+      "confidence": 0.4292595386505127,
+      "uncertainty": 1.9056601524353027,
+      "score": 0.4292595386505127,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.590012+00:00",
+      "ingested_at": "2026-11-04T08:55:57.951403+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Give/Give_010",
+      "verified_label": 47,
+      "verified_name": "Give",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Give__Give_010.npy",
+      "original_prediction": 47,
+      "confidence": 0.6227315664291382,
+      "uncertainty": 1.7558519840240479,
+      "score": 0.6227315664291382,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.600955+00:00",
+      "ingested_at": "2026-11-04T08:55:57.954129+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Go/Go_019",
+      "verified_label": 48,
+      "verified_name": "Go",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Go__Go_019.npy",
+      "original_prediction": 48,
+      "confidence": 0.918844997882843,
+      "uncertainty": 0.4334586262702942,
+      "score": 0.918844997882843,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.606981+00:00",
+      "ingested_at": "2026-11-04T08:55:57.956964+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Go/Go_003",
+      "verified_label": 48,
+      "verified_name": "Go",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Go__Go_003.npy",
+      "original_prediction": 91,
+      "confidence": 0.5330934524536133,
+      "uncertainty": 1.480626106262207,
+      "score": 0.5330934524536133,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.612599+00:00",
+      "ingested_at": "2026-11-04T08:55:57.959832+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Go/Go_009",
+      "verified_label": 48,
+      "verified_name": "Go",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Go__Go_009.npy",
+      "original_prediction": 77,
+      "confidence": 0.32601913809776306,
+      "uncertainty": 2.2406911849975586,
+      "score": 0.32601913809776306,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.617969+00:00",
+      "ingested_at": "2026-11-04T08:55:57.962792+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Go/Go_011",
+      "verified_label": 48,
+      "verified_name": "Go",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Go__Go_011.npy",
+      "original_prediction": 48,
+      "confidence": 0.8733919262886047,
+      "uncertainty": 0.6111187934875488,
+      "score": 0.8733919262886047,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.625981+00:00",
+      "ingested_at": "2026-11-04T08:55:57.965779+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Good/Good_010",
+      "verified_label": 49,
+      "verified_name": "Good",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Good__Good_010.npy",
+      "original_prediction": 49,
+      "confidence": 0.5505847334861755,
+      "uncertainty": 1.5916017293930054,
+      "score": 0.5505847334861755,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.631263+00:00",
+      "ingested_at": "2026-11-04T08:55:57.968589+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Good/Good_055",
+      "verified_label": 49,
+      "verified_name": "Good",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Good__Good_055.npy",
+      "original_prediction": 49,
+      "confidence": 0.34762483835220337,
+      "uncertainty": 2.293128490447998,
+      "score": 0.34762483835220337,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.652287+00:00",
+      "ingested_at": "2026-11-04T08:55:57.971551+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Good/Good_003",
+      "verified_label": 49,
+      "verified_name": "Good",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Good__Good_003.npy",
+      "original_prediction": 103,
+      "confidence": 0.614219605922699,
+      "uncertainty": 1.6274226903915405,
+      "score": 0.614219605922699,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.658018+00:00",
+      "ingested_at": "2026-11-04T08:55:57.974661+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Grand father/Grand father_009",
+      "verified_label": 50,
+      "verified_name": "Grand father",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Grand father__Grand father_009.npy",
+      "original_prediction": 50,
+      "confidence": 0.8954282402992249,
+      "uncertainty": 0.5010087490081787,
+      "score": 0.8954282402992249,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.676644+00:00",
+      "ingested_at": "2026-11-04T08:55:57.977367+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Grand father/Grand father_013",
+      "verified_label": 50,
+      "verified_name": "Grand father",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Grand father__Grand father_013.npy",
+      "original_prediction": 50,
+      "confidence": 0.7222986817359924,
+      "uncertainty": 1.1522818803787231,
+      "score": 0.7222986817359924,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.684757+00:00",
+      "ingested_at": "2026-11-04T08:55:57.980222+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Grand father/Grand father_004",
+      "verified_label": 50,
+      "verified_name": "Grand father",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Grand father__Grand father_004.npy",
+      "original_prediction": 36,
+      "confidence": 0.5917182564735413,
+      "uncertainty": 1.1467561721801758,
+      "score": 0.5917182564735413,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.689763+00:00",
+      "ingested_at": "2026-11-04T08:55:57.983040+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Green/Green_018",
+      "verified_label": 51,
+      "verified_name": "Green",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Green__Green_018.npy",
+      "original_prediction": 67,
+      "confidence": 0.745469868183136,
+      "uncertainty": 0.9857228398323059,
+      "score": 0.745469868183136,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.697346+00:00",
+      "ingested_at": "2026-11-04T08:55:57.986018+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Green/Green_006",
+      "verified_label": 51,
+      "verified_name": "Green",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Green__Green_006.npy",
+      "original_prediction": 37,
+      "confidence": 0.46071264147758484,
+      "uncertainty": 1.9195170402526855,
+      "score": 0.46071264147758484,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:53:54.702335+00:00",
+      "ingested_at": "2026-11-04T08:55:57.988843+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Green/Green_024",
+      "verified_label": 51,
+      "verified_name": "Green",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Green__Green_024.npy",
+      "original_prediction": 51,
+      "confidence": 0.6469660997390747,
+      "uncertainty": 1.4369421005249023,
+      "score": 0.6469660997390747,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.924447+00:00",
+      "ingested_at": "2026-11-04T08:55:57.991721+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Gun/Gun_014",
+      "verified_label": 52,
+      "verified_name": "Gun",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Gun__Gun_014.npy",
+      "original_prediction": 52,
+      "confidence": 0.8864676356315613,
+      "uncertainty": 0.5181366801261902,
+      "score": 0.8864676356315613,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.934781+00:00",
+      "ingested_at": "2026-11-04T08:55:57.994714+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Gun/Gun_007",
+      "verified_label": 52,
+      "verified_name": "Gun",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Gun__Gun_007.npy",
+      "original_prediction": 52,
+      "confidence": 0.8677793741226196,
+      "uncertainty": 0.6394384503364563,
+      "score": 0.8677793741226196,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.940259+00:00",
+      "ingested_at": "2026-11-04T08:55:57.997391+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Hard/Hard_004",
+      "verified_label": 53,
+      "verified_name": "Hard",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Hard__Hard_004.npy",
+      "original_prediction": 104,
+      "confidence": 0.3254375457763672,
+      "uncertainty": 2.12172794342041,
+      "score": 0.3254375457763672,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.948391+00:00",
+      "ingested_at": "2026-11-04T08:55:58.000409+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Hat/Hat_014",
+      "verified_label": 54,
+      "verified_name": "Hat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Hat__Hat_014.npy",
+      "original_prediction": 54,
+      "confidence": 0.8951027989387512,
+      "uncertainty": 0.4382888078689575,
+      "score": 0.8951027989387512,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.957443+00:00",
+      "ingested_at": "2026-11-04T08:55:58.003126+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Hat/Hat_011",
+      "verified_label": 54,
+      "verified_name": "Hat",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Hat__Hat_011.npy",
+      "original_prediction": 19,
+      "confidence": 0.2632019817829132,
+      "uncertainty": 2.2680535316467285,
+      "score": 0.2632019817829132,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.962936+00:00",
+      "ingested_at": "2026-11-04T08:55:58.005918+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Healthy/Healthy_010",
+      "verified_label": 56,
+      "verified_name": "Healthy",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Healthy__Healthy_010.npy",
+      "original_prediction": 56,
+      "confidence": 0.900714099407196,
+      "uncertainty": 0.49455857276916504,
+      "score": 0.900714099407196,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.976394+00:00",
+      "ingested_at": "2026-11-04T08:55:58.008756+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Healthy/Healthy_015",
+      "verified_label": 56,
+      "verified_name": "Healthy",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Healthy__Healthy_015.npy",
+      "original_prediction": 7,
+      "confidence": 0.4503917694091797,
+      "uncertainty": 1.4403762817382812,
+      "score": 0.4503917694091797,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.981653+00:00",
+      "ingested_at": "2026-11-04T08:55:58.011895+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_065",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_065.npy",
+      "original_prediction": 57,
+      "confidence": 0.4090955853462219,
+      "uncertainty": 1.3621807098388672,
+      "score": 0.4090955853462219,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:06.989894+00:00",
+      "ingested_at": "2026-11-04T08:55:58.014861+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_069",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_069.npy",
+      "original_prediction": 57,
+      "confidence": 0.8218363523483276,
+      "uncertainty": 0.5712015628814697,
+      "score": 0.8218363523483276,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.000990+00:00",
+      "ingested_at": "2026-11-04T08:55:58.017639+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_020",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_020.npy",
+      "original_prediction": 90,
+      "confidence": 0.6045286059379578,
+      "uncertainty": 1.495779275894165,
+      "score": 0.6045286059379578,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.009675+00:00",
+      "ingested_at": "2026-11-04T08:55:58.020371+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_066",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_066.npy",
+      "original_prediction": 57,
+      "confidence": 0.9219311475753784,
+      "uncertainty": 0.4318788945674896,
+      "score": 0.9219311475753784,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.015174+00:00",
+      "ingested_at": "2026-11-04T08:55:58.023274+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_022",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_022.npy",
+      "original_prediction": 57,
+      "confidence": 0.5805126428604126,
+      "uncertainty": 1.301418423652649,
+      "score": 0.5805126428604126,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.039757+00:00",
+      "ingested_at": "2026-11-04T08:55:58.026015+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_029",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_029.npy",
+      "original_prediction": 57,
+      "confidence": 0.8855782151222229,
+      "uncertainty": 0.5463546514511108,
+      "score": 0.8855782151222229,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.047559+00:00",
+      "ingested_at": "2026-11-04T08:55:58.028786+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Greetings/Hello/Hello_049",
+      "verified_label": 57,
+      "verified_name": "Hello",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Hello__Hello_049.npy",
+      "original_prediction": 57,
+      "confidence": 0.9198774695396423,
+      "uncertainty": 0.45347851514816284,
+      "score": 0.9198774695396423,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.052884+00:00",
+      "ingested_at": "2026-11-04T08:55:58.032223+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Help/Help_004",
+      "verified_label": 58,
+      "verified_name": "Help",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Help__Help_004.npy",
+      "original_prediction": 58,
+      "confidence": 0.39397045969963074,
+      "uncertainty": 1.3219242095947266,
+      "score": 0.39397045969963074,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.058310+00:00",
+      "ingested_at": "2026-11-04T08:55:58.035524+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Help/Help_027",
+      "verified_label": 58,
+      "verified_name": "Help",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Help__Help_027.npy",
+      "original_prediction": 61,
+      "confidence": 0.6491286754608154,
+      "uncertainty": 1.5164334774017334,
+      "score": 0.6491286754608154,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.063777+00:00",
+      "ingested_at": "2026-11-04T08:55:58.039302+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Help/Help_019",
+      "verified_label": 58,
+      "verified_name": "Help",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Help__Help_019.npy",
+      "original_prediction": 58,
+      "confidence": 0.5632123947143555,
+      "uncertainty": 1.459994912147522,
+      "score": 0.5632123947143555,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.069026+00:00",
+      "ingested_at": "2026-11-04T08:55:58.042290+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Help/Help_030",
+      "verified_label": 58,
+      "verified_name": "Help",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Help__Help_030.npy",
+      "original_prediction": 58,
+      "confidence": 0.3563386797904968,
+      "uncertainty": 2.0710418224334717,
+      "score": 0.3563386797904968,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:07.074530+00:00",
+      "ingested_at": "2026-11-04T08:55:58.045159+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Hour/Hour_026",
+      "verified_label": 59,
+      "verified_name": "Hour",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Hour__Hour_026.npy",
+      "original_prediction": 59,
+      "confidence": 0.5667762756347656,
+      "uncertainty": 1.1920392513275146,
+      "score": 0.5667762756347656,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.814596+00:00",
+      "ingested_at": "2026-11-04T08:55:58.048008+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Hour/Hour_028",
+      "verified_label": 59,
+      "verified_name": "Hour",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Hour__Hour_028.npy",
+      "original_prediction": 59,
+      "confidence": 0.41545218229293823,
+      "uncertainty": 1.5140501260757446,
+      "score": 0.41545218229293823,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.820948+00:00",
+      "ingested_at": "2026-11-04T08:55:58.050707+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Hour/Hour_018",
+      "verified_label": 59,
+      "verified_name": "Hour",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Hour__Hour_018.npy",
+      "original_prediction": 59,
+      "confidence": 0.9151637554168701,
+      "uncertainty": 0.3885387182235718,
+      "score": 0.9151637554168701,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.839898+00:00",
+      "ingested_at": "2026-11-04T08:55:58.053499+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/House/House_028",
+      "verified_label": 60,
+      "verified_name": "House",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__House__House_028.npy",
+      "original_prediction": 60,
+      "confidence": 0.5922253727912903,
+      "uncertainty": 1.2122623920440674,
+      "score": 0.5922253727912903,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.851740+00:00",
+      "ingested_at": "2026-11-04T08:55:58.056528+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/House/House_026",
+      "verified_label": 60,
+      "verified_name": "House",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__House__House_026.npy",
+      "original_prediction": 23,
+      "confidence": 0.18998922407627106,
+      "uncertainty": 2.6688194274902344,
+      "score": 0.18998922407627106,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.859939+00:00",
+      "ingested_at": "2026-11-04T08:55:58.059497+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/House/House_058",
+      "verified_label": 60,
+      "verified_name": "House",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__House__House_058.npy",
+      "original_prediction": 41,
+      "confidence": 0.7220439314842224,
+      "uncertainty": 0.9981645345687866,
+      "score": 0.7220439314842224,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.876391+00:00",
+      "ingested_at": "2026-11-04T08:55:58.062637+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/I/I_039",
+      "verified_label": 61,
+      "verified_name": "I",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__I__I_039.npy",
+      "original_prediction": 21,
+      "confidence": 0.43258658051490784,
+      "uncertainty": 1.6482656002044678,
+      "score": 0.43258658051490784,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.890494+00:00",
+      "ingested_at": "2026-11-04T08:55:58.065468+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Months/January/January_003",
+      "verified_label": 62,
+      "verified_name": "January",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Months__January__January_003.npy",
+      "original_prediction": 62,
+      "confidence": 0.46401578187942505,
+      "uncertainty": 1.3036892414093018,
+      "score": 0.46401578187942505,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.898582+00:00",
+      "ingested_at": "2026-11-04T08:55:58.068107+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Months/January/January_022",
+      "verified_label": 62,
+      "verified_name": "January",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Months__January__January_022.npy",
+      "original_prediction": 28,
+      "confidence": 0.6071188449859619,
+      "uncertainty": 1.460569143295288,
+      "score": 0.6071188449859619,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.907058+00:00",
+      "ingested_at": "2026-11-04T08:55:58.071391+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Months/January/January_028",
+      "verified_label": 62,
+      "verified_name": "January",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Months__January__January_028.npy",
+      "original_prediction": 62,
+      "confidence": 0.41469812393188477,
+      "uncertainty": 1.9052702188491821,
+      "score": 0.41469812393188477,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.912355+00:00",
+      "ingested_at": "2026-11-04T08:55:58.074466+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Key/Key_005",
+      "verified_label": 63,
+      "verified_name": "Key",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Key__Key_005.npy",
+      "original_prediction": 63,
+      "confidence": 0.7798322439193726,
+      "uncertainty": 0.8714004158973694,
+      "score": 0.7798322439193726,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.917891+00:00",
+      "ingested_at": "2026-11-04T08:55:58.077293+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Key/Key_013",
+      "verified_label": 63,
+      "verified_name": "Key",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Key__Key_013.npy",
+      "original_prediction": 63,
+      "confidence": 0.5332704782485962,
+      "uncertainty": 1.6180877685546875,
+      "score": 0.5332704782485962,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.923591+00:00",
+      "ingested_at": "2026-11-04T08:55:58.080177+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/Location/Location_004",
+      "verified_label": 65,
+      "verified_name": "Location",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__Location__Location_004.npy",
+      "original_prediction": 65,
+      "confidence": 0.5293840765953064,
+      "uncertainty": 1.3953815698623657,
+      "score": 0.5293840765953064,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.954341+00:00",
+      "ingested_at": "2026-11-04T08:55:58.083441+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Lock/Lock_011",
+      "verified_label": 66,
+      "verified_name": "Lock",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Lock__Lock_011.npy",
+      "original_prediction": 66,
+      "confidence": 0.6282199025154114,
+      "uncertainty": 1.0105643272399902,
+      "score": 0.6282199025154114,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.959521+00:00",
+      "ingested_at": "2026-11-04T08:55:58.086302+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Lock/Lock_004",
+      "verified_label": 66,
+      "verified_name": "Lock",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Lock__Lock_004.npy",
+      "original_prediction": 75,
+      "confidence": 0.577356219291687,
+      "uncertainty": 0.9342555403709412,
+      "score": 0.577356219291687,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:17.964725+00:00",
+      "ingested_at": "2026-11-04T08:55:58.089466+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Look/Look_007",
+      "verified_label": 67,
+      "verified_name": "Look",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Look__Look_007.npy",
+      "original_prediction": 9,
+      "confidence": 0.3562059700489044,
+      "uncertainty": 1.8385720252990723,
+      "score": 0.3562059700489044,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.543022+00:00",
+      "ingested_at": "2026-11-04T08:55:58.092645+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Look/Look_011",
+      "verified_label": 67,
+      "verified_name": "Look",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Look__Look_011.npy",
+      "original_prediction": 67,
+      "confidence": 0.5257929563522339,
+      "uncertainty": 1.3477474451065063,
+      "score": 0.5257929563522339,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.552262+00:00",
+      "ingested_at": "2026-11-04T08:55:58.095519+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Man/Man_044",
+      "verified_label": 68,
+      "verified_name": "Man",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Man__Man_044.npy",
+      "original_prediction": 68,
+      "confidence": 0.804344117641449,
+      "uncertainty": 0.758389949798584,
+      "score": 0.804344117641449,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.560361+00:00",
+      "ingested_at": "2026-11-04T08:55:58.098539+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Man/Man_018",
+      "verified_label": 68,
+      "verified_name": "Man",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Man__Man_018.npy",
+      "original_prediction": 68,
+      "confidence": 0.7679857015609741,
+      "uncertainty": 0.6945208311080933,
+      "score": 0.7679857015609741,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.571759+00:00",
+      "ingested_at": "2026-11-04T08:55:58.101474+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Man/Man_020",
+      "verified_label": 68,
+      "verified_name": "Man",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Man__Man_020.npy",
+      "original_prediction": 68,
+      "confidence": 0.8999258875846863,
+      "uncertainty": 0.4716343283653259,
+      "score": 0.8999258875846863,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.596439+00:00",
+      "ingested_at": "2026-11-04T08:55:58.104147+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Meet/Meet_034",
+      "verified_label": 69,
+      "verified_name": "Meet",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Meet__Meet_034.npy",
+      "original_prediction": 13,
+      "confidence": 0.8780326247215271,
+      "uncertainty": 0.4681818187236786,
+      "score": 0.8780326247215271,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.604638+00:00",
+      "ingested_at": "2026-11-04T08:55:58.107537+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Meet/Meet_030",
+      "verified_label": 69,
+      "verified_name": "Meet",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Meet__Meet_030.npy",
+      "original_prediction": 13,
+      "confidence": 0.6349682211875916,
+      "uncertainty": 0.831915020942688,
+      "score": 0.6349682211875916,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.609871+00:00",
+      "ingested_at": "2026-11-04T08:55:58.110363+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Meet/Meet_017",
+      "verified_label": 69,
+      "verified_name": "Meet",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Meet__Meet_017.npy",
+      "original_prediction": 69,
+      "confidence": 0.8973076343536377,
+      "uncertainty": 0.549450695514679,
+      "score": 0.8973076343536377,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.615167+00:00",
+      "ingested_at": "2026-11-04T08:55:58.113134+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Meet/Meet_031",
+      "verified_label": 69,
+      "verified_name": "Meet",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Meet__Meet_031.npy",
+      "original_prediction": 69,
+      "confidence": 0.7914015054702759,
+      "uncertainty": 0.7043642401695251,
+      "score": 0.7914015054702759,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.620395+00:00",
+      "ingested_at": "2026-11-04T08:55:58.116081+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Monday/Monday_023",
+      "verified_label": 70,
+      "verified_name": "Monday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Monday__Monday_023.npy",
+      "original_prediction": 104,
+      "confidence": 0.4249357283115387,
+      "uncertainty": 1.3061085939407349,
+      "score": 0.4249357283115387,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.625883+00:00",
+      "ingested_at": "2026-11-04T08:55:58.118971+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Monday/Monday_005",
+      "verified_label": 70,
+      "verified_name": "Monday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Monday__Monday_005.npy",
+      "original_prediction": 70,
+      "confidence": 0.7074337601661682,
+      "uncertainty": 1.051727533340454,
+      "score": 0.7074337601661682,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.633724+00:00",
+      "ingested_at": "2026-11-04T08:55:58.121756+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Money/Money_019",
+      "verified_label": 71,
+      "verified_name": "Money",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Money__Money_019.npy",
+      "original_prediction": 71,
+      "confidence": 0.8991817831993103,
+      "uncertainty": 0.5347310304641724,
+      "score": 0.8991817831993103,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.639551+00:00",
+      "ingested_at": "2026-11-04T08:55:58.124313+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Money/Money_006",
+      "verified_label": 71,
+      "verified_name": "Money",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Money__Money_006.npy",
+      "original_prediction": 119,
+      "confidence": 0.6939451098442078,
+      "uncertainty": 1.1244604587554932,
+      "score": 0.6939451098442078,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.644664+00:00",
+      "ingested_at": "2026-11-04T08:55:58.127026+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Nouns/Money/Money_016",
+      "verified_label": 71,
+      "verified_name": "Money",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Money__Money_016.npy",
+      "original_prediction": 71,
+      "confidence": 0.1687396764755249,
+      "uncertainty": 2.517932176589966,
+      "score": 0.1687396764755249,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.650965+00:00",
+      "ingested_at": "2026-11-04T08:55:58.129786+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Money/Money_003",
+      "verified_label": 71,
+      "verified_name": "Money",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Money__Money_003.npy",
+      "original_prediction": 71,
+      "confidence": 0.5690067410469055,
+      "uncertainty": 1.7054176330566406,
+      "score": 0.5690067410469055,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.656122+00:00",
+      "ingested_at": "2026-11-04T08:55:58.132484+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Money/Money_034",
+      "verified_label": 71,
+      "verified_name": "Money",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Money__Money_034.npy",
+      "original_prediction": 71,
+      "confidence": 0.42659714818000793,
+      "uncertainty": 1.3732365369796753,
+      "score": 0.42659714818000793,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.661349+00:00",
+      "ingested_at": "2026-11-04T08:55:58.135301+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Mother/Mother_007",
+      "verified_label": 72,
+      "verified_name": "Mother",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Mother__Mother_007.npy",
+      "original_prediction": 72,
+      "confidence": 0.8978265523910522,
+      "uncertainty": 0.5659493803977966,
+      "score": 0.8978265523910522,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.666454+00:00",
+      "ingested_at": "2026-11-04T08:55:58.138101+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Mother/Mother_003",
+      "verified_label": 72,
+      "verified_name": "Mother",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Mother__Mother_003.npy",
+      "original_prediction": 72,
+      "confidence": 0.8031412363052368,
+      "uncertainty": 0.7268847227096558,
+      "score": 0.8031412363052368,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.674440+00:00",
+      "ingested_at": "2026-11-04T08:55:58.141129+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Mother/Mother_004",
+      "verified_label": 72,
+      "verified_name": "Mother",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Mother__Mother_004.npy",
+      "original_prediction": 72,
+      "confidence": 0.8340187668800354,
+      "uncertainty": 0.6939018368721008,
+      "score": 0.8340187668800354,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:28.691990+00:00",
+      "ingested_at": "2026-11-04T08:55:58.144200+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Paint/Paint_020",
+      "verified_label": 75,
+      "verified_name": "Paint",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Paint__Paint_020.npy",
+      "original_prediction": 75,
+      "confidence": 0.6829270124435425,
+      "uncertainty": 0.9454957842826843,
+      "score": 0.6829270124435425,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.663236+00:00",
+      "ingested_at": "2026-11-04T08:55:58.147020+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Play/Play_017",
+      "verified_label": 78,
+      "verified_name": "Play",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Play__Play_017.npy",
+      "original_prediction": 78,
+      "confidence": 0.7523412108421326,
+      "uncertainty": 1.038245677947998,
+      "score": 0.7523412108421326,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.689154+00:00",
+      "ingested_at": "2026-11-04T08:55:58.149909+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Play/Play_021",
+      "verified_label": 78,
+      "verified_name": "Play",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Play__Play_021.npy",
+      "original_prediction": 29,
+      "confidence": 0.5140324234962463,
+      "uncertainty": 1.4101951122283936,
+      "score": 0.5140324234962463,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.697472+00:00",
+      "ingested_at": "2026-11-04T08:55:58.152568+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Play/Play_008",
+      "verified_label": 78,
+      "verified_name": "Play",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Play__Play_008.npy",
+      "original_prediction": 78,
+      "confidence": 0.7599029541015625,
+      "uncertainty": 1.0410830974578857,
+      "score": 0.7599029541015625,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.716751+00:00",
+      "ingested_at": "2026-11-04T08:55:58.155239+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Player/Player_013",
+      "verified_label": 79,
+      "verified_name": "Player",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Player__Player_013.npy",
+      "original_prediction": 79,
+      "confidence": 0.40391358733177185,
+      "uncertainty": 1.4747765064239502,
+      "score": 0.40391358733177185,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.724890+00:00",
+      "ingested_at": "2026-11-04T08:55:58.158176+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Player/Player_011",
+      "verified_label": 79,
+      "verified_name": "Player",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Player__Player_011.npy",
+      "original_prediction": 79,
+      "confidence": 0.411319762468338,
+      "uncertainty": 1.9324259757995605,
+      "score": 0.411319762468338,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.730292+00:00",
+      "ingested_at": "2026-11-04T08:55:58.161079+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Pocket/Pocket_018",
+      "verified_label": 80,
+      "verified_name": "Pocket",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Pocket__Pocket_018.npy",
+      "original_prediction": 80,
+      "confidence": 0.9016615152359009,
+      "uncertainty": 0.5580472350120544,
+      "score": 0.9016615152359009,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.735597+00:00",
+      "ingested_at": "2026-11-04T08:55:58.163905+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Pocket/Pocket_010",
+      "verified_label": 80,
+      "verified_name": "Pocket",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Pocket__Pocket_010.npy",
+      "original_prediction": 80,
+      "confidence": 0.7482900023460388,
+      "uncertainty": 1.2393420934677124,
+      "score": 0.7482900023460388,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.740933+00:00",
+      "ingested_at": "2026-11-04T08:55:58.166781+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Point/Point_006",
+      "verified_label": 81,
+      "verified_name": "Point",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Point__Point_006.npy",
+      "original_prediction": 47,
+      "confidence": 0.8248716592788696,
+      "uncertainty": 0.8272562026977539,
+      "score": 0.8248716592788696,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.751475+00:00",
+      "ingested_at": "2026-11-04T08:55:58.169468+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Purple/Purple_004",
+      "verified_label": 83,
+      "verified_name": "Purple",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Purple__Purple_004.npy",
+      "original_prediction": 70,
+      "confidence": 0.4450443983078003,
+      "uncertainty": 1.5644299983978271,
+      "score": 0.4450443983078003,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.762289+00:00",
+      "ingested_at": "2026-11-04T08:55:58.172175+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Purple/Purple_005",
+      "verified_label": 83,
+      "verified_name": "Purple",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Purple__Purple_005.npy",
+      "original_prediction": 113,
+      "confidence": 0.3176284432411194,
+      "uncertainty": 2.4022107124328613,
+      "score": 0.3176284432411194,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.767846+00:00",
+      "ingested_at": "2026-11-04T08:55:58.174970+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Purple/Purple_017",
+      "verified_label": 83,
+      "verified_name": "Purple",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Purple__Purple_017.npy",
+      "original_prediction": 83,
+      "confidence": 0.4015986919403076,
+      "uncertainty": 1.3230705261230469,
+      "score": 0.4015986919403076,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.773098+00:00",
+      "ingested_at": "2026-11-04T08:55:58.178008+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Purple/Purple_012",
+      "verified_label": 83,
+      "verified_name": "Purple",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Purple__Purple_012.npy",
+      "original_prediction": 83,
+      "confidence": 0.7098656892776489,
+      "uncertainty": 1.070638656616211,
+      "score": 0.7098656892776489,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.778309+00:00",
+      "ingested_at": "2026-11-04T08:55:58.180762+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Radio/Radio_003",
+      "verified_label": 84,
+      "verified_name": "Radio",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Radio__Radio_003.npy",
+      "original_prediction": 84,
+      "confidence": 0.7332512140274048,
+      "uncertainty": 0.9694569706916809,
+      "score": 0.7332512140274048,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.783746+00:00",
+      "ingested_at": "2026-11-04T08:55:58.183619+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Red/Red_019",
+      "verified_label": 85,
+      "verified_name": "Red",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Red__Red_019.npy",
+      "original_prediction": 85,
+      "confidence": 0.73172926902771,
+      "uncertainty": 1.2189717292785645,
+      "score": 0.73172926902771,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.791792+00:00",
+      "ingested_at": "2026-11-04T08:55:58.186485+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Red/Red_014",
+      "verified_label": 85,
+      "verified_name": "Red",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Red__Red_014.npy",
+      "original_prediction": 85,
+      "confidence": 0.8661821484565735,
+      "uncertainty": 0.7142917513847351,
+      "score": 0.8661821484565735,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:41.797224+00:00",
+      "ingested_at": "2026-11-04T08:55:58.189044+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Rich/Rich_013",
+      "verified_label": 86,
+      "verified_name": "Rich",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Rich__Rich_013.npy",
+      "original_prediction": 86,
+      "confidence": 0.3575538694858551,
+      "uncertainty": 2.1030304431915283,
+      "score": 0.3575538694858551,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.521613+00:00",
+      "ingested_at": "2026-11-04T08:55:58.191832+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Adjectives/Rich/Rich_012",
+      "verified_label": 86,
+      "verified_name": "Rich",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Adjectives__Rich__Rich_012.npy",
+      "original_prediction": 24,
+      "confidence": 0.4566074311733246,
+      "uncertainty": 1.3605238199234009,
+      "score": 0.4566074311733246,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.527035+00:00",
+      "ingested_at": "2026-11-04T08:55:58.194517+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Ring/Ring_004",
+      "verified_label": 87,
+      "verified_name": "Ring",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Ring__Ring_004.npy",
+      "original_prediction": 112,
+      "confidence": 0.2962249517440796,
+      "uncertainty": 1.9263322353363037,
+      "score": 0.2962249517440796,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.536118+00:00",
+      "ingested_at": "2026-11-04T08:55:58.197680+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Ring/Ring_001",
+      "verified_label": 87,
+      "verified_name": "Ring",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Ring__Ring_001.npy",
+      "original_prediction": 87,
+      "confidence": 0.2893986105918884,
+      "uncertainty": 1.810845136642456,
+      "score": 0.2893986105918884,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.544199+00:00",
+      "ingested_at": "2026-11-04T08:55:58.200665+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/Road/Road_014",
+      "verified_label": 88,
+      "verified_name": "Road",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__Road__Road_014.npy",
+      "original_prediction": 88,
+      "confidence": 0.23429977893829346,
+      "uncertainty": 1.836137056350708,
+      "score": 0.23429977893829346,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.549604+00:00",
+      "ingested_at": "2026-11-04T08:55:58.203374+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/Road/Road_008",
+      "verified_label": 88,
+      "verified_name": "Road",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__Road__Road_008.npy",
+      "original_prediction": 88,
+      "confidence": 0.9125586748123169,
+      "uncertainty": 0.42434126138687134,
+      "score": 0.9125586748123169,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.558043+00:00",
+      "ingested_at": "2026-11-04T08:55:58.206343+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Run/Run_010",
+      "verified_label": 89,
+      "verified_name": "Run",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Run__Run_010.npy",
+      "original_prediction": 62,
+      "confidence": 0.40849828720092773,
+      "uncertainty": 1.800250768661499,
+      "score": 0.40849828720092773,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.562974+00:00",
+      "ingested_at": "2026-11-04T08:55:58.208989+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Run/Run_012",
+      "verified_label": 89,
+      "verified_name": "Run",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Run__Run_012.npy",
+      "original_prediction": 89,
+      "confidence": 0.8299852013587952,
+      "uncertainty": 0.8403928279876709,
+      "score": 0.8299852013587952,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.568217+00:00",
+      "ingested_at": "2026-11-04T08:55:58.211530+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Run/Run_014",
+      "verified_label": 89,
+      "verified_name": "Run",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Run__Run_014.npy",
+      "original_prediction": 89,
+      "confidence": 0.7949079275131226,
+      "uncertainty": 0.8801561594009399,
+      "score": 0.7949079275131226,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.573289+00:00",
+      "ingested_at": "2026-11-04T08:55:58.214563+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Run/Run_017",
+      "verified_label": 89,
+      "verified_name": "Run",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Run__Run_017.npy",
+      "original_prediction": 89,
+      "confidence": 0.8235225081443787,
+      "uncertainty": 0.48602616786956787,
+      "score": 0.8235225081443787,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.592283+00:00",
+      "ingested_at": "2026-11-04T08:55:58.217493+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/See/See_024",
+      "verified_label": 90,
+      "verified_name": "See",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__See__See_024.npy",
+      "original_prediction": 90,
+      "confidence": 0.8399267792701721,
+      "uncertainty": 0.6130521893501282,
+      "score": 0.8399267792701721,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.597506+00:00",
+      "ingested_at": "2026-11-04T08:55:58.220072+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/See/See_021",
+      "verified_label": 90,
+      "verified_name": "See",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__See__See_021.npy",
+      "original_prediction": 90,
+      "confidence": 0.5599406957626343,
+      "uncertainty": 1.2963178157806396,
+      "score": 0.5599406957626343,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.605689+00:00",
+      "ingested_at": "2026-11-04T08:55:58.222969+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/See/See_026",
+      "verified_label": 90,
+      "verified_name": "See",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__See__See_026.npy",
+      "original_prediction": 90,
+      "confidence": 0.7400243282318115,
+      "uncertainty": 1.2442448139190674,
+      "score": 0.7400243282318115,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.610942+00:00",
+      "ingested_at": "2026-11-04T08:55:58.225936+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/See/See_008",
+      "verified_label": 90,
+      "verified_name": "See",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__See__See_008.npy",
+      "original_prediction": 90,
+      "confidence": 0.39290449023246765,
+      "uncertainty": 1.9286632537841797,
+      "score": 0.39290449023246765,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.616309+00:00",
+      "ingested_at": "2026-11-04T08:55:58.228820+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Sell/Sell_010",
+      "verified_label": 91,
+      "verified_name": "Sell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Sell__Sell_010.npy",
+      "original_prediction": 91,
+      "confidence": 0.3655085265636444,
+      "uncertainty": 2.1610491275787354,
+      "score": 0.3655085265636444,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.621496+00:00",
+      "ingested_at": "2026-11-04T08:55:58.231899+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Sell/Sell_020",
+      "verified_label": 91,
+      "verified_name": "Sell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Sell__Sell_020.npy",
+      "original_prediction": 48,
+      "confidence": 0.3953155279159546,
+      "uncertainty": 1.7406072616577148,
+      "score": 0.3953155279159546,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.632375+00:00",
+      "ingested_at": "2026-11-04T08:55:58.235014+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Places/Shop/Shop_005",
+      "verified_label": 93,
+      "verified_name": "Shop",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Places__Shop__Shop_005.npy",
+      "original_prediction": 93,
+      "confidence": 0.9188399314880371,
+      "uncertainty": 0.39772242307662964,
+      "score": 0.9188399314880371,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:54:52.648786+00:00",
+      "ingested_at": "2026-11-04T08:55:58.237729+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Sleep/Sleep_022",
+      "verified_label": 95,
+      "verified_name": "Sleep",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Sleep__Sleep_022.npy",
+      "original_prediction": 95,
+      "confidence": 0.8068003058433533,
+      "uncertainty": 0.6481295228004456,
+      "score": 0.8068003058433533,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.895006+00:00",
+      "ingested_at": "2026-11-04T08:55:58.240374+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Sleep/Sleep_018",
+      "verified_label": 95,
+      "verified_name": "Sleep",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Sleep__Sleep_018.npy",
+      "original_prediction": 95,
+      "confidence": 0.7030677795410156,
+      "uncertainty": 0.784550666809082,
+      "score": 0.7030677795410156,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.904084+00:00",
+      "ingested_at": "2026-11-04T08:55:58.243045+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Sleep/Sleep_014",
+      "verified_label": 95,
+      "verified_name": "Sleep",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Sleep__Sleep_014.npy",
+      "original_prediction": 95,
+      "confidence": 0.8162879943847656,
+      "uncertainty": 0.7758191823959351,
+      "score": 0.8162879943847656,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.909948+00:00",
+      "ingested_at": "2026-11-04T08:55:58.246153+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Son/Son_024",
+      "verified_label": 96,
+      "verified_name": "Son",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Son__Son_024.npy",
+      "original_prediction": 50,
+      "confidence": 0.508230447769165,
+      "uncertainty": 1.7793874740600586,
+      "score": 0.508230447769165,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.915801+00:00",
+      "ingested_at": "2026-11-04T08:55:58.249121+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Son/Son_011",
+      "verified_label": 96,
+      "verified_name": "Son",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Son__Son_011.npy",
+      "original_prediction": 96,
+      "confidence": 0.7492194771766663,
+      "uncertainty": 0.9864515066146851,
+      "score": 0.7492194771766663,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.921753+00:00",
+      "ingested_at": "2026-11-04T08:55:58.251899+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Son/Son_016",
+      "verified_label": 96,
+      "verified_name": "Son",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Son__Son_016.npy",
+      "original_prediction": 96,
+      "confidence": 0.702534556388855,
+      "uncertainty": 1.3089284896850586,
+      "score": 0.702534556388855,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.930218+00:00",
+      "ingested_at": "2026-11-04T08:55:58.254746+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Squirrel/Squirrel_001",
+      "verified_label": 97,
+      "verified_name": "Squirrel",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Squirrel__Squirrel_001.npy",
+      "original_prediction": 58,
+      "confidence": 0.37115684151649475,
+      "uncertainty": 1.9001526832580566,
+      "score": 0.37115684151649475,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.935787+00:00",
+      "ingested_at": "2026-11-04T08:55:58.257724+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Squirrel/Squirrel_008",
+      "verified_label": 97,
+      "verified_name": "Squirrel",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Squirrel__Squirrel_008.npy",
+      "original_prediction": 105,
+      "confidence": 0.4016493558883667,
+      "uncertainty": 1.5678482055664062,
+      "score": 0.4016493558883667,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.941753+00:00",
+      "ingested_at": "2026-11-04T08:55:58.260610+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Squirrel/Squirrel_015",
+      "verified_label": 97,
+      "verified_name": "Squirrel",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Squirrel__Squirrel_015.npy",
+      "original_prediction": 17,
+      "confidence": 0.5856828093528748,
+      "uncertainty": 1.2113862037658691,
+      "score": 0.5856828093528748,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.947617+00:00",
+      "ingested_at": "2026-11-04T08:55:58.263771+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Suit/Suit_019",
+      "verified_label": 98,
+      "verified_name": "Suit",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Suit__Suit_019.npy",
+      "original_prediction": 12,
+      "confidence": 0.6200059652328491,
+      "uncertainty": 0.8504669666290283,
+      "score": 0.6200059652328491,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.953094+00:00",
+      "ingested_at": "2026-11-04T08:55:58.266777+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Table/Table_002",
+      "verified_label": 99,
+      "verified_name": "Table",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Table__Table_002.npy",
+      "original_prediction": 99,
+      "confidence": 0.8409224152565002,
+      "uncertainty": 0.5572436451911926,
+      "score": 0.8409224152565002,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.964419+00:00",
+      "ingested_at": "2026-11-04T08:55:58.269431+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Table/Table_009",
+      "verified_label": 99,
+      "verified_name": "Table",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Table__Table_009.npy",
+      "original_prediction": 99,
+      "confidence": 0.864431619644165,
+      "uncertainty": 0.6555694341659546,
+      "score": 0.864431619644165,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.982199+00:00",
+      "ingested_at": "2026-11-04T08:55:58.272121+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Teach/Teach_005",
+      "verified_label": 100,
+      "verified_name": "Teach",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Teach__Teach_005.npy",
+      "original_prediction": 26,
+      "confidence": 0.2596988379955292,
+      "uncertainty": 2.098703145980835,
+      "score": 0.2596988379955292,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.991853+00:00",
+      "ingested_at": "2026-11-04T08:55:58.274669+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Teach/Teach_016",
+      "verified_label": 100,
+      "verified_name": "Teach",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Teach__Teach_016.npy",
+      "original_prediction": 100,
+      "confidence": 0.8134382367134094,
+      "uncertainty": 0.519373893737793,
+      "score": 0.8134382367134094,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:04.997372+00:00",
+      "ingested_at": "2026-11-04T08:55:58.277360+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Technology/Technology_019",
+      "verified_label": 101,
+      "verified_name": "Technology",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Technology__Technology_019.npy",
+      "original_prediction": 101,
+      "confidence": 0.4028491973876953,
+      "uncertainty": 1.2571313381195068,
+      "score": 0.4028491973876953,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.005777+00:00",
+      "ingested_at": "2026-11-04T08:55:58.279992+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Technology/Technology_013",
+      "verified_label": 101,
+      "verified_name": "Technology",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Technology__Technology_013.npy",
+      "original_prediction": 101,
+      "confidence": 0.6632687449455261,
+      "uncertainty": 1.0534732341766357,
+      "score": 0.6632687449455261,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.011740+00:00",
+      "ingested_at": "2026-11-04T08:55:58.283773+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Telephone/Telephone_017",
+      "verified_label": 102,
+      "verified_name": "Telephone",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Telephone__Telephone_017.npy",
+      "original_prediction": 102,
+      "confidence": 0.40413448214530945,
+      "uncertainty": 2.023505210876465,
+      "score": 0.40413448214530945,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.020783+00:00",
+      "ingested_at": "2026-11-04T08:55:58.286758+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Tell/Tell_035",
+      "verified_label": 103,
+      "verified_name": "Tell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Tell__Tell_035.npy",
+      "original_prediction": 119,
+      "confidence": 0.37567776441574097,
+      "uncertainty": 1.7693333625793457,
+      "score": 0.37567776441574097,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.028879+00:00",
+      "ingested_at": "2026-11-04T08:55:58.289659+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Tell/Tell_025",
+      "verified_label": 103,
+      "verified_name": "Tell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Tell__Tell_025.npy",
+      "original_prediction": 103,
+      "confidence": 0.7465284466743469,
+      "uncertainty": 1.166430950164795,
+      "score": 0.7465284466743469,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.037538+00:00",
+      "ingested_at": "2026-11-04T08:55:58.292420+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Tell/Tell_026",
+      "verified_label": 103,
+      "verified_name": "Tell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Tell__Tell_026.npy",
+      "original_prediction": 103,
+      "confidence": 0.48803186416625977,
+      "uncertainty": 1.0790126323699951,
+      "score": 0.48803186416625977,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.042899+00:00",
+      "ingested_at": "2026-11-04T08:55:58.295156+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Tell/Tell_012",
+      "verified_label": 103,
+      "verified_name": "Tell",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Tell__Tell_012.npy",
+      "original_prediction": 103,
+      "confidence": 0.49939829111099243,
+      "uncertainty": 1.3271150588989258,
+      "score": 0.49939829111099243,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:05.048448+00:00",
+      "ingested_at": "2026-11-04T08:55:58.298121+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Thank you/Thank you_015",
+      "verified_label": 104,
+      "verified_name": "Thank you",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Thank you__Thank you_015.npy",
+      "original_prediction": 49,
+      "confidence": 0.5379810929298401,
+      "uncertainty": 1.6386027336120605,
+      "score": 0.5379810929298401,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.289411+00:00",
+      "ingested_at": "2026-11-04T08:55:58.300883+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Thank you/Thank you_062",
+      "verified_label": 104,
+      "verified_name": "Thank you",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Thank you__Thank you_062.npy",
+      "original_prediction": 104,
+      "confidence": 0.34889382123947144,
+      "uncertainty": 2.0535624027252197,
+      "score": 0.34889382123947144,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.317427+00:00",
+      "ingested_at": "2026-11-04T08:55:58.303604+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Greetings/Thank you/Thank you_100",
+      "verified_label": 104,
+      "verified_name": "Thank you",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Greetings__Thank you__Thank you_100.npy",
+      "original_prediction": 104,
+      "confidence": 0.9184365272521973,
+      "uncertainty": 0.32301801443099976,
+      "score": 0.9184365272521973,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.331894+00:00",
+      "ingested_at": "2026-11-04T08:55:58.306352+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Time/Time_007",
+      "verified_label": 105,
+      "verified_name": "Time",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Time__Time_007.npy",
+      "original_prediction": 17,
+      "confidence": 0.49201247096061707,
+      "uncertainty": 1.6015591621398926,
+      "score": 0.49201247096061707,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.337258+00:00",
+      "ingested_at": "2026-11-04T08:55:58.308869+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Time/Time_009",
+      "verified_label": 105,
+      "verified_name": "Time",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Time__Time_009.npy",
+      "original_prediction": 105,
+      "confidence": 0.9185730814933777,
+      "uncertainty": 0.44610852003097534,
+      "score": 0.9185730814933777,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.342905+00:00",
+      "ingested_at": "2026-11-04T08:55:58.311471+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Today/Today_033",
+      "verified_label": 106,
+      "verified_name": "Today",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Today__Today_033.npy",
+      "original_prediction": 107,
+      "confidence": 0.6518808603286743,
+      "uncertainty": 1.0631725788116455,
+      "score": 0.6518808603286743,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.356958+00:00",
+      "ingested_at": "2026-11-04T08:55:58.314012+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Today/Today_021",
+      "verified_label": 106,
+      "verified_name": "Today",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Today__Today_021.npy",
+      "original_prediction": 106,
+      "confidence": 0.2907522916793823,
+      "uncertainty": 1.8442449569702148,
+      "score": 0.2907522916793823,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.362307+00:00",
+      "ingested_at": "2026-11-04T08:55:58.316900+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Tomorrow/Tomorrow_009",
+      "verified_label": 107,
+      "verified_name": "Tomorrow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Tomorrow__Tomorrow_009.npy",
+      "original_prediction": 107,
+      "confidence": 0.5507976412773132,
+      "uncertainty": 1.530724048614502,
+      "score": 0.5507976412773132,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.387165+00:00",
+      "ingested_at": "2026-11-04T08:55:58.319520+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Tomorrow/Tomorrow_003",
+      "verified_label": 107,
+      "verified_name": "Tomorrow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Tomorrow__Tomorrow_003.npy",
+      "original_prediction": 21,
+      "confidence": 0.5016225576400757,
+      "uncertainty": 2.0454282760620117,
+      "score": 0.5016225576400757,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.392559+00:00",
+      "ingested_at": "2026-11-04T08:55:58.322153+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Tomorrow/Tomorrow_008",
+      "verified_label": 107,
+      "verified_name": "Tomorrow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Tomorrow__Tomorrow_008.npy",
+      "original_prediction": 107,
+      "confidence": 0.47353142499923706,
+      "uncertainty": 1.1074409484863281,
+      "score": 0.47353142499923706,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.397526+00:00",
+      "ingested_at": "2026-11-04T08:55:58.324805+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Us/Us_024",
+      "verified_label": 108,
+      "verified_name": "Us",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Us__Us_024.npy",
+      "original_prediction": 46,
+      "confidence": 0.2304399013519287,
+      "uncertainty": 2.0498554706573486,
+      "score": 0.2304399013519287,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.402813+00:00",
+      "ingested_at": "2026-11-04T08:55:58.327700+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Us/Us_020",
+      "verified_label": 108,
+      "verified_name": "Us",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Us__Us_020.npy",
+      "original_prediction": 108,
+      "confidence": 0.8668413758277893,
+      "uncertainty": 0.6753783226013184,
+      "score": 0.8668413758277893,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.408022+00:00",
+      "ingested_at": "2026-11-04T08:55:58.330795+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Us/Us_010",
+      "verified_label": 108,
+      "verified_name": "Us",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Us__Us_010.npy",
+      "original_prediction": 108,
+      "confidence": 0.4756317138671875,
+      "uncertainty": 1.3758084774017334,
+      "score": 0.4756317138671875,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.413268+00:00",
+      "ingested_at": "2026-11-04T08:55:58.333336+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Walk/Walk_009",
+      "verified_label": 109,
+      "verified_name": "Walk",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Walk__Walk_009.npy",
+      "original_prediction": 109,
+      "confidence": 0.8876628875732422,
+      "uncertainty": 0.43988123536109924,
+      "score": 0.8876628875732422,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:17.418593+00:00",
+      "ingested_at": "2026-11-04T08:55:58.336003+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Want/Want_005",
+      "verified_label": 110,
+      "verified_name": "Want",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Want__Want_005.npy",
+      "original_prediction": 23,
+      "confidence": 0.5980931520462036,
+      "uncertainty": 1.4721548557281494,
+      "score": 0.5980931520462036,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.069015+00:00",
+      "ingested_at": "2026-11-04T08:55:58.338830+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Want/Want_010",
+      "verified_label": 110,
+      "verified_name": "Want",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Want__Want_010.npy",
+      "original_prediction": 110,
+      "confidence": 0.517402172088623,
+      "uncertainty": 1.3884990215301514,
+      "score": 0.517402172088623,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.088222+00:00",
+      "ingested_at": "2026-11-04T08:55:58.341544+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Wash/Wash_009",
+      "verified_label": 111,
+      "verified_name": "Wash",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Wash__Wash_009.npy",
+      "original_prediction": 111,
+      "confidence": 0.7982072830200195,
+      "uncertainty": 0.811231255531311,
+      "score": 0.7982072830200195,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.093924+00:00",
+      "ingested_at": "2026-11-04T08:55:58.344543+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Wednesday/Wednesday_005",
+      "verified_label": 112,
+      "verified_name": "Wednesday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Wednesday__Wednesday_005.npy",
+      "original_prediction": 87,
+      "confidence": 0.4920826554298401,
+      "uncertainty": 1.0599616765975952,
+      "score": 0.4920826554298401,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.099537+00:00",
+      "ingested_at": "2026-11-04T08:55:58.347214+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Wednesday/Wednesday_006",
+      "verified_label": 112,
+      "verified_name": "Wednesday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Wednesday__Wednesday_006.npy",
+      "original_prediction": 112,
+      "confidence": 0.5314703583717346,
+      "uncertainty": 0.9896667003631592,
+      "score": 0.5314703583717346,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.104997+00:00",
+      "ingested_at": "2026-11-04T08:55:58.349677+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Wednesday/Wednesday_002",
+      "verified_label": 112,
+      "verified_name": "Wednesday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Wednesday__Wednesday_002.npy",
+      "original_prediction": 112,
+      "confidence": 0.7627953886985779,
+      "uncertainty": 0.8460739850997925,
+      "score": 0.7627953886985779,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.110411+00:00",
+      "ingested_at": "2026-11-04T08:55:58.352312+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/White/White_023",
+      "verified_label": 113,
+      "verified_name": "White",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__White__White_023.npy",
+      "original_prediction": 70,
+      "confidence": 0.6229510307312012,
+      "uncertainty": 1.0935466289520264,
+      "score": 0.6229510307312012,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.119063+00:00",
+      "ingested_at": "2026-11-04T08:55:58.355181+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/White/White_007",
+      "verified_label": 113,
+      "verified_name": "White",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__White__White_007.npy",
+      "original_prediction": 70,
+      "confidence": 0.3999336361885071,
+      "uncertainty": 1.5534359216690063,
+      "score": 0.3999336361885071,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.124493+00:00",
+      "ingested_at": "2026-11-04T08:55:58.357809+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Colors/White/White_033",
+      "verified_label": 113,
+      "verified_name": "White",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__White__White_033.npy",
+      "original_prediction": 71,
+      "confidence": 0.43967461585998535,
+      "uncertainty": 1.204350471496582,
+      "score": 0.43967461585998535,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.132906+00:00",
+      "ingested_at": "2026-11-04T08:55:58.360452+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/White/White_014",
+      "verified_label": 113,
+      "verified_name": "White",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__White__White_014.npy",
+      "original_prediction": 113,
+      "confidence": 0.36805257201194763,
+      "uncertainty": 1.4629662036895752,
+      "score": 0.36805257201194763,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.138411+00:00",
+      "ingested_at": "2026-11-04T08:55:58.363074+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/White/White_008",
+      "verified_label": 113,
+      "verified_name": "White",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__White__White_008.npy",
+      "original_prediction": 37,
+      "confidence": 0.3118516504764557,
+      "uncertainty": 1.888307809829712,
+      "score": 0.3118516504764557,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.143936+00:00",
+      "ingested_at": "2026-11-04T08:55:58.365871+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/Window/Window_010",
+      "verified_label": 114,
+      "verified_name": "Window",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__Window__Window_010.npy",
+      "original_prediction": 114,
+      "confidence": 0.903515100479126,
+      "uncertainty": 0.4311560392379761,
+      "score": 0.903515100479126,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.148964+00:00",
+      "ingested_at": "2026-11-04T08:55:58.368358+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Write/Write_033",
+      "verified_label": 115,
+      "verified_name": "Write",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Write__Write_033.npy",
+      "original_prediction": 115,
+      "confidence": 0.5041368007659912,
+      "uncertainty": 1.6946550607681274,
+      "score": 0.5041368007659912,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.156918+00:00",
+      "ingested_at": "2026-11-04T08:55:58.370929+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Write/Write_020",
+      "verified_label": 115,
+      "verified_name": "Write",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Write__Write_020.npy",
+      "original_prediction": 115,
+      "confidence": 0.9217355251312256,
+      "uncertainty": 0.3908493220806122,
+      "score": 0.9217355251312256,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.164927+00:00",
+      "ingested_at": "2026-11-04T08:55:58.373520+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Write/Write_026",
+      "verified_label": 115,
+      "verified_name": "Write",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Write__Write_026.npy",
+      "original_prediction": 89,
+      "confidence": 0.5338447093963623,
+      "uncertainty": 1.56400465965271,
+      "score": 0.5338447093963623,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.170042+00:00",
+      "ingested_at": "2026-11-04T08:55:58.376315+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Verbs/Write/Write_013",
+      "verified_label": 115,
+      "verified_name": "Write",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Verbs__Write__Write_013.npy",
+      "original_prediction": 115,
+      "confidence": 0.7028294205665588,
+      "uncertainty": 1.0273265838623047,
+      "score": 0.7028294205665588,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.187469+00:00",
+      "ingested_at": "2026-11-04T08:55:58.379125+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Yellow/Yellow_022",
+      "verified_label": 117,
+      "verified_name": "Yellow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Yellow__Yellow_022.npy",
+      "original_prediction": 9,
+      "confidence": 0.8182364106178284,
+      "uncertainty": 0.8594111204147339,
+      "score": 0.8182364106178284,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.203673+00:00",
+      "ingested_at": "2026-11-04T08:55:58.381879+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Yellow/Yellow_033",
+      "verified_label": 117,
+      "verified_name": "Yellow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Yellow__Yellow_033.npy",
+      "original_prediction": 118,
+      "confidence": 0.5953502058982849,
+      "uncertainty": 1.1373506784439087,
+      "score": 0.5953502058982849,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:30.208938+00:00",
+      "ingested_at": "2026-11-04T08:55:58.384422+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Colors/Yellow/Yellow_035",
+      "verified_label": 117,
+      "verified_name": "Yellow",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Colors__Yellow__Yellow_035.npy",
+      "original_prediction": 118,
+      "confidence": 0.7950146198272705,
+      "uncertainty": 0.8449836373329163,
+      "score": 0.7950146198272705,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.343242+00:00",
+      "ingested_at": "2026-11-04T08:55:58.387574+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Yesterday/Yesterday_009",
+      "verified_label": 118,
+      "verified_name": "Yesterday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Yesterday__Yesterday_009.npy",
+      "original_prediction": 118,
+      "confidence": 0.8520399928092957,
+      "uncertainty": 0.6266419887542725,
+      "score": 0.8520399928092957,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.349495+00:00",
+      "ingested_at": "2026-11-04T08:55:58.390499+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Days/Yesterday/Yesterday_007",
+      "verified_label": 118,
+      "verified_name": "Yesterday",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Days__Yesterday__Yesterday_007.npy",
+      "original_prediction": 118,
+      "confidence": 0.6064238548278809,
+      "uncertainty": 1.544138789176941,
+      "score": 0.6064238548278809,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.354975+00:00",
+      "ingested_at": "2026-11-04T08:55:58.393227+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/You/You_050",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_050.npy",
+      "original_prediction": 119,
+      "confidence": 0.4011414647102356,
+      "uncertainty": 1.5756897926330566,
+      "score": 0.4011414647102356,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.360291+00:00",
+      "ingested_at": "2026-11-04T08:55:58.397022+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Nouns/You/You_048",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_048.npy",
+      "original_prediction": 119,
+      "confidence": 0.6670897603034973,
+      "uncertainty": 1.070300579071045,
+      "score": 0.6670897603034973,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.368608+00:00",
+      "ingested_at": "2026-11-04T08:55:58.399809+00:00",
+      "used_in_rounds": []
+    },
+    {
+      "sample_id": "Nouns/You/You_057",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_057.npy",
+      "original_prediction": 61,
+      "confidence": 0.5644879937171936,
+      "uncertainty": 0.9336749315261841,
+      "score": 0.5644879937171936,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.373947+00:00",
+      "ingested_at": "2026-11-04T08:55:58.402677+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/You/You_036",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_036.npy",
+      "original_prediction": 119,
+      "confidence": 0.5541520118713379,
+      "uncertainty": 1.110370397567749,
+      "score": 0.5541520118713379,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.379479+00:00",
+      "ingested_at": "2026-11-04T08:55:58.406919+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/You/You_021",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_021.npy",
+      "original_prediction": 119,
+      "confidence": 0.7312654852867126,
+      "uncertainty": 1.2138259410858154,
+      "score": 0.7312654852867126,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.402319+00:00",
+      "ingested_at": "2026-11-04T08:55:58.409591+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "Nouns/You/You_020",
+      "verified_label": 119,
+      "verified_name": "You",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/Nouns__You__You_020.npy",
+      "original_prediction": 119,
+      "confidence": 0.7901780605316162,
+      "uncertainty": 0.9581760168075562,
+      "score": 0.7901780605316162,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.407670+00:00",
+      "ingested_at": "2026-11-04T08:55:58.412264+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Younger bro/Younger bro_020",
+      "verified_label": 120,
+      "verified_name": "Younger bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Younger bro__Younger bro_020.npy",
+      "original_prediction": 120,
+      "confidence": 0.8464993834495544,
+      "uncertainty": 0.6481607556343079,
+      "score": 0.8464993834495544,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.413027+00:00",
+      "ingested_at": "2026-11-04T08:55:58.414881+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Younger bro/Younger bro_008",
+      "verified_label": 120,
+      "verified_name": "Younger bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Younger bro__Younger bro_008.npy",
+      "original_prediction": 31,
+      "confidence": 0.7237960696220398,
+      "uncertainty": 0.8665249347686768,
+      "score": 0.7237960696220398,
+      "user_action": "correct_topk",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.418459+00:00",
+      "ingested_at": "2026-11-04T08:55:58.417726+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    },
+    {
+      "sample_id": "People/Younger bro/Younger bro_023",
+      "verified_label": 120,
+      "verified_name": "Younger bro",
+      "tensor_path": "/content/drive/MyDrive/SSL400/ssl400-research/data/processed/sequences/People__Younger bro__Younger bro_023.npy",
+      "original_prediction": 120,
+      "confidence": 0.9202674627304077,
+      "uncertainty": 0.39155855774879456,
+      "score": 0.9202674627304077,
+      "user_action": "confirm_top1",
+      "model_version": "stgcn_ssl400_seed42",
+      "source_split": "stream",
+      "session_id": "20261104T085254Z",
+      "audit_timestamp": "2026-11-04T08:55:35.423881+00:00",
+      "ingested_at": "2026-11-04T08:55:58.420397+00:00",
+      "used_in_rounds": [
+        1
+      ]
+    }
+  ]
+}

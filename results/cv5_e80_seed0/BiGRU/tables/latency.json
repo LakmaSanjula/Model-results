@@ -1,0 +1,16 @@
+{
+ "BiGRU": {
+  "weights": "/content/drive/MyDrive/drive_upload/baseline_bigru/final_83signs/model.pt",
+  "size_mb": 2.249065,
+  "cpu": {
+   "mean_ms": 5.1524244650318,
+   "p50_ms": 5.028594500345207,
+   "p95_ms": 6.186743249327263
+  },
+  "gpu": {
+   "mean_ms": 1.0411758349982847,
+   "p50_ms": 1.0889565000979928,
+   "p95_ms": 1.1637329495897575
+  }
+ }
+}

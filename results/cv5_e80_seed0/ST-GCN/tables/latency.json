@@ -1,0 +1,16 @@
+{
+ "ST-GCN": {
+  "weights": "/content/drive/MyDrive/drive_upload/results/cv5_e80_seed0/ST-GCN/fold_1/model.pt",
+  "size_mb": 4.530921,
+  "cpu": {
+   "mean_ms": 25.061478384996008,
+   "p50_ms": 24.13839900009407,
+   "p95_ms": 31.39906590004101
+  },
+  "gpu": {
+   "mean_ms": 3.1511145000058605,
+   "p50_ms": 3.0254380003498227,
+   "p95_ms": 3.8788111497979108
+  }
+ }
+}

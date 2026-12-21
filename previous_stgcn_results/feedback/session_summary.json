@@ -1,0 +1,23 @@
+{
+  "session_id": "20261104T085254Z",
+  "audit_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/feedback/verification_audit.jsonl",
+  "verified_queue_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/feedback/verified_queue.jsonl",
+  "n_total": 431,
+  "n_auto_accept": 123,
+  "n_verify_prompted": 308,
+  "n_confirm_top1": 170,
+  "n_correct_topk": 90,
+  "n_reject_unresolved": 48,
+  "n_verified_for_replay": 260,
+  "sum_verify_time_sec": 0.0,
+  "n_labeled": 431,
+  "n_model_correct": 289,
+  "n_auto_accept_correct": 119,
+  "n_system_correct": 379,
+  "auto_accept_rate": 0.2853828306264501,
+  "verify_rate": 0.7146171693735499,
+  "mean_time_to_verify_sec": 0.0,
+  "model_only_accuracy": 0.6705336426914154,
+  "system_accuracy": 0.8793503480278422,
+  "auto_accept_error_rate": 0.03252032520325199
+}

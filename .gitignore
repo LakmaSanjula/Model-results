@@ -1,0 +1,37 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Jupyter / Colab ----
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ---- Duplicate bundles ----
+# The *_figures_tables.zip files are downloads of figures/ and tables/,
+# which are already committed as individual files.
+results/**/*_figures_tables.zip
+
+# ---- Quick-test runs (QUICK_TEST = True) ----
+results/*quick*/
+results/*QUICK*/
+
+# ---- Secrets / credentials ----
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials*.json
+client_secret*.json
+token*.json
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,3032 @@
+[
+  {
+    "threshold": 0.004873533733189106,
+    "coverage": 0.0033003300330033004,
+    "selective_risk": 0.0,
+    "n_accepted": 1.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.9,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.007072561886161566,
+    "coverage": 0.006600660066006601,
+    "selective_risk": 0.0,
+    "n_accepted": 2.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.6837722339831621,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.012905362993478775,
+    "coverage": 0.009900990099009901,
+    "selective_risk": 0.0,
+    "n_accepted": 3.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.5358411166387221,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.022468755021691322,
+    "coverage": 0.013201320132013201,
+    "selective_risk": 0.0,
+    "n_accepted": 4.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.4376586748096509,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.031787969172000885,
+    "coverage": 0.0165016501650165,
+    "selective_risk": 0.0,
+    "n_accepted": 5.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.36904265551980675,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.03350071609020233,
+    "coverage": 0.019801980198019802,
+    "selective_risk": 0.0,
+    "n_accepted": 6.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.31870793094203875,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.04382837191224098,
+    "coverage": 0.0231023102310231,
+    "selective_risk": 0.0,
+    "n_accepted": 7.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.28031432699884795,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.05277164280414581,
+    "coverage": 0.026402640264026403,
+    "selective_risk": 0.0,
+    "n_accepted": 8.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.25010579066754424,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.057400912046432495,
+    "coverage": 0.0297029702970297,
+    "selective_risk": 0.0,
+    "n_accepted": 9.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.22573631731887292,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.0580797903239727,
+    "coverage": 0.033003300330033,
+    "selective_risk": 0.0,
+    "n_accepted": 10.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2056717652757185,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.0597677007317543,
+    "coverage": 0.036303630363036306,
+    "selective_risk": 0.0,
+    "n_accepted": 11.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18886916921031294,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.06444213539361954,
+    "coverage": 0.039603960396039604,
+    "selective_risk": 0.0,
+    "n_accepted": 12.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1745958147319816,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.06486522406339645,
+    "coverage": 0.0429042904290429,
+    "selective_risk": 0.0,
+    "n_accepted": 13.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1623223599317081,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.06725344806909561,
+    "coverage": 0.0462046204620462,
+    "selective_risk": 0.0,
+    "n_accepted": 14.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15165710175592792,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.06882615387439728,
+    "coverage": 0.04950495049504951,
+    "selective_risk": 0.0,
+    "n_accepted": 15.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1423041014091059,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.0695914775133133,
+    "coverage": 0.052805280528052806,
+    "selective_risk": 0.0,
+    "n_accepted": 16.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13403567663993468,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.0702022835612297,
+    "coverage": 0.056105610561056105,
+    "selective_risk": 0.0,
+    "n_accepted": 17.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12667383761715667,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.07040005922317505,
+    "coverage": 0.0594059405940594,
+    "selective_risk": 0.0,
+    "n_accepted": 18.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12007745643089296,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.07365648448467255,
+    "coverage": 0.0627062706270627,
+    "selective_risk": 0.0,
+    "n_accepted": 19.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11413320958991738,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.07493571937084198,
+    "coverage": 0.066006600660066,
+    "selective_risk": 0.0,
+    "n_accepted": 20.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.10874906186625448,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.07506365329027176,
+    "coverage": 0.06930693069306931,
+    "selective_risk": 0.0,
+    "n_accepted": 21.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.10384949805339538,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.08626389503479004,
+    "coverage": 0.07260726072607261,
+    "selective_risk": 0.0,
+    "n_accepted": 22.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0993719797887215,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.09033773839473724,
+    "coverage": 0.07590759075907591,
+    "selective_risk": 0.0,
+    "n_accepted": 23.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0952642757650703,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.09225785732269287,
+    "coverage": 0.07920792079207921,
+    "selective_risk": 0.0,
+    "n_accepted": 24.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.09148242434831322,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.09472838789224625,
+    "coverage": 0.08250825082508251,
+    "selective_risk": 0.0,
+    "n_accepted": 25.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08798916064409026,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.0970970094203949,
+    "coverage": 0.0858085808580858,
+    "selective_risk": 0.0,
+    "n_accepted": 26.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08475268912261102,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.10268452018499374,
+    "coverage": 0.0891089108910891,
+    "selective_risk": 0.0,
+    "n_accepted": 27.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08174571643437148,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.10393619537353516,
+    "coverage": 0.0924092409240924,
+    "selective_risk": 0.0,
+    "n_accepted": 28.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0789446823105183,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.1077423170208931,
+    "coverage": 0.09570957095709572,
+    "selective_risk": 0.0,
+    "n_accepted": 29.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0763291428126138,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.10854049772024155,
+    "coverage": 0.09900990099009901,
+    "selective_risk": 0.0,
+    "n_accepted": 30.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07388127187120651,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.11120337247848511,
+    "coverage": 0.10231023102310231,
+    "selective_risk": 0.0,
+    "n_accepted": 31.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0715854554805256,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.11446727812290192,
+    "coverage": 0.10561056105610561,
+    "selective_risk": 0.0,
+    "n_accepted": 32.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06942795907030104,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.11656632274389267,
+    "coverage": 0.10891089108910891,
+    "selective_risk": 0.0,
+    "n_accepted": 33.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06739665311678013,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.12871868908405304,
+    "coverage": 0.11221122112211221,
+    "selective_risk": 0.0,
+    "n_accepted": 34.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06548078543946283,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.12893056869506836,
+    "coverage": 0.11551155115511551,
+    "selective_risk": 0.0,
+    "n_accepted": 35.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06367079117605853,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.1289687156677246,
+    "coverage": 0.1188118811881188,
+    "selective_risk": 0.0,
+    "n_accepted": 36.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06195813336018576,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.13631494343280792,
+    "coverage": 0.12211221122112212,
+    "selective_risk": 0.0,
+    "n_accepted": 37.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06033516850453056,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.14048348367214203,
+    "coverage": 0.1254125412541254,
+    "selective_risk": 0.0,
+    "n_accepted": 38.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05879503273193324,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.143851637840271,
+    "coverage": 0.12871287128712872,
+    "selective_risk": 0.0,
+    "n_accepted": 39.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05733154488211479,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.14509831368923187,
+    "coverage": 0.132013201320132,
+    "selective_risk": 0.0,
+    "n_accepted": 40.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.055939123714076625,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.14754067361354828,
+    "coverage": 0.1353135313531353,
+    "selective_risk": 0.0,
+    "n_accepted": 41.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05461271686920599,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.1552414447069168,
+    "coverage": 0.13861386138613863,
+    "selective_risk": 0.0,
+    "n_accepted": 42.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05334773969181027,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.15530246496200562,
+    "coverage": 0.1419141914191419,
+    "selective_risk": 0.0,
+    "n_accepted": 43.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05214002234776158,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.15676145255565643,
+    "coverage": 0.14521452145214522,
+    "selective_risk": 0.0,
+    "n_accepted": 44.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05098576395752708,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.15871602296829224,
+    "coverage": 0.1485148514851485,
+    "selective_risk": 0.0,
+    "n_accepted": 45.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04988149268185629,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.16666856408119202,
+    "coverage": 0.15181518151815182,
+    "selective_risk": 0.0,
+    "n_accepted": 46.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.048824030878129414,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.17213402688503265,
+    "coverage": 0.1551155115511551,
+    "selective_risk": 0.0,
+    "n_accepted": 47.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.047810464591592154,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.17473512887954712,
+    "coverage": 0.15841584158415842,
+    "selective_risk": 0.0,
+    "n_accepted": 48.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04683811676521245,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.17567019164562225,
+    "coverage": 0.1617161716171617,
+    "selective_risk": 0.0,
+    "n_accepted": 49.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04590452365000605,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.17836235463619232,
+    "coverage": 0.16501650165016502,
+    "selective_risk": 0.0,
+    "n_accepted": 50.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04500741397856405,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.18555106222629547,
+    "coverage": 0.16831683168316833,
+    "selective_risk": 0.0,
+    "n_accepted": 51.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04414469053147086,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.20885436236858368,
+    "coverage": 0.1716171617161716,
+    "selective_risk": 0.0,
+    "n_accepted": 52.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04331441378194217,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.2224699854850769,
+    "coverage": 0.17491749174917492,
+    "selective_risk": 0.0,
+    "n_accepted": 53.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.042514787350422786,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.22598861157894135,
+    "coverage": 0.1782178217821782,
+    "selective_risk": 0.0,
+    "n_accepted": 54.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.041744145039734955,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.22913877665996552,
+    "coverage": 0.18151815181518152,
+    "selective_risk": 0.0,
+    "n_accepted": 55.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04100093925400223,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.24431607127189636,
+    "coverage": 0.1848184818481848,
+    "selective_risk": 0.0,
+    "n_accepted": 56.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.04028373063207806,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.24697555601596832,
+    "coverage": 0.18811881188118812,
+    "selective_risk": 0.0,
+    "n_accepted": 57.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.039591178749462004,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.26422053575515747,
+    "coverage": 0.19141914191419143,
+    "selective_risk": 0.0,
+    "n_accepted": 58.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03892203376240791,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.2695363461971283,
+    "coverage": 0.19471947194719472,
+    "selective_risk": 0.0,
+    "n_accepted": 59.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.038275128884703684,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.2698207199573517,
+    "coverage": 0.19801980198019803,
+    "selective_risk": 0.0,
+    "n_accepted": 60.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03764937360191141,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.2745077311992645,
+    "coverage": 0.20132013201320131,
+    "selective_risk": 0.0,
+    "n_accepted": 61.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03704374754009743,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.27506616711616516,
+    "coverage": 0.20462046204620463,
+    "selective_risk": 0.0,
+    "n_accepted": 62.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03645729491658005,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.2832071781158447,
+    "coverage": 0.2079207920792079,
+    "selective_risk": 0.0,
+    "n_accepted": 63.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03588911950925004,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.28356242179870605,
+    "coverage": 0.21122112211221122,
+    "selective_risk": 0.0,
+    "n_accepted": 64.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.035338380088800796,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.29179292917251587,
+    "coverage": 0.2145214521452145,
+    "selective_risk": 0.0,
+    "n_accepted": 65.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0348042862649295,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3098929822444916,
+    "coverage": 0.21782178217821782,
+    "selective_risk": 0.0,
+    "n_accepted": 66.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.03428609470339516,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.31405219435691833,
+    "coverage": 0.22112211221122113,
+    "selective_risk": 0.0,
+    "n_accepted": 67.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.033783105675874774,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.31769490242004395,
+    "coverage": 0.22442244224422442,
+    "selective_risk": 0.0,
+    "n_accepted": 68.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.033294659908957996,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3222047686576843,
+    "coverage": 0.22772277227722773,
+    "selective_risk": 0.0,
+    "n_accepted": 69.0,
+    "n_errors": 0.0,
+    "n_total": 303.0,
+    "risk_upper": 0.032820135702455525,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.32293960452079773,
+    "coverage": 0.23102310231023102,
+    "selective_risk": 0.014285714285714285,
+    "n_accepted": 70.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05443299216070707,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.32897570729255676,
+    "coverage": 0.23432343234323433,
+    "selective_risk": 0.014084507042253521,
+    "n_accepted": 71.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05368191334154492,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3374193012714386,
+    "coverage": 0.2376237623762376,
+    "selective_risk": 0.013888888888888888,
+    "n_accepted": 72.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05295127552324029,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3381347954273224,
+    "coverage": 0.24092409240924093,
+    "selective_risk": 0.0136986301369863,
+    "n_accepted": 73.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05224025560132451,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.34038662910461426,
+    "coverage": 0.24422442244224424,
+    "selective_risk": 0.013513513513513514,
+    "n_accepted": 74.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.051548074069747755,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3503892123699188,
+    "coverage": 0.24752475247524752,
+    "selective_risk": 0.013333333333333334,
+    "n_accepted": 75.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.05087399217249879,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3624042868614197,
+    "coverage": 0.2508250825082508,
+    "selective_risk": 0.013157894736842105,
+    "n_accepted": 76.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.050217309275610154,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3721705973148346,
+    "coverage": 0.25412541254125415,
+    "selective_risk": 0.012987012987012988,
+    "n_accepted": 77.0,
+    "n_errors": 1.0,
+    "n_total": 303.0,
+    "risk_upper": 0.049577360439912364,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.37708744406700134,
+    "coverage": 0.25742574257425743,
+    "selective_risk": 0.02564102564102564,
+    "n_accepted": 78.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0667947394365486,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.37998145818710327,
+    "coverage": 0.2607260726072607,
+    "selective_risk": 0.02531645569620253,
+    "n_accepted": 79.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06596707569536621,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.3856912851333618,
+    "coverage": 0.264026402640264,
+    "selective_risk": 0.025,
+    "n_accepted": 80.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06515966699162976,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.4062750041484833,
+    "coverage": 0.26732673267326734,
+    "selective_risk": 0.024691358024691357,
+    "n_accepted": 81.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06437177897010234,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.41952064633369446,
+    "coverage": 0.2706270627062706,
+    "selective_risk": 0.024390243902439025,
+    "n_accepted": 82.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06360271234140677,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.42324286699295044,
+    "coverage": 0.2739273927392739,
+    "selective_risk": 0.024096385542168676,
+    "n_accepted": 83.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06285180081426027,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.4315640330314636,
+    "coverage": 0.27722772277227725,
+    "selective_risk": 0.023809523809523808,
+    "n_accepted": 84.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06211840917228241,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.43183985352516174,
+    "coverage": 0.28052805280528054,
+    "selective_risk": 0.023529411764705882,
+    "n_accepted": 85.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06140193148372266,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.45145511627197266,
+    "coverage": 0.2838283828382838,
+    "selective_risk": 0.023255813953488372,
+    "n_accepted": 86.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06070178943351451,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.461214542388916,
+    "coverage": 0.2871287128712871,
+    "selective_risk": 0.022988505747126436,
+    "n_accepted": 87.0,
+    "n_errors": 2.0,
+    "n_total": 303.0,
+    "risk_upper": 0.060017430768017174,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.46421992778778076,
+    "coverage": 0.29042904290429045,
+    "selective_risk": 0.03409090909090909,
+    "n_accepted": 88.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07434118491086524,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.4771631360054016,
+    "coverage": 0.29372937293729373,
+    "selective_risk": 0.033707865168539325,
+    "n_accepted": 89.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07352329029484406,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.48593682050704956,
+    "coverage": 0.297029702970297,
+    "selective_risk": 0.03333333333333333,
+    "n_accepted": 90.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07272319128825785,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.48919016122817993,
+    "coverage": 0.30033003300330036,
+    "selective_risk": 0.03296703296703297,
+    "n_accepted": 91.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07194031352617469,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5053585767745972,
+    "coverage": 0.30363036303630364,
+    "selective_risk": 0.03260869565217391,
+    "n_accepted": 92.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07117410709031374,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5167596936225891,
+    "coverage": 0.3069306930693069,
+    "selective_risk": 0.03225806451612903,
+    "n_accepted": 93.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07042404522249504,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5265783071517944,
+    "coverage": 0.3102310231023102,
+    "selective_risk": 0.031914893617021274,
+    "n_accepted": 94.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06968962311846578,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5303696393966675,
+    "coverage": 0.31353135313531355,
+    "selective_risk": 0.031578947368421054,
+    "n_accepted": 95.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0689703567963067,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5351768732070923,
+    "coverage": 0.31683168316831684,
+    "selective_risk": 0.03125,
+    "n_accepted": 96.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06826578203409536,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5402458310127258,
+    "coverage": 0.3201320132013201,
+    "selective_risk": 0.030927835051546393,
+    "n_accepted": 97.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06757545337193252,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5436663627624512,
+    "coverage": 0.3234323432343234,
+    "selective_risk": 0.030612244897959183,
+    "n_accepted": 98.0,
+    "n_errors": 3.0,
+    "n_total": 303.0,
+    "risk_upper": 0.06689894317382891,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5557904243469238,
+    "coverage": 0.32673267326732675,
+    "selective_risk": 0.04040404040404041,
+    "n_accepted": 99.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07912279089487922,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5650357604026794,
+    "coverage": 0.33003300330033003,
+    "selective_risk": 0.04,
+    "n_accepted": 100.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07834752930811414,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5731744170188904,
+    "coverage": 0.3333333333333333,
+    "selective_risk": 0.039603960396039604,
+    "n_accepted": 101.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07758730786404963,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.5751150846481323,
+    "coverage": 0.33663366336633666,
+    "selective_risk": 0.0392156862745098,
+    "n_accepted": 102.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07684169323834199,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.590301513671875,
+    "coverage": 0.33993399339933994,
+    "selective_risk": 0.038834951456310676,
+    "n_accepted": 103.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07611026858892987,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6034446358680725,
+    "coverage": 0.3432343234323432,
+    "selective_risk": 0.038461538461538464,
+    "n_accepted": 104.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07539263278001361,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6041913032531738,
+    "coverage": 0.3465346534653465,
+    "selective_risk": 0.0380952380952381,
+    "n_accepted": 105.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0746883996494544,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6085705161094666,
+    "coverage": 0.34983498349834985,
+    "selective_risk": 0.03773584905660377,
+    "n_accepted": 106.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07399719731678614,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6170675158500671,
+    "coverage": 0.35313531353135313,
+    "selective_risk": 0.037383177570093455,
+    "n_accepted": 107.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07331866752923845,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.621734619140625,
+    "coverage": 0.3564356435643564,
+    "selective_risk": 0.037037037037037035,
+    "n_accepted": 108.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07265246504335754,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6387515664100647,
+    "coverage": 0.35973597359735976,
+    "selective_risk": 0.03669724770642202,
+    "n_accepted": 109.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07199825703998566,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6453620195388794,
+    "coverage": 0.36303630363036304,
+    "selective_risk": 0.03636363636363636,
+    "n_accepted": 110.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0713557225705188,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6477669477462769,
+    "coverage": 0.36633663366336633,
+    "selective_risk": 0.036036036036036036,
+    "n_accepted": 111.0,
+    "n_errors": 4.0,
+    "n_total": 303.0,
+    "risk_upper": 0.07072455203250964,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6491224765777588,
+    "coverage": 0.3696369636963696,
+    "selective_risk": 0.044642857142857144,
+    "n_accepted": 112.0,
+    "n_errors": 5.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08123433693413898,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6507420539855957,
+    "coverage": 0.37293729372937295,
+    "selective_risk": 0.04424778761061947,
+    "n_accepted": 113.0,
+    "n_errors": 5.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08052922376216888,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6685653328895569,
+    "coverage": 0.37623762376237624,
+    "selective_risk": 0.05263157894736842,
+    "n_accepted": 114.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.09055361543962313,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6762361526489258,
+    "coverage": 0.3795379537953795,
+    "selective_risk": 0.05217391304347826,
+    "n_accepted": 115.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08978196628566001,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6838333606719971,
+    "coverage": 0.38283828382838286,
+    "selective_risk": 0.05172413793103448,
+    "n_accepted": 116.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.0890233522232425,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.6911431550979614,
+    "coverage": 0.38613861386138615,
+    "selective_risk": 0.05128205128205128,
+    "n_accepted": 117.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08827744585373587,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7040401101112366,
+    "coverage": 0.38943894389438943,
+    "selective_risk": 0.05084745762711865,
+    "n_accepted": 118.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08754393064731802,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7277120351791382,
+    "coverage": 0.3927392739273927,
+    "selective_risk": 0.05042016806722689,
+    "n_accepted": 119.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08682250049585685,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7291531562805176,
+    "coverage": 0.39603960396039606,
+    "selective_risk": 0.05,
+    "n_accepted": 120.0,
+    "n_errors": 6.0,
+    "n_total": 303.0,
+    "risk_upper": 0.08611285928767048,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7316232323646545,
+    "coverage": 0.39933993399339934,
+    "selective_risk": 0.05785123966942149,
+    "n_accepted": 121.0,
+    "n_errors": 7.0,
+    "n_total": 303.0,
+    "risk_upper": 0.09536342050772798,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7391571402549744,
+    "coverage": 0.40264026402640263,
+    "selective_risk": 0.06557377049180328,
+    "n_accepted": 122.0,
+    "n_errors": 8.0,
+    "n_total": 303.0,
+    "risk_upper": 0.10433189354266836,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.750228226184845,
+    "coverage": 0.40594059405940597,
+    "selective_risk": 0.06504065040650407,
+    "n_accepted": 123.0,
+    "n_errors": 8.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1035012823392812,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7666422128677368,
+    "coverage": 0.40924092409240925,
+    "selective_risk": 0.07258064516129033,
+    "n_accepted": 124.0,
+    "n_errors": 9.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11215433747370572,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7694284915924072,
+    "coverage": 0.41254125412541254,
+    "selective_risk": 0.072,
+    "n_accepted": 125.0,
+    "n_errors": 9.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11127627646466674,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7743860483169556,
+    "coverage": 0.4158415841584158,
+    "selective_risk": 0.07142857142857142,
+    "n_accepted": 126.0,
+    "n_errors": 9.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11041185016313747,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7789211273193359,
+    "coverage": 0.41914191419141916,
+    "selective_risk": 0.07086614173228346,
+    "n_accepted": 127.0,
+    "n_errors": 9.0,
+    "n_total": 303.0,
+    "risk_upper": 0.10956074360714908,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.7891470789909363,
+    "coverage": 0.42244224422442245,
+    "selective_risk": 0.078125,
+    "n_accepted": 128.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11781360299245108,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8028520941734314,
+    "coverage": 0.42574257425742573,
+    "selective_risk": 0.07751937984496124,
+    "n_accepted": 129.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11692001388680093,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8249492049217224,
+    "coverage": 0.429042904290429,
+    "selective_risk": 0.07692307692307693,
+    "n_accepted": 130.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11603987039063411,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8306918144226074,
+    "coverage": 0.43234323432343236,
+    "selective_risk": 0.07633587786259542,
+    "n_accepted": 131.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11517287148168254,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8462828397750854,
+    "coverage": 0.43564356435643564,
+    "selective_risk": 0.07575757575757576,
+    "n_accepted": 132.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11431872505126474,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8568578362464905,
+    "coverage": 0.4389438943894389,
+    "selective_risk": 0.07518796992481203,
+    "n_accepted": 133.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11347714757700193,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8597970604896545,
+    "coverage": 0.44224422442244227,
+    "selective_risk": 0.07462686567164178,
+    "n_accepted": 134.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11264786380983924,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8623415231704712,
+    "coverage": 0.44554455445544555,
+    "selective_risk": 0.07407407407407407,
+    "n_accepted": 135.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11183060647464868,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.87321937084198,
+    "coverage": 0.44884488448844884,
+    "selective_risk": 0.07352941176470588,
+    "n_accepted": 136.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11102511598373144,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.894199550151825,
+    "coverage": 0.4521452145214521,
+    "selective_risk": 0.072992700729927,
+    "n_accepted": 137.0,
+    "n_errors": 10.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1102311401625765,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8962004780769348,
+    "coverage": 0.45544554455445546,
+    "selective_risk": 0.07971014492753623,
+    "n_accepted": 138.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11782582876353055,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.8987360596656799,
+    "coverage": 0.45874587458745875,
+    "selective_risk": 0.07913669064748201,
+    "n_accepted": 139.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1169957474501381,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9113553762435913,
+    "coverage": 0.46204620462046203,
+    "selective_risk": 0.07857142857142857,
+    "n_accepted": 140.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11617727370031873,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9246976971626282,
+    "coverage": 0.46534653465346537,
+    "selective_risk": 0.07801418439716312,
+    "n_accepted": 141.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11537016587138955,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9339173436164856,
+    "coverage": 0.46864686468646866,
+    "selective_risk": 0.07746478873239436,
+    "n_accepted": 142.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.11457418897761643,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.938835620880127,
+    "coverage": 0.47194719471947194,
+    "selective_risk": 0.07692307692307693,
+    "n_accepted": 143.0,
+    "n_errors": 11.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1137891144626912,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9444514513015747,
+    "coverage": 0.4752475247524752,
+    "selective_risk": 0.08333333333333333,
+    "n_accepted": 144.0,
+    "n_errors": 12.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12099064650086083,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.948864758014679,
+    "coverage": 0.47854785478547857,
+    "selective_risk": 0.0896551724137931,
+    "n_accepted": 145.0,
+    "n_errors": 13.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12804028736079595,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9547427892684937,
+    "coverage": 0.48184818481848185,
+    "selective_risk": 0.08904109589041095,
+    "n_accepted": 146.0,
+    "n_errors": 13.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12718182795384822,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9576495885848999,
+    "coverage": 0.48514851485148514,
+    "selective_risk": 0.08843537414965986,
+    "n_accepted": 147.0,
+    "n_errors": 13.0,
+    "n_total": 303.0,
+    "risk_upper": 0.12633479594950944,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9595389366149902,
+    "coverage": 0.4884488448844885,
+    "selective_risk": 0.08783783783783784,
+    "n_accepted": 148.0,
+    "n_errors": 13.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1254989648331429,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9617714285850525,
+    "coverage": 0.49174917491749176,
+    "selective_risk": 0.09395973154362416,
+    "n_accepted": 149.0,
+    "n_errors": 14.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13228761806882663,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.96216881275177,
+    "coverage": 0.49504950495049505,
+    "selective_risk": 0.09333333333333334,
+    "n_accepted": 150.0,
+    "n_errors": 14.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13142439635566042,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.9814043641090393,
+    "coverage": 0.49834983498349833,
+    "selective_risk": 0.09271523178807947,
+    "n_accepted": 151.0,
+    "n_errors": 14.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13057235985907578,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 0.982606828212738,
+    "coverage": 0.5016501650165016,
+    "selective_risk": 0.09868421052631579,
+    "n_accepted": 152.0,
+    "n_errors": 15.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13715592795804454,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.002664566040039,
+    "coverage": 0.504950495049505,
+    "selective_risk": 0.09803921568627451,
+    "n_accepted": 153.0,
+    "n_errors": 15.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13627866128376723,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0080724954605103,
+    "coverage": 0.5082508250825083,
+    "selective_risk": 0.09740259740259741,
+    "n_accepted": 154.0,
+    "n_errors": 15.0,
+    "n_total": 303.0,
+    "risk_upper": 0.13541253772771933,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.021795392036438,
+    "coverage": 0.5115511551155115,
+    "selective_risk": 0.1032258064516129,
+    "n_accepted": 155.0,
+    "n_errors": 16.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14180406699295417,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0280821323394775,
+    "coverage": 0.5148514851485149,
+    "selective_risk": 0.10897435897435898,
+    "n_accepted": 156.0,
+    "n_errors": 17.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1480809781940211,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0324550867080688,
+    "coverage": 0.5181518151815182,
+    "selective_risk": 0.10828025477707007,
+    "n_accepted": 157.0,
+    "n_errors": 17.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14715853970104104,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0324584245681763,
+    "coverage": 0.5214521452145214,
+    "selective_risk": 0.10759493670886076,
+    "n_accepted": 158.0,
+    "n_errors": 17.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14624751328161395,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0325157642364502,
+    "coverage": 0.5247524752475248,
+    "selective_risk": 0.11320754716981132,
+    "n_accepted": 159.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15235112415784238,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0362082719802856,
+    "coverage": 0.528052805280528,
+    "selective_risk": 0.1125,
+    "n_accepted": 160.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15142000211513776,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0371947288513184,
+    "coverage": 0.5313531353135313,
+    "selective_risk": 0.11180124223602485,
+    "n_accepted": 161.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15050018302681487,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.038703203201294,
+    "coverage": 0.5346534653465347,
+    "selective_risk": 0.1111111111111111,
+    "n_accepted": 162.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14959146250558608,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0416141748428345,
+    "coverage": 0.5379537953795379,
+    "selective_risk": 0.11042944785276074,
+    "n_accepted": 163.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14869364105775365,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0444642305374146,
+    "coverage": 0.5412541254125413,
+    "selective_risk": 0.10975609756097561,
+    "n_accepted": 164.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14780652393777488,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0546822547912598,
+    "coverage": 0.5445544554455446,
+    "selective_risk": 0.10909090909090909,
+    "n_accepted": 165.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14692992100797758,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.056911587715149,
+    "coverage": 0.5478547854785478,
+    "selective_risk": 0.10843373493975904,
+    "n_accepted": 166.0,
+    "n_errors": 18.0,
+    "n_total": 303.0,
+    "risk_upper": 0.14606364660321422,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0745136737823486,
+    "coverage": 0.5511551155115512,
+    "selective_risk": 0.11377245508982035,
+    "n_accepted": 167.0,
+    "n_errors": 19.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1518580893860204,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0776256322860718,
+    "coverage": 0.5544554455445545,
+    "selective_risk": 0.1130952380952381,
+    "n_accepted": 168.0,
+    "n_errors": 19.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15097364785241527,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.0944238901138306,
+    "coverage": 0.5577557755775577,
+    "selective_risk": 0.11834319526627218,
+    "n_accepted": 169.0,
+    "n_errors": 20.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1566479009407616,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1110031604766846,
+    "coverage": 0.5610561056105611,
+    "selective_risk": 0.11764705882352941,
+    "n_accepted": 170.0,
+    "n_errors": 20.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15574651605146927,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1123356819152832,
+    "coverage": 0.5643564356435643,
+    "selective_risk": 0.11695906432748537,
+    "n_accepted": 171.0,
+    "n_errors": 20.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15485543657898604,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1129965782165527,
+    "coverage": 0.5676567656765676,
+    "selective_risk": 0.11627906976744186,
+    "n_accepted": 172.0,
+    "n_errors": 20.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15397448695805244,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1168923377990723,
+    "coverage": 0.570957095709571,
+    "selective_risk": 0.12138728323699421,
+    "n_accepted": 173.0,
+    "n_errors": 21.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15948181953264656,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.123687744140625,
+    "coverage": 0.5742574257425742,
+    "selective_risk": 0.1206896551724138,
+    "n_accepted": 174.0,
+    "n_errors": 21.0,
+    "n_total": 303.0,
+    "risk_upper": 0.15858518442799288,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1282243728637695,
+    "coverage": 0.5775577557755776,
+    "selective_risk": 0.12571428571428572,
+    "n_accepted": 175.0,
+    "n_errors": 22.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16398443379763417,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1658082008361816,
+    "coverage": 0.5808580858085809,
+    "selective_risk": 0.125,
+    "n_accepted": 176.0,
+    "n_errors": 22.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16307315685541982,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.1750270128250122,
+    "coverage": 0.5841584158415841,
+    "selective_risk": 0.12994350282485875,
+    "n_accepted": 177.0,
+    "n_errors": 23.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16836870894121786,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.176621675491333,
+    "coverage": 0.5874587458745875,
+    "selective_risk": 0.12921348314606743,
+    "n_accepted": 178.0,
+    "n_errors": 23.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16744376827057067,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.203853726387024,
+    "coverage": 0.5907590759075908,
+    "selective_risk": 0.12849162011173185,
+    "n_accepted": 179.0,
+    "n_errors": 23.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1665289248815757,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2040103673934937,
+    "coverage": 0.594059405940594,
+    "selective_risk": 0.13333333333333333,
+    "n_accepted": 180.0,
+    "n_errors": 24.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1717020176521427,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.206007480621338,
+    "coverage": 0.5973597359735974,
+    "selective_risk": 0.13259668508287292,
+    "n_accepted": 181.0,
+    "n_errors": 24.0,
+    "n_total": 303.0,
+    "risk_upper": 0.17077445179679032,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2099521160125732,
+    "coverage": 0.6006600660066007,
+    "selective_risk": 0.13186813186813187,
+    "n_accepted": 182.0,
+    "n_errors": 24.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16985684410973104,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2251800298690796,
+    "coverage": 0.6039603960396039,
+    "selective_risk": 0.13114754098360656,
+    "n_accepted": 183.0,
+    "n_errors": 24.0,
+    "n_total": 303.0,
+    "risk_upper": 0.16894903525391208,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2295712232589722,
+    "coverage": 0.6072607260726073,
+    "selective_risk": 0.13043478260869565,
+    "n_accepted": 184.0,
+    "n_errors": 24.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1680508692696239,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2394336462020874,
+    "coverage": 0.6105610561056105,
+    "selective_risk": 0.13513513513513514,
+    "n_accepted": 185.0,
+    "n_errors": 25.0,
+    "n_total": 303.0,
+    "risk_upper": 0.173064030579082,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2445732355117798,
+    "coverage": 0.6138613861386139,
+    "selective_risk": 0.13978494623655913,
+    "n_accepted": 186.0,
+    "n_errors": 26.0,
+    "n_total": 303.0,
+    "risk_upper": 0.17800878846006746,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2484087944030762,
+    "coverage": 0.6171617161716172,
+    "selective_risk": 0.1443850267379679,
+    "n_accepted": 187.0,
+    "n_errors": 27.0,
+    "n_total": 303.0,
+    "risk_upper": 0.1828870344335111,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.256264090538025,
+    "coverage": 0.6204620462046204,
+    "selective_risk": 0.14361702127659576,
+    "n_accepted": 188.0,
+    "n_errors": 27.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18193619145477952,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2655487060546875,
+    "coverage": 0.6237623762376238,
+    "selective_risk": 0.14285714285714285,
+    "n_accepted": 189.0,
+    "n_errors": 27.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18099517369940804,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2728174924850464,
+    "coverage": 0.6270627062706271,
+    "selective_risk": 0.14210526315789473,
+    "n_accepted": 190.0,
+    "n_errors": 27.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18006382984191605,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2772406339645386,
+    "coverage": 0.6303630363036303,
+    "selective_risk": 0.14136125654450263,
+    "n_accepted": 191.0,
+    "n_errors": 27.0,
+    "n_total": 303.0,
+    "risk_upper": 0.17914201164445545,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.285543441772461,
+    "coverage": 0.6336633663366337,
+    "selective_risk": 0.14583333333333334,
+    "n_accepted": 192.0,
+    "n_errors": 28.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18387805256033252,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2857506275177002,
+    "coverage": 0.636963696369637,
+    "selective_risk": 0.15025906735751296,
+    "n_accepted": 193.0,
+    "n_errors": 29.0,
+    "n_total": 303.0,
+    "risk_upper": 0.18855315518793253,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.286171317100525,
+    "coverage": 0.6402640264026402,
+    "selective_risk": 0.15463917525773196,
+    "n_accepted": 194.0,
+    "n_errors": 30.0,
+    "n_total": 303.0,
+    "risk_upper": 0.19316884926463324,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.2984676361083984,
+    "coverage": 0.6435643564356436,
+    "selective_risk": 0.15897435897435896,
+    "n_accepted": 195.0,
+    "n_errors": 31.0,
+    "n_total": 303.0,
+    "risk_upper": 0.19772658729787437,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.302098035812378,
+    "coverage": 0.6468646864686468,
+    "selective_risk": 0.16326530612244897,
+    "n_accepted": 196.0,
+    "n_errors": 32.0,
+    "n_total": 303.0,
+    "risk_upper": 0.20222775144192615,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3215662240982056,
+    "coverage": 0.6501650165016502,
+    "selective_risk": 0.16751269035532995,
+    "n_accepted": 197.0,
+    "n_errors": 33.0,
+    "n_total": 303.0,
+    "risk_upper": 0.20667365950533345,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3241063356399536,
+    "coverage": 0.6534653465346535,
+    "selective_risk": 0.1717171717171717,
+    "n_accepted": 198.0,
+    "n_errors": 34.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21106557022548936,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3252894878387451,
+    "coverage": 0.6567656765676567,
+    "selective_risk": 0.17587939698492464,
+    "n_accepted": 199.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21540468792181908,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3272749185562134,
+    "coverage": 0.6600660066006601,
+    "selective_risk": 0.175,
+    "n_accepted": 200.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2143535924115108,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.339835524559021,
+    "coverage": 0.6633663366336634,
+    "selective_risk": 0.17412935323383086,
+    "n_accepted": 201.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21331269030944966,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3502339124679565,
+    "coverage": 0.6666666666666666,
+    "selective_risk": 0.17326732673267325,
+    "n_accepted": 202.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21228183428858172,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3652055263519287,
+    "coverage": 0.66996699669967,
+    "selective_risk": 0.1724137931034483,
+    "n_accepted": 203.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21126087984218117,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3704396486282349,
+    "coverage": 0.6732673267326733,
+    "selective_risk": 0.1715686274509804,
+    "n_accepted": 204.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21024968521682408,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3707213401794434,
+    "coverage": 0.6765676567656765,
+    "selective_risk": 0.17073170731707318,
+    "n_accepted": 205.0,
+    "n_errors": 35.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2092481113472598,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3753539323806763,
+    "coverage": 0.6798679867986799,
+    "selective_risk": 0.17475728155339806,
+    "n_accepted": 206.0,
+    "n_errors": 36.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21344494602934533,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3933866024017334,
+    "coverage": 0.6831683168316832,
+    "selective_risk": 0.178743961352657,
+    "n_accepted": 207.0,
+    "n_errors": 37.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21759357905851143,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.3966856002807617,
+    "coverage": 0.6864686468646864,
+    "selective_risk": 0.1778846153846154,
+    "n_accepted": 208.0,
+    "n_errors": 37.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21657229612189205,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4008206129074097,
+    "coverage": 0.6897689768976898,
+    "selective_risk": 0.17703349282296652,
+    "n_accepted": 209.0,
+    "n_errors": 37.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21556054147650075,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4297137260437012,
+    "coverage": 0.693069306930693,
+    "selective_risk": 0.18095238095238095,
+    "n_accepted": 210.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21963395758756526,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4340039491653442,
+    "coverage": 0.6963696369636964,
+    "selective_risk": 0.18009478672985782,
+    "n_accepted": 211.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21861771487105092,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4567136764526367,
+    "coverage": 0.6996699669966997,
+    "selective_risk": 0.1792452830188679,
+    "n_accepted": 212.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21761081944073088,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4773017168045044,
+    "coverage": 0.7029702970297029,
+    "selective_risk": 0.1784037558685446,
+    "n_accepted": 213.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21661314313601043,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.4819751977920532,
+    "coverage": 0.7062706270627063,
+    "selective_risk": 0.17757009345794392,
+    "n_accepted": 214.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21562456012420725,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.497908592224121,
+    "coverage": 0.7095709570957096,
+    "selective_risk": 0.17674418604651163,
+    "n_accepted": 215.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21464494684804755,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5142228603363037,
+    "coverage": 0.7128712871287128,
+    "selective_risk": 0.17592592592592593,
+    "n_accepted": 216.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21367418197457372,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5227442979812622,
+    "coverage": 0.7161716171617162,
+    "selective_risk": 0.17511520737327188,
+    "n_accepted": 217.0,
+    "n_errors": 38.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21271214634541888,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5305405855178833,
+    "coverage": 0.7194719471947195,
+    "selective_risk": 0.17889908256880735,
+    "n_accepted": 218.0,
+    "n_errors": 39.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21664685898938219,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5403621196746826,
+    "coverage": 0.7227722772277227,
+    "selective_risk": 0.1780821917808219,
+    "n_accepted": 219.0,
+    "n_errors": 39.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21568043034364684,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5428930521011353,
+    "coverage": 0.7260726072607261,
+    "selective_risk": 0.18181818181818182,
+    "n_accepted": 220.0,
+    "n_errors": 40.0,
+    "n_total": 303.0,
+    "risk_upper": 0.21956007983911963,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5766100883483887,
+    "coverage": 0.7293729372937293,
+    "selective_risk": 0.18552036199095023,
+    "n_accepted": 221.0,
+    "n_errors": 41.0,
+    "n_total": 303.0,
+    "risk_upper": 0.22339847841222624,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5789669752120972,
+    "coverage": 0.7326732673267327,
+    "selective_risk": 0.1891891891891892,
+    "n_accepted": 222.0,
+    "n_errors": 42.0,
+    "n_total": 303.0,
+    "risk_upper": 0.227196404934608,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.5913383960723877,
+    "coverage": 0.735973597359736,
+    "selective_risk": 0.18834080717488788,
+    "n_accepted": 223.0,
+    "n_errors": 42.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2262015614919454,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.599833369255066,
+    "coverage": 0.7392739273927392,
+    "selective_risk": 0.19196428571428573,
+    "n_accepted": 224.0,
+    "n_errors": 43.0,
+    "n_total": 303.0,
+    "risk_upper": 0.22994801595401126,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6127204895019531,
+    "coverage": 0.7425742574257426,
+    "selective_risk": 0.19555555555555557,
+    "n_accepted": 225.0,
+    "n_errors": 44.0,
+    "n_total": 303.0,
+    "risk_upper": 0.23365575461614466,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6183786392211914,
+    "coverage": 0.7458745874587459,
+    "selective_risk": 0.19469026548672566,
+    "n_accepted": 226.0,
+    "n_errors": 44.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2326464633484502,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6267540454864502,
+    "coverage": 0.7491749174917491,
+    "selective_risk": 0.19383259911894274,
+    "n_accepted": 227.0,
+    "n_errors": 44.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2316458400703426,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6307390928268433,
+    "coverage": 0.7524752475247525,
+    "selective_risk": 0.19298245614035087,
+    "n_accepted": 228.0,
+    "n_errors": 44.0,
+    "n_total": 303.0,
+    "risk_upper": 0.23065377379918267,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6362953186035156,
+    "coverage": 0.7557755775577558,
+    "selective_risk": 0.1965065502183406,
+    "n_accepted": 229.0,
+    "n_errors": 45.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2342902057133825,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.638139009475708,
+    "coverage": 0.759075907590759,
+    "selective_risk": 0.2,
+    "n_accepted": 230.0,
+    "n_errors": 46.0,
+    "n_total": 303.0,
+    "risk_upper": 0.237890066351079,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6390695571899414,
+    "coverage": 0.7623762376237624,
+    "selective_risk": 0.20346320346320346,
+    "n_accepted": 231.0,
+    "n_errors": 47.0,
+    "n_total": 303.0,
+    "risk_upper": 0.24145399164556436,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.64108145236969,
+    "coverage": 0.7656765676567657,
+    "selective_risk": 0.20689655172413793,
+    "n_accepted": 232.0,
+    "n_errors": 48.0,
+    "n_total": 303.0,
+    "risk_upper": 0.24498259845414544,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6411683559417725,
+    "coverage": 0.768976897689769,
+    "selective_risk": 0.21030042918454936,
+    "n_accepted": 233.0,
+    "n_errors": 49.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2484764855309323,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6417229175567627,
+    "coverage": 0.7722772277227723,
+    "selective_risk": 0.21367521367521367,
+    "n_accepted": 234.0,
+    "n_errors": 50.0,
+    "n_total": 303.0,
+    "risk_upper": 0.25193623442492297,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6454588174819946,
+    "coverage": 0.7755775577557755,
+    "selective_risk": 0.2127659574468085,
+    "n_accepted": 235.0,
+    "n_errors": 50.0,
+    "n_total": 303.0,
+    "risk_upper": 0.250890361708786,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.645571231842041,
+    "coverage": 0.7788778877887789,
+    "selective_risk": 0.21610169491525424,
+    "n_accepted": 236.0,
+    "n_errors": 51.0,
+    "n_total": 303.0,
+    "risk_upper": 0.25430697627967835,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6655672788619995,
+    "coverage": 0.7821782178217822,
+    "selective_risk": 0.21518987341772153,
+    "n_accepted": 237.0,
+    "n_errors": 51.0,
+    "n_total": 303.0,
+    "risk_upper": 0.25326021440159224,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6665923595428467,
+    "coverage": 0.7854785478547854,
+    "selective_risk": 0.2184873949579832,
+    "n_accepted": 238.0,
+    "n_errors": 52.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2566347190540327,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6884193420410156,
+    "coverage": 0.7887788778877888,
+    "selective_risk": 0.2217573221757322,
+    "n_accepted": 239.0,
+    "n_errors": 53.0,
+    "n_total": 303.0,
+    "risk_upper": 0.25997715943734506,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.694071650505066,
+    "coverage": 0.7920792079207921,
+    "selective_risk": 0.225,
+    "n_accepted": 240.0,
+    "n_errors": 54.0,
+    "n_total": 303.0,
+    "risk_upper": 0.26328804630290364,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.6947137117385864,
+    "coverage": 0.7953795379537953,
+    "selective_risk": 0.22406639004149378,
+    "n_accepted": 241.0,
+    "n_errors": 54.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2622226733869416,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.705311894416809,
+    "coverage": 0.7986798679867987,
+    "selective_risk": 0.22727272727272727,
+    "n_accepted": 242.0,
+    "n_errors": 55.0,
+    "n_total": 303.0,
+    "risk_upper": 0.26549385095599115,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.711229920387268,
+    "coverage": 0.801980198019802,
+    "selective_risk": 0.23045267489711935,
+    "n_accepted": 243.0,
+    "n_errors": 56.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2687346524111712,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.723375678062439,
+    "coverage": 0.8052805280528053,
+    "selective_risk": 0.22950819672131148,
+    "n_accepted": 244.0,
+    "n_errors": 56.0,
+    "n_total": 303.0,
+    "risk_upper": 0.26766080136894727,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7286980152130127,
+    "coverage": 0.8085808580858086,
+    "selective_risk": 0.22857142857142856,
+    "n_accepted": 245.0,
+    "n_errors": 56.0,
+    "n_total": 303.0,
+    "risk_upper": 0.26659548070210015,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7305179834365845,
+    "coverage": 0.8118811881188119,
+    "selective_risk": 0.23170731707317074,
+    "n_accepted": 246.0,
+    "n_errors": 57.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2697899265400473,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7308402061462402,
+    "coverage": 0.8151815181518152,
+    "selective_risk": 0.23076923076923078,
+    "n_accepted": 247.0,
+    "n_errors": 57.0,
+    "n_total": 303.0,
+    "risk_upper": 0.26872485482554825,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7380800247192383,
+    "coverage": 0.8184818481848185,
+    "selective_risk": 0.23387096774193547,
+    "n_accepted": 248.0,
+    "n_errors": 58.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2718822185528963,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7441775798797607,
+    "coverage": 0.8217821782178217,
+    "selective_risk": 0.23694779116465864,
+    "n_accepted": 249.0,
+    "n_errors": 59.0,
+    "n_total": 303.0,
+    "risk_upper": 0.27501111388809685,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.74812650680542,
+    "coverage": 0.8250825082508251,
+    "selective_risk": 0.236,
+    "n_accepted": 250.0,
+    "n_errors": 59.0,
+    "n_total": 303.0,
+    "risk_upper": 0.27393863427726745,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7602643966674805,
+    "coverage": 0.8283828382838284,
+    "selective_risk": 0.23904382470119523,
+    "n_accepted": 251.0,
+    "n_errors": 60.0,
+    "n_total": 303.0,
+    "risk_upper": 0.27703186091450327,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7631629705429077,
+    "coverage": 0.8316831683168316,
+    "selective_risk": 0.24206349206349206,
+    "n_accepted": 252.0,
+    "n_errors": 61.0,
+    "n_total": 303.0,
+    "risk_upper": 0.28009762352001755,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7643702030181885,
+    "coverage": 0.834983498349835,
+    "selective_risk": 0.2450592885375494,
+    "n_accepted": 253.0,
+    "n_errors": 62.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2831363218206941,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.779876708984375,
+    "coverage": 0.8382838283828383,
+    "selective_risk": 0.24803149606299213,
+    "n_accepted": 254.0,
+    "n_errors": 63.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2861483463895478,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7816715240478516,
+    "coverage": 0.8415841584158416,
+    "selective_risk": 0.25098039215686274,
+    "n_accepted": 255.0,
+    "n_errors": 64.0,
+    "n_total": 303.0,
+    "risk_upper": 0.28913407897678317,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7839889526367188,
+    "coverage": 0.8448844884488449,
+    "selective_risk": 0.25,
+    "n_accepted": 256.0,
+    "n_errors": 64.0,
+    "n_total": 303.0,
+    "risk_upper": 0.28803355439222894,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.786373257637024,
+    "coverage": 0.8481848184818482,
+    "selective_risk": 0.2490272373540856,
+    "n_accepted": 257.0,
+    "n_errors": 64.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2869413562419572,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7920076847076416,
+    "coverage": 0.8514851485148515,
+    "selective_risk": 0.25193798449612403,
+    "n_accepted": 258.0,
+    "n_errors": 65.0,
+    "n_total": 303.0,
+    "risk_upper": 0.289887590451197,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.7992347478866577,
+    "coverage": 0.8547854785478548,
+    "selective_risk": 0.2548262548262548,
+    "n_accepted": 259.0,
+    "n_errors": 66.0,
+    "n_total": 303.0,
+    "risk_upper": 0.29280856985539855,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.8003895282745361,
+    "coverage": 0.858085808580858,
+    "selective_risk": 0.25384615384615383,
+    "n_accepted": 260.0,
+    "n_errors": 66.0,
+    "n_total": 303.0,
+    "risk_upper": 0.29171122508338004,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.8636401891708374,
+    "coverage": 0.8613861386138614,
+    "selective_risk": 0.25287356321839083,
+    "n_accepted": 261.0,
+    "n_errors": 66.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2906220548993414,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.8688557147979736,
+    "coverage": 0.8646864686468647,
+    "selective_risk": 0.25572519083969464,
+    "n_accepted": 262.0,
+    "n_errors": 67.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2935052032172333,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.8935071229934692,
+    "coverage": 0.8679867986798679,
+    "selective_risk": 0.25475285171102663,
+    "n_accepted": 263.0,
+    "n_errors": 67.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2924176766354455,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9068396091461182,
+    "coverage": 0.8712871287128713,
+    "selective_risk": 0.25757575757575757,
+    "n_accepted": 264.0,
+    "n_errors": 68.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2952702452713356,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9111562967300415,
+    "coverage": 0.8745874587458746,
+    "selective_risk": 0.26037735849056604,
+    "n_accepted": 265.0,
+    "n_errors": 69.0,
+    "n_total": 303.0,
+    "risk_upper": 0.2980990019677264,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9166752099990845,
+    "coverage": 0.8778877887788779,
+    "selective_risk": 0.2631578947368421,
+    "n_accepted": 266.0,
+    "n_errors": 70.0,
+    "n_total": 303.0,
+    "risk_upper": 0.30090426741033444,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9180668592453003,
+    "coverage": 0.8811881188118812,
+    "selective_risk": 0.26591760299625467,
+    "n_accepted": 267.0,
+    "n_errors": 71.0,
+    "n_total": 303.0,
+    "risk_upper": 0.30368635568811236,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9234771728515625,
+    "coverage": 0.8844884488448845,
+    "selective_risk": 0.26865671641791045,
+    "n_accepted": 268.0,
+    "n_errors": 72.0,
+    "n_total": 303.0,
+    "risk_upper": 0.30644557450075094,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9284491539001465,
+    "coverage": 0.8877887788778878,
+    "selective_risk": 0.26765799256505574,
+    "n_accepted": 269.0,
+    "n_errors": 72.0,
+    "n_total": 303.0,
+    "risk_upper": 0.30533595208966885,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.934230923652649,
+    "coverage": 0.8910891089108911,
+    "selective_risk": 0.27037037037037037,
+    "n_accepted": 270.0,
+    "n_errors": 73.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3080669662865296,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9350476264953613,
+    "coverage": 0.8943894389438944,
+    "selective_risk": 0.2730627306273063,
+    "n_accepted": 271.0,
+    "n_errors": 74.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3107758302925426,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.939719319343567,
+    "coverage": 0.8976897689768977,
+    "selective_risk": 0.27205882352941174,
+    "n_accepted": 272.0,
+    "n_errors": 74.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3096630611347194,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.94411301612854,
+    "coverage": 0.900990099009901,
+    "selective_risk": 0.27472527472527475,
+    "n_accepted": 273.0,
+    "n_errors": 75.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3123446754607652,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9482319355010986,
+    "coverage": 0.9042904290429042,
+    "selective_risk": 0.2773722627737226,
+    "n_accepted": 274.0,
+    "n_errors": 76.0,
+    "n_total": 303.0,
+    "risk_upper": 0.31500482511696964,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.9689342975616455,
+    "coverage": 0.9075907590759076,
+    "selective_risk": 0.28,
+    "n_accepted": 275.0,
+    "n_errors": 77.0,
+    "n_total": 303.0,
+    "risk_upper": 0.31764378406202404,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 1.969022274017334,
+    "coverage": 0.9108910891089109,
+    "selective_risk": 0.2826086956521739,
+    "n_accepted": 276.0,
+    "n_errors": 78.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3202618210329058,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.0195980072021484,
+    "coverage": 0.9141914191419142,
+    "selective_risk": 0.2815884476534296,
+    "n_accepted": 277.0,
+    "n_errors": 78.0,
+    "n_total": 303.0,
+    "risk_upper": 0.31913614146538394,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.039910078048706,
+    "coverage": 0.9174917491749175,
+    "selective_risk": 0.2805755395683453,
+    "n_accepted": 278.0,
+    "n_errors": 78.0,
+    "n_total": 303.0,
+    "risk_upper": 0.31801832508472455,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.049320936203003,
+    "coverage": 0.9207920792079208,
+    "selective_risk": 0.2831541218637993,
+    "n_accepted": 279.0,
+    "n_errors": 79.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3206058502495894,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.0892300605773926,
+    "coverage": 0.9240924092409241,
+    "selective_risk": 0.2857142857142857,
+    "n_accepted": 280.0,
+    "n_errors": 80.0,
+    "n_total": 303.0,
+    "risk_upper": 0.32317318903364883,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.1118993759155273,
+    "coverage": 0.9273927392739274,
+    "selective_risk": 0.28825622775800713,
+    "n_accepted": 281.0,
+    "n_errors": 81.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3257205912834785,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.127284526824951,
+    "coverage": 0.9306930693069307,
+    "selective_risk": 0.2872340425531915,
+    "n_accepted": 282.0,
+    "n_errors": 81.0,
+    "n_total": 303.0,
+    "risk_upper": 0.32459611330846694,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.132802963256836,
+    "coverage": 0.933993399339934,
+    "selective_risk": 0.28975265017667845,
+    "n_accepted": 283.0,
+    "n_errors": 82.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3271192155346686,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.1372432708740234,
+    "coverage": 0.9372937293729373,
+    "selective_risk": 0.29225352112676056,
+    "n_accepted": 284.0,
+    "n_errors": 83.0,
+    "n_total": 303.0,
+    "risk_upper": 0.32962296686245474,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.1439926624298096,
+    "coverage": 0.9405940594059405,
+    "selective_risk": 0.29473684210526313,
+    "n_accepted": 285.0,
+    "n_errors": 84.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3321076019031828,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.157378673553467,
+    "coverage": 0.9438943894389439,
+    "selective_risk": 0.2972027972027972,
+    "n_accepted": 286.0,
+    "n_errors": 85.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3345733510908393,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.1722447872161865,
+    "coverage": 0.9471947194719472,
+    "selective_risk": 0.29965156794425085,
+    "n_accepted": 287.0,
+    "n_errors": 86.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3370204407901705,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.176844835281372,
+    "coverage": 0.9504950495049505,
+    "selective_risk": 0.3020833333333333,
+    "n_accepted": 288.0,
+    "n_errors": 87.0,
+    "n_total": 303.0,
+    "risk_upper": 0.33944909340077845,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.202364444732666,
+    "coverage": 0.9537953795379538,
+    "selective_risk": 0.3044982698961938,
+    "n_accepted": 289.0,
+    "n_errors": 88.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34185952745739345,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.2054216861724854,
+    "coverage": 0.9570957095709571,
+    "selective_risk": 0.30344827586206896,
+    "n_accepted": 290.0,
+    "n_errors": 88.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34071253728664824,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.243513345718384,
+    "coverage": 0.9603960396039604,
+    "selective_risk": 0.3024054982817869,
+    "n_accepted": 291.0,
+    "n_errors": 88.0,
+    "n_total": 303.0,
+    "risk_upper": 0.33957319336096303,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.2538301944732666,
+    "coverage": 0.9636963696369637,
+    "selective_risk": 0.3047945205479452,
+    "n_accepted": 292.0,
+    "n_errors": 89.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34195771996553276,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.282557964324951,
+    "coverage": 0.966996699669967,
+    "selective_risk": 0.30716723549488056,
+    "n_accepted": 293.0,
+    "n_errors": 90.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3443246266000424,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.3050804138183594,
+    "coverage": 0.9702970297029703,
+    "selective_risk": 0.30612244897959184,
+    "n_accepted": 294.0,
+    "n_errors": 90.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34318503243554976,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.316953420639038,
+    "coverage": 0.9735973597359736,
+    "selective_risk": 0.3050847457627119,
+    "n_accepted": 295.0,
+    "n_errors": 90.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3420529322759177,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.3875679969787598,
+    "coverage": 0.976897689768977,
+    "selective_risk": 0.30743243243243246,
+    "n_accepted": 296.0,
+    "n_errors": 91.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3443948545671203,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.467729330062866,
+    "coverage": 0.9801980198019802,
+    "selective_risk": 0.30976430976430974,
+    "n_accepted": 297.0,
+    "n_errors": 92.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34671972644506693,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.6521377563476562,
+    "coverage": 0.9834983498349835,
+    "selective_risk": 0.31208053691275167,
+    "n_accepted": 298.0,
+    "n_errors": 93.0,
+    "n_total": 303.0,
+    "risk_upper": 0.34902774248426294,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.6880269050598145,
+    "coverage": 0.9867986798679867,
+    "selective_risk": 0.31438127090301005,
+    "n_accepted": 299.0,
+    "n_errors": 94.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3513190940517065,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.7153217792510986,
+    "coverage": 0.9900990099009901,
+    "selective_risk": 0.31666666666666665,
+    "n_accepted": 300.0,
+    "n_errors": 95.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3535939693819616,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.811140537261963,
+    "coverage": 0.9933993399339934,
+    "selective_risk": 0.31893687707641194,
+    "n_accepted": 301.0,
+    "n_errors": 96.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3558525536497456,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.8950071334838867,
+    "coverage": 0.9966996699669967,
+    "selective_risk": 0.3211920529801324,
+    "n_accepted": 302.0,
+    "n_errors": 97.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3580950290401534,
+    "risk_confidence": 0.9
+  },
+  {
+    "threshold": 2.931917190551758,
+    "coverage": 1.0,
+    "selective_risk": 0.3234323432343234,
+    "n_accepted": 303.0,
+    "n_errors": 98.0,
+    "n_total": 303.0,
+    "risk_upper": 0.3603215748166116,
+    "risk_confidence": 0.9
+  }
+]
