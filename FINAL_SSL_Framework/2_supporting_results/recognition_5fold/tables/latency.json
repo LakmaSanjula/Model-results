@@ -1,0 +1,44 @@
+{
+ "BiGRU": {
+  "weights": "/content/drive/MyDrive/Drive_upload_12_25/results/cv5_e80_seed0_cam/BiGRU/fold_1/model.pt",
+  "size_mb": 2.247479,
+  "cpu": {
+   "mean_ms": 5.060851050016026,
+   "p50_ms": 4.848245499943005,
+   "p95_ms": 6.9720819001304335
+  },
+  "gpu": {
+   "mean_ms": 0.9173264449941598,
+   "p50_ms": 0.901645499652659,
+   "p95_ms": 1.015226199660901
+  }
+ },
+ "BiGRU-OE": {
+  "weights": "/content/drive/MyDrive/Drive_upload_12_25/results/cv5_e80_seed0_cam/BiGRU-OE/final/model.pt",
+  "size_mb": 2.24907,
+  "cpu": {
+   "mean_ms": 5.346193954999308,
+   "p50_ms": 5.154983000011271,
+   "p95_ms": 6.973130050050709
+  },
+  "gpu": {
+   "mean_ms": 1.0764198749893694,
+   "p50_ms": 1.1233835000439285,
+   "p95_ms": 1.189924549908028
+  }
+ },
+ "ST-GCN": {
+  "weights": "/content/drive/MyDrive/Drive_upload_12_25/results/cv5_e80_seed0_cam/ST-GCN/final/model.pt",
+  "size_mb": 4.530217,
+  "cpu": {
+   "mean_ms": 26.34249730499505,
+   "p50_ms": 25.68158349981786,
+   "p95_ms": 31.323132950024043
+  },
+  "gpu": {
+   "mean_ms": 3.931627750014286,
+   "p50_ms": 3.700329500134103,
+   "p95_ms": 4.999325150129148
+  }
+ }
+}

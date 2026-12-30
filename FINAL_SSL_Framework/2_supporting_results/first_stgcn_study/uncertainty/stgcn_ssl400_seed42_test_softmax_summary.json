@@ -1,0 +1,19 @@
+{
+  "method_name": "softmax",
+  "score_name": "max_softmax_confidence",
+  "higher_is_more_confident": true,
+  "num_samples": 607,
+  "accuracy": 0.6886326194398682,
+  "mean_confidence": 0.6921408252032624,
+  "mean_uncertainty": 1.0026737961432557,
+  "mean_inference_time": 0.002512522309723989,
+  "ece": 0.04698821278733908,
+  "brier": 0.42650197142549073,
+  "passes": null,
+  "temperature": null,
+  "mc_score": null,
+  "aurc": 0.10393626880426204,
+  "auroc_misclassification": 0.858339029391661,
+  "ece_confidence_source": "max_probability",
+  "records_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/uncertainty/stgcn_ssl400_seed42_test_softmax_records.json"
+}

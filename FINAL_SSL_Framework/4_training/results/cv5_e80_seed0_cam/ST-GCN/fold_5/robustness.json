@@ -1,0 +1,322 @@
+[
+ {
+  "model": "ST-GCN",
+  "group": "clean",
+  "label": "clean",
+  "level": 0,
+  "accuracy": 0.8407258064516129,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.6739566922187805,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "15\u00b0",
+  "level": 15,
+  "accuracy": 0.8326612903225806,
+  "top5": 0.9778225806451613,
+  "mean_confidence": 0.6514304876327515,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.7721774193548387,
+  "top5": 0.9455645161290323,
+  "mean_confidence": 0.5548734068870544,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.5625,
+  "top5": 0.8629032258064516,
+  "mean_confidence": 0.3980615735054016,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "60\u00b0",
+  "level": 60,
+  "accuracy": 0.2782258064516129,
+  "top5": 0.5544354838709677,
+  "mean_confidence": 0.3086581528186798,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "10\u00b0",
+  "level": 10,
+  "accuracy": 0.8185483870967742,
+  "top5": 0.9657258064516129,
+  "mean_confidence": 0.6070412397384644,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "20\u00b0",
+  "level": 20,
+  "accuracy": 0.6512096774193549,
+  "top5": 0.9153225806451613,
+  "mean_confidence": 0.4044569432735443,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.35685483870967744,
+  "top5": 0.7116935483870968,
+  "mean_confidence": 0.2585641145706177,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.11491935483870967,
+  "top5": 0.3346774193548387,
+  "mean_confidence": 0.21623507142066956,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "10\u00b0",
+  "level": 10,
+  "accuracy": 0.8245967741935484,
+  "top5": 0.9717741935483871,
+  "mean_confidence": 0.6490389704704285,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "20\u00b0",
+  "level": 20,
+  "accuracy": 0.7701612903225806,
+  "top5": 0.9596774193548387,
+  "mean_confidence": 0.5711036324501038,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.6088709677419355,
+  "top5": 0.8951612903225806,
+  "mean_confidence": 0.4563452899456024,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.31451612903225806,
+  "top5": 0.6149193548387096,
+  "mean_confidence": 0.32801273465156555,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Scale (camera distance)",
+  "label": "\u00d70.6",
+  "level": 0.6,
+  "accuracy": 0.8306451612903226,
+  "top5": 0.967741935483871,
+  "mean_confidence": 0.6748429536819458,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Scale (camera distance)",
+  "label": "\u00d70.8",
+  "level": 0.8,
+  "accuracy": 0.842741935483871,
+  "top5": 0.9717741935483871,
+  "mean_confidence": 0.6765184998512268,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Scale (camera distance)",
+  "label": "\u00d71.2",
+  "level": 1.2,
+  "accuracy": 0.8346774193548387,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.6704366207122803,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Scale (camera distance)",
+  "label": "\u00d71.4",
+  "level": 1.4,
+  "accuracy": 0.8346774193548387,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.666704535484314,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.005",
+  "level": 0.005,
+  "accuracy": 0.8346774193548387,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.6525477170944214,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.01",
+  "level": 0.01,
+  "accuracy": 0.6270161290322581,
+  "top5": 0.8790322580645161,
+  "mean_confidence": 0.4780900478363037,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.02",
+  "level": 0.02,
+  "accuracy": 0.1028225806451613,
+  "top5": 0.3387096774193548,
+  "mean_confidence": 0.39099907875061035,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.04",
+  "level": 0.04,
+  "accuracy": 0.010080645161290322,
+  "top5": 0.07661290322580645,
+  "mean_confidence": 0.5303526520729065,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Signing speed",
+  "label": "\u00d70.6",
+  "level": 0.6,
+  "accuracy": 0.719758064516129,
+  "top5": 0.9375,
+  "mean_confidence": 0.5991516709327698,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Signing speed",
+  "label": "\u00d70.8",
+  "level": 0.8,
+  "accuracy": 0.8004032258064516,
+  "top5": 0.967741935483871,
+  "mean_confidence": 0.650410532951355,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Signing speed",
+  "label": "\u00d71.25",
+  "level": 1.25,
+  "accuracy": 0.8266129032258065,
+  "top5": 0.9717741935483871,
+  "mean_confidence": 0.638202428817749,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Signing speed",
+  "label": "\u00d71.5",
+  "level": 1.5,
+  "accuracy": 0.8044354838709677,
+  "top5": 0.9576612903225806,
+  "mean_confidence": 0.5818546414375305,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "20%",
+  "level": 0.2,
+  "accuracy": 0.844758064516129,
+  "top5": 0.9778225806451613,
+  "mean_confidence": 0.6657010912895203,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "40%",
+  "level": 0.4,
+  "accuracy": 0.8165322580645161,
+  "top5": 0.9717741935483871,
+  "mean_confidence": 0.6502643823623657,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "60%",
+  "level": 0.6,
+  "accuracy": 0.7701612903225806,
+  "top5": 0.9536290322580645,
+  "mean_confidence": 0.5904393196105957,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "100%",
+  "level": 1.0,
+  "accuracy": 0.23387096774193547,
+  "top5": 0.49193548387096775,
+  "mean_confidence": 0.423528790473938,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Dropped frames (fraction)",
+  "label": "20%",
+  "level": 0.2,
+  "accuracy": 0.8185483870967742,
+  "top5": 0.969758064516129,
+  "mean_confidence": 0.6354242563247681,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Dropped frames (fraction)",
+  "label": "40%",
+  "level": 0.4,
+  "accuracy": 0.75,
+  "top5": 0.9536290322580645,
+  "mean_confidence": 0.5403919816017151,
+  "n": 496
+ },
+ {
+  "model": "ST-GCN",
+  "group": "Dropped frames (fraction)",
+  "label": "60%",
+  "level": 0.6,
+  "accuracy": 0.5806451612903226,
+  "top5": 0.8790322580645161,
+  "mean_confidence": 0.41953080892562866,
+  "n": 496
+ }
+]

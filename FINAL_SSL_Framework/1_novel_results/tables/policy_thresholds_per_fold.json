@@ -1,0 +1,226 @@
+{
+ "BiGRU \u00b7 accept threshold only": [
+  {
+   "fold": 1,
+   "temperature": 0.7265445077807259,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6964428560641235
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7244793282830837,
+   "unknown_threshold": null,
+   "accept_threshold": 0.7332592861183906
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7292937893832424,
+   "unknown_threshold": null,
+   "accept_threshold": 0.7131375901521003
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7315922529249064,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6904272404223456
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7373889433096588,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6996023072194488
+  }
+ ],
+ "BiGRU \u00b7 + unknown check": [
+  {
+   "fold": 1,
+   "temperature": 0.7265445077807259,
+   "unknown_threshold": 4.230155191143555,
+   "accept_threshold": 0.6731889737126483
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7244793282830837,
+   "unknown_threshold": 4.21140103192591,
+   "accept_threshold": 0.7332592861183906
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7292937893832424,
+   "unknown_threshold": 4.163807032544981,
+   "accept_threshold": 0.6967027815168415
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7315922529249064,
+   "unknown_threshold": 4.238835870687636,
+   "accept_threshold": 0.6651290963195504
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7373889433096588,
+   "unknown_threshold": 4.169491411684301,
+   "accept_threshold": 0.6954505000441069
+  }
+ ],
+ "BiGRU \u00b7 + unknown check + ST-GCN veto": [
+  {
+   "fold": 1,
+   "temperature": 0.7265445077807259,
+   "unknown_threshold": 4.230155191143555,
+   "accept_threshold": 0.4452931847082764
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7244793282830837,
+   "unknown_threshold": 4.21140103192591,
+   "accept_threshold": 0.40566020823463017
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7292937893832424,
+   "unknown_threshold": 4.163807032544981,
+   "accept_threshold": 0.40242049480326614
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7315922529249064,
+   "unknown_threshold": 4.238835870687636,
+   "accept_threshold": 0.40088193471796724
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7373889433096588,
+   "unknown_threshold": 4.169491411684301,
+   "accept_threshold": 0.3970249967789158
+  }
+ ],
+ "ST-GCN \u00b7 + unknown check": [
+  {
+   "fold": 1,
+   "temperature": 0.6289117207968257,
+   "unknown_threshold": 0.8621836304664612,
+   "accept_threshold": 0.7743496597554687
+  },
+  {
+   "fold": 2,
+   "temperature": 0.6301916033474638,
+   "unknown_threshold": 0.8612986207008362,
+   "accept_threshold": 0.7771398399477667
+  },
+  {
+   "fold": 3,
+   "temperature": 0.6270632307487014,
+   "unknown_threshold": 0.8623904585838318,
+   "accept_threshold": 0.7958308436898804
+  },
+  {
+   "fold": 4,
+   "temperature": 0.6124980550450843,
+   "unknown_threshold": 0.8619783520698547,
+   "accept_threshold": 0.7311880442135363
+  },
+  {
+   "fold": 5,
+   "temperature": 0.6178709204764032,
+   "unknown_threshold": 0.8615701794624329,
+   "accept_threshold": 0.7258816839249634
+  }
+ ],
+ "BiGRU-OE \u00b7 accept threshold only": [
+  {
+   "fold": 1,
+   "temperature": 0.8051700070304304,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6922130075785435
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7801683847123823,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6426081081531337
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7911083200034449,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6317185672277282
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7870566117277906,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6600650932528852
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7925792151820388,
+   "unknown_threshold": null,
+   "accept_threshold": 0.6578812621801172
+  }
+ ],
+ "BiGRU-OE \u00b7 + unknown check": [
+  {
+   "fold": 1,
+   "temperature": 0.8051700070304304,
+   "unknown_threshold": 4.022364522428347,
+   "accept_threshold": 0.6922130075785435
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7801683847123823,
+   "unknown_threshold": 3.9405615084016814,
+   "accept_threshold": 0.6456390494368294
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7911083200034449,
+   "unknown_threshold": 3.8429210414570982,
+   "accept_threshold": 0.6317185672277282
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7870566117277906,
+   "unknown_threshold": 4.0993914943581125,
+   "accept_threshold": 0.6600650932528852
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7925792151820388,
+   "unknown_threshold": 3.9281253154731304,
+   "accept_threshold": 0.6578812621801172
+  }
+ ],
+ "BiGRU-OE \u00b7 + unknown check + ST-GCN veto (proposed)": [
+  {
+   "fold": 1,
+   "temperature": 0.8051700070304304,
+   "unknown_threshold": 4.022364522428347,
+   "accept_threshold": 0.2160274325622252
+  },
+  {
+   "fold": 2,
+   "temperature": 0.7801683847123823,
+   "unknown_threshold": 3.9405615084016814,
+   "accept_threshold": 0.260773680455349
+  },
+  {
+   "fold": 3,
+   "temperature": 0.7911083200034449,
+   "unknown_threshold": 3.8429210414570982,
+   "accept_threshold": 0.22302368842647216
+  },
+  {
+   "fold": 4,
+   "temperature": 0.7870566117277906,
+   "unknown_threshold": 4.0993914943581125,
+   "accept_threshold": 0.25762155037435647
+  },
+  {
+   "fold": 5,
+   "temperature": 0.7925792151820388,
+   "unknown_threshold": 3.9281253154731304,
+   "accept_threshold": 0.2222764713130032
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "method_name": "mc_dropout",
+  "score_name": "mc_predictive_entropy",
+  "higher_is_more_confident": false,
+  "num_samples": 607,
+  "accuracy": 0.685337726523888,
+  "mean_confidence": 0.6145246109665913,
+  "mean_uncertainty": 1.3364190971574714,
+  "mean_inference_time": 0.04084718469192797,
+  "ece": 0.08761480472724166,
+  "brier": 0.4368851895487396,
+  "passes": 20,
+  "temperature": null,
+  "mc_score": "predictive_entropy",
+  "aurc": 0.10562752883934957,
+  "auroc_misclassification": 0.8538562223117199,
+  "ece_confidence_source": "max_probability",
+  "records_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/uncertainty/stgcn_ssl400_seed42_test_mc_dropout_records.json"
+}

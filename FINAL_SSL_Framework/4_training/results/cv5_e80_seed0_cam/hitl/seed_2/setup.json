@@ -1,0 +1,20 @@
+{
+ "seed": 2,
+ "sizes": {
+  "train": 1241,
+  "calib": 367,
+  "stream": 509,
+  "test": 367
+ },
+ "stream_unknown": 127,
+ "test_unknown": 506,
+ "train_outliers": 626,
+ "rounds": 4,
+ "ft_epochs": 15,
+ "ft_lr": 0.0005,
+ "alpha": 0.02,
+ "methods": [
+  "knn",
+  "knn"
+ ]
+}

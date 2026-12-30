@@ -1,0 +1,6 @@
+# Pinned to the versions used to extract landmarks and train the model.
+# PyTorch CPU build: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+mediapipe==1.2.3          # also installs opencv-contrib-python (with GUI support)
+numpy>=2.0
+torch==2.15.0
+scikit-learn==1.9.1       # only needed for train.py cv mode

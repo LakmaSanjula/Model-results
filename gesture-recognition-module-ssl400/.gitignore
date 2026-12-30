@@ -1,0 +1,16 @@
+# Datasets are NOT in the repo (~1.5 GB, recordings of real people). See docs/PROJECT_NOTES.md §10.
+Dataset - MP - CSV/
+Dataset - Original/
+Dataset - Landmarks/
+
+# environments / caches / logs
+.venv/
+venv/
+__pycache__/
+*.pyc
+extract.log
+*.tmp.npz
+analysis/vocab.csv
+
+# user feedback sessions from live_app.py (landmarks of real users)
+feedback/

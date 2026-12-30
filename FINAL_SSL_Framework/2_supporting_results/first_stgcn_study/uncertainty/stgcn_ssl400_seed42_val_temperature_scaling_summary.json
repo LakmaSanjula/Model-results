@@ -1,0 +1,19 @@
+{
+  "method_name": "temperature_scaling",
+  "score_name": "temperature_scaled_confidence",
+  "higher_is_more_confident": true,
+  "num_samples": 303,
+  "accuracy": 0.6765676567656765,
+  "mean_confidence": 0.6208513384260753,
+  "mean_uncertainty": 1.2809951541078564,
+  "mean_inference_time": 0.001874726033003315,
+  "ece": 0.09384214664154714,
+  "brier": 0.4470064588531499,
+  "passes": null,
+  "temperature": 1.187583327293396,
+  "mc_score": null,
+  "aurc": 0.11428601712602554,
+  "auroc_misclassification": 0.8480836236933796,
+  "ece_confidence_source": "max_probability",
+  "records_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/uncertainty/stgcn_ssl400_seed42_val_temperature_scaling_records.json"
+}

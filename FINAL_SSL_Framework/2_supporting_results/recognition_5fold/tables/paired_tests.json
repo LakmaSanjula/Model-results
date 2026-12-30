@@ -1,0 +1,80 @@
+{
+ "BiGRU-OE vs BiGRU": {
+  "both correct": 2148,
+  "only BiGRU-OE correct": 94,
+  "only BiGRU correct": 75,
+  "both wrong": 167,
+  "McNemar exact p": 0.16597930888290485,
+  "fold accuracies BiGRU-OE": [
+   0.9114688128772636,
+   0.8772635814889336,
+   0.9014084507042254,
+   0.9094567404426559,
+   0.9133064516129032
+  ],
+  "fold accuracies BiGRU": [
+   0.8913480885311871,
+   0.8933601609657947,
+   0.8953722334004024,
+   0.8893360160965795,
+   0.905241935483871
+  ],
+  "paired t-test p (folds)": 0.31251884478112146,
+  "Wilcoxon p (per-sign accuracy)": 0.3402985764938936,
+  "signs better with BiGRU-OE": 31,
+  "signs better with BiGRU": 26,
+  "signs tied": 26
+ },
+ "BiGRU-OE vs ST-GCN": {
+  "both correct": 1982,
+  "only BiGRU-OE correct": 260,
+  "only ST-GCN correct": 108,
+  "both wrong": 134,
+  "McNemar exact p": 1.3792554777109115e-15,
+  "fold accuracies BiGRU-OE": [
+   0.9114688128772636,
+   0.8772635814889336,
+   0.9014084507042254,
+   0.9094567404426559,
+   0.9133064516129032
+  ],
+  "fold accuracies ST-GCN": [
+   0.8511066398390342,
+   0.8551307847082495,
+   0.8350100603621731,
+   0.8249496981891348,
+   0.8407258064516129
+  ],
+  "paired t-test p (folds)": 0.004395404613190613,
+  "Wilcoxon p (per-sign accuracy)": 2.7231197122398546e-07,
+  "signs better with BiGRU-OE": 54,
+  "signs better with ST-GCN": 13,
+  "signs tied": 16
+ },
+ "BiGRU vs ST-GCN": {
+  "both correct": 1974,
+  "only BiGRU correct": 249,
+  "only ST-GCN correct": 116,
+  "both wrong": 145,
+  "McNemar exact p": 2.815282097616445e-12,
+  "fold accuracies BiGRU": [
+   0.8913480885311871,
+   0.8933601609657947,
+   0.8953722334004024,
+   0.8893360160965795,
+   0.905241935483871
+  ],
+  "fold accuracies ST-GCN": [
+   0.8511066398390342,
+   0.8551307847082495,
+   0.8350100603621731,
+   0.8249496981891348,
+   0.8407258064516129
+  ],
+  "paired t-test p (folds)": 0.0008164517853932531,
+  "Wilcoxon p (per-sign accuracy)": 8.726641561044542e-06,
+  "signs better with BiGRU": 55,
+  "signs better with ST-GCN": 16,
+  "signs tied": 12
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "created": "2026-12-21 14:03:50",
+ "model_file": "model.pt",
+ "model_sha1": "9a3885c056bf267fdb887b11a0e8ad30ddf32398",
+ "data_file": "policy_data.npz",
+ "temperature": 0.7075187610455905,
+ "target_risk": 0.05,
+ "known_pass": 0.95,
+ "unknown": {
+  "method": "centre",
+  "threshold": 0.6782792806625366
+ },
+ "accept": {
+  "threshold": 0.5902459720680787,
+  "risk_upper_bound_confidence": 0.9
+ },
+ "verify_top_k": 5,
+ "calibrated_on": {
+  "cv_dir": "D:\\SSL-RE-Main\\SSL-RE\\hand-in\\drive_upload-model_terained\\results\\cv5_e80_seed0\\BiGRU",
+  "known_clips": 2484,
+  "unknown_clips": 1717,
+  "unknown_signs": 299,
+  "augmentation_cv": {
+   "camera": false,
+   "jitter": 0.003
+  },
+  "augmentation_final": {
+   "camera": false,
+   "jitter": 0.003
+  }
+ }
+}

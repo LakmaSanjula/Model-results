@@ -1,0 +1,96 @@
+sign,category,samples,low_hand_videos,accuracy,most_confused_with,status
+Thank you,Greetings,116,16,0.96,Wrong (2); Write (1),core
+Hello,Greetings,101,16,0.99,Elder sister (1),core
+Good,Adjectives,66,0,0.95,I (2); You (1),core
+You,Nouns,62,9,0.81,Tell (3); White (2),core
+House,Places,59,0,0.95,Wednesday (2); Skirt (1),core
+Man,People,53,1,0.87,Grand father (3); Look (1),core
+White,Colors,48,0,0.71,Purple (4); Yellow (2),core
+Yellow,Colors,48,0,0.81,Monday (2); Beautiful (2),core
+Eat,Verbs,44,0,0.75,Yellow (3); Help (2),core
+Drink,Verbs,41,1,0.9,Hello (2); Tell (1),core
+I,Nouns,39,13,0.67,Good (4); You (3),review_weak
+Money,Nouns,37,0,0.97,You (1),core
+Today,Days,36,1,0.89,Come (2); Deep (1),core
+Hour,Days,35,2,0.94,Time (1); Again (1),core
+Tell,Verbs,35,0,0.8,Thank you (5); White (1),core
+Write,Verbs,35,0,0.89,Cat (1); Fight (1),core
+Come,Verbs,34,0,0.88,Today (2); Day (1),core
+Go,Verbs,34,1,0.68,Thank you (3); Eat (2),review_weak
+Meet,Verbs,34,2,0.88,Fight (3); Location (1),core
+Beautiful,Adjectives,33,0,0.82,Fever (2); Doctor (1),core
+Cut,Verbs,32,0,0.44,Help (6); Cat (2),review_weak
+See,Verbs,32,0,0.62,Thank you (7); Monday (3),review_weak
+Help,Verbs,30,0,0.8,Write (5); Crocodile (1),core
+Plane,Vehicles,30,1,0.73,Hello (4); Drink (2),core
+Child,People,29,0,0.86,Thank you (1); Drink (1),core
+Purple,Colors,29,0,0.45,White (7); Man (2),review_weak
+Black,Colors,28,1,0.93,Purple (1); Today (1),core
+Green,Colors,28,0,0.79,Red (2); Younger bro (2),core
+January,Months,28,0,0.93,Run (1); Sell (1),core
+Mother,People,28,0,0.93,Green (1); Elder bro (1),core
+Cook,Verbs,27,0,1.0,,core
+Cry,Verbs,27,0,0.59,See (3); Fever (2),review_weak
+Look,Verbs,27,0,0.81,Deaf (2); Tell (2),core
+Again,Adverb,26,17,0.77,Write (3); Help (1),core
+Elder sister,People,26,4,1.0,,core
+Fight,Verbs,26,0,0.81,Run (2); Write (2),core
+Grand father,People,26,0,0.73,Red (2); Man (2),core
+My,Nouns,26,0,0.62,Good (4); Cough (3),review_weak
+Play,Verbs,26,0,0.92,Run (1); Camera (1),core
+Red,Colors,26,0,0.88,Clothing (1); White (1),core
+Run,Verbs,26,0,1.0,,core
+Sell,Verbs,26,0,0.62,Cook (4); Good (2),review_weak
+Sleep,Verbs,26,0,0.92,Crocodile (2),core
+Son,People,26,0,0.65,Man (6); He (2),review_weak
+Walk,Verbs,26,0,0.81,Hour (4); Squirrel (1),core
+Elder bro,People,25,1,0.96,Elder sister (1),core
+Time,Days,25,0,0.44,Hour (11); Squirrel (1),review_weak
+Elephant,Nouns,24,0,0.71,Hour (3); Squirrel (1),core
+Monday,Days,24,0,0.58,Thank you (5); See (4),review_weak
+Teach,Verbs,24,0,0.83,Cook (2); Hour (1),core
+Us,People,24,0,0.83,Grand father (2); Beautiful (1),core
+2. two,Numbers,23,0,0.65,1. one (3); Monday (1),review_weak
+He,Nouns,23,0,1.0,,core
+Squirrel,Nouns,23,0,0.91,Cat (2),core
+Younger bro,People,23,0,0.87,Green (1); Elder bro (1),core
+Cat,Nouns,22,0,0.64,Squirrel (2); Cook (2),review_weak
+Crocodile,Nouns,22,0,0.95,Meet (1),core
+Day,Days,22,0,0.82,Today (2); Money (1),core
+Location,Places,22,0,1.0,,core
+Pocket,Nouns,22,1,0.86,Walk (2); White (1),core
+Shop,Places,22,0,0.95,Road (1),core
+Want,Verbs,22,11,0.77,Thank you (3); Run (1),core
+Alright,Greetings,21,0,1.0,,core
+Boat,Vehicles,21,0,0.9,Hour (1); Location (1),core
+Fast,Adjectives,21,0,0.9,Thank you (1); You (1),core
+Fever,Nouns,21,0,0.9,You (1); Red (1),core
+Healthy,Adjectives,21,0,1.0,,core
+Paint,Nouns,21,0,0.9,January (1); Boat (1),core
+Skirt,Nouns,21,0,1.0,,core
+1. one,Numbers,20,0,0.55,2. two (4); Tell (1),review_weak
+Clothing,Nouns,20,0,0.95,Shirt (1),core
+Hat,Nouns,20,0,0.85,Man (1); Pocket (1),core
+Player,People,20,0,0.95,Shop (1),core
+Ring,Nouns,20,0,0.65,Wednesday (2); Cook (2),review_weak
+Road,Places,20,0,0.85,Shop (3),core
+Shirt,Nouns,20,0,0.95,Suit (1),core
+Technology,Nouns,20,0,0.75,I (2); Fight (1),core
+Wrong,Adjectives,20,12,0.65,Thank you (3); Yellow (1),review_weak
+Camera,Nouns,19,0,0.95,House (1),optional_add
+Cough,Verbs,19,0,0.74,My (3); Purple (2),excluded
+Deaf,Adjectives,19,0,0.79,Look (3); Drink (1),excluded
+Rich,Adjectives,19,1,0.53,Doctor (2); Thank you (2),excluded
+Suit,Nouns,19,0,0.95,Shirt (1),optional_add
+Tomorrow,Days,19,1,0.58,Today (3); You (2),excluded
+Wednesday,Days,19,0,0.79,Help (2); Ring (1),excluded
+Doctor,People,18,0,0.89,Thank you (2),optional_add
+Deep,Adjectives,17,0,0.82,Crocodile (1); Cook (1),excluded
+Telephone,Nouns,17,0,0.59,Yellow (1); Eat (1),excluded
+Book,Nouns,16,4,0.94,Meet (1),optional_add
+Ceiling fan,Nouns,16,0,0.94,Elder sister (1),optional_add
+Equal,Numbers,16,0,0.62,House (4); Play (1),excluded
+Yesterday,Days,16,0,0.81,Man (1); Son (1),excluded
+4. four,Numbers,15,0,0.6,Thank you (3); 2. two (2),excluded
+Give,Verbs,15,0,0.27,Money (2); Thank you (2),excluded
+Table,Nouns,15,0,0.8,Skirt (2); Alright (1),excluded

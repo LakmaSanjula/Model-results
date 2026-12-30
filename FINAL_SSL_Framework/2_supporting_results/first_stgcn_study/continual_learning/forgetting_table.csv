@@ -1,0 +1,2 @@
+round_id,promoted,n_replay_samples,train_seconds,val_acc_before,val_acc_after,val_f1_before,val_f1_after,test_acc_before,test_acc_after,test_f1_before,test_f1_after,forgetting_mean_per_class_drop
+1,True,251,41.73,0.6765676567656765,0.6897689768976898,0.625209098088611,0.6301088758329146,0.6886326194398682,0.700164744645799,0.657217026101121,0.6643811881065043,0.01805391578118851

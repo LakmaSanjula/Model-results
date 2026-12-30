@@ -1,0 +1,20 @@
+{
+  "frozen": true,
+  "split_used_for_selection": "val",
+  "target_risk": 0.05,
+  "method": "softmax",
+  "score_name": "max_softmax_confidence",
+  "higher_is_more_confident": true,
+  "threshold": 0.922656238079071,
+  "validation_coverage": 0.2607260726072607,
+  "validation_selective_risk": 0.012658227848101266,
+  "validation_risk_upper": 0.04834517037162315,
+  "risk_criterion": "risk_upper",
+  "risk_confidence": 0.9,
+  "meets_target": true,
+  "selection_note": "best_ece_among_methods_meeting_target_risk_within_0.05_of_max_coverage",
+  "checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed42_best.pt",
+  "temperature": 1.187583327293396,
+  "experiment": "stgcn_ssl400_seed42",
+  "do_not_retune_on_test": true
+}

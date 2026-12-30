@@ -1,0 +1,21 @@
+{
+  "best_epoch": 117,
+  "best_val_f1_macro": 0.6265006802196885,
+  "best_val_accuracy": 0.6600660066006601,
+  "best_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed43_best.pt",
+  "last_checkpoint": "/content/drive/MyDrive/SSL400/ssl400-research/checkpoints/stgcn_ssl400_seed43_last.pt",
+  "history_path": "/content/drive/MyDrive/SSL400/ssl400-research/results/stgcn_ssl400_seed43_history.json",
+  "plots": [
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_split_sizes.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_class_distribution.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_loss_curves.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_metric_curves.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_overfit_gap.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_lr_curve.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_confusion_top30.png",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_confusion_top30.npy",
+    "/content/drive/MyDrive/SSL400/ssl400-research/results/plots/stgcn_ssl400_seed43_per_class_f1.png"
+  ],
+  "device": "cuda",
+  "num_classes": 121
+}

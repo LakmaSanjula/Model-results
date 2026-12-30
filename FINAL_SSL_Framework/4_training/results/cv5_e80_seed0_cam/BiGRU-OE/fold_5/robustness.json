@@ -1,0 +1,322 @@
+[
+ {
+  "model": "BiGRU-OE",
+  "group": "clean",
+  "label": "clean",
+  "level": 0,
+  "accuracy": 0.9133064516129032,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.868299663066864,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "15\u00b0",
+  "level": 15,
+  "accuracy": 0.905241935483871,
+  "top5": 0.9758064516129032,
+  "mean_confidence": 0.8577735424041748,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.8709677419354839,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.7898778319358826,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.6995967741935484,
+  "top5": 0.8931451612903226,
+  "mean_confidence": 0.6143615245819092,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera yaw (\u00b0 turn left/right)",
+  "label": "60\u00b0",
+  "level": 60,
+  "accuracy": 0.41330645161290325,
+  "top5": 0.6451612903225806,
+  "mean_confidence": 0.3746050000190735,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "10\u00b0",
+  "level": 10,
+  "accuracy": 0.9112903225806451,
+  "top5": 0.9778225806451613,
+  "mean_confidence": 0.840968668460846,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "20\u00b0",
+  "level": 20,
+  "accuracy": 0.8346774193548387,
+  "top5": 0.9556451612903226,
+  "mean_confidence": 0.7610743045806885,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.6673387096774194,
+  "top5": 0.8326612903225806,
+  "mean_confidence": 0.5659840703010559,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Camera pitch (\u00b0 up/down)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.22580645161290322,
+  "top5": 0.4213709677419355,
+  "mean_confidence": 0.39690694212913513,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "10\u00b0",
+  "level": 10,
+  "accuracy": 0.907258064516129,
+  "top5": 0.969758064516129,
+  "mean_confidence": 0.8609538078308105,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "20\u00b0",
+  "level": 20,
+  "accuracy": 0.8870967741935484,
+  "top5": 0.967741935483871,
+  "mean_confidence": 0.8128384351730347,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "30\u00b0",
+  "level": 30,
+  "accuracy": 0.7661290322580645,
+  "top5": 0.9495967741935484,
+  "mean_confidence": 0.6761330366134644,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "In-plane rotation (\u00b0)",
+  "label": "45\u00b0",
+  "level": 45,
+  "accuracy": 0.3629032258064516,
+  "top5": 0.6693548387096774,
+  "mean_confidence": 0.35990408062934875,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Scale (camera distance)",
+  "label": "\u00d70.6",
+  "level": 0.6,
+  "accuracy": 0.9032258064516129,
+  "top5": 0.967741935483871,
+  "mean_confidence": 0.8639953136444092,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Scale (camera distance)",
+  "label": "\u00d70.8",
+  "level": 0.8,
+  "accuracy": 0.9153225806451613,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.866338312625885,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Scale (camera distance)",
+  "label": "\u00d71.2",
+  "level": 1.2,
+  "accuracy": 0.9173387096774194,
+  "top5": 0.9758064516129032,
+  "mean_confidence": 0.8689857125282288,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Scale (camera distance)",
+  "label": "\u00d71.4",
+  "level": 1.4,
+  "accuracy": 0.9133064516129032,
+  "top5": 0.9758064516129032,
+  "mean_confidence": 0.8683027625083923,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.005",
+  "level": 0.005,
+  "accuracy": 0.9092741935483871,
+  "top5": 0.9758064516129032,
+  "mean_confidence": 0.86223304271698,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.01",
+  "level": 0.01,
+  "accuracy": 0.8790322580645161,
+  "top5": 0.9778225806451613,
+  "mean_confidence": 0.8383104205131531,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.02",
+  "level": 0.02,
+  "accuracy": 0.8387096774193549,
+  "top5": 0.9455645161290323,
+  "mean_confidence": 0.7419323325157166,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Gaussian jitter (\u03c3, image units)",
+  "label": "0.04",
+  "level": 0.04,
+  "accuracy": 0.6592741935483871,
+  "top5": 0.842741935483871,
+  "mean_confidence": 0.5222936868667603,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Signing speed",
+  "label": "\u00d70.6",
+  "level": 0.6,
+  "accuracy": 0.8931451612903226,
+  "top5": 0.9798387096774194,
+  "mean_confidence": 0.8654431700706482,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Signing speed",
+  "label": "\u00d70.8",
+  "level": 0.8,
+  "accuracy": 0.907258064516129,
+  "top5": 0.9818548387096774,
+  "mean_confidence": 0.8808062672615051,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Signing speed",
+  "label": "\u00d71.25",
+  "level": 1.25,
+  "accuracy": 0.9173387096774194,
+  "top5": 0.9798387096774194,
+  "mean_confidence": 0.8636651635169983,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Signing speed",
+  "label": "\u00d71.5",
+  "level": 1.5,
+  "accuracy": 0.8911290322580645,
+  "top5": 0.9798387096774194,
+  "mean_confidence": 0.8400270938873291,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "20%",
+  "level": 0.2,
+  "accuracy": 0.9092741935483871,
+  "top5": 0.9818548387096774,
+  "mean_confidence": 0.8709379434585571,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "40%",
+  "level": 0.4,
+  "accuracy": 0.9173387096774194,
+  "top5": 0.9798387096774194,
+  "mean_confidence": 0.8581485152244568,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "60%",
+  "level": 0.6,
+  "accuracy": 0.8629032258064516,
+  "top5": 0.967741935483871,
+  "mean_confidence": 0.8128934502601624,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Missed hand detections (fraction of frames)",
+  "label": "100%",
+  "level": 1.0,
+  "accuracy": 0.25806451612903225,
+  "top5": 0.43548387096774194,
+  "mean_confidence": 0.5773066878318787,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Dropped frames (fraction)",
+  "label": "20%",
+  "level": 0.2,
+  "accuracy": 0.9032258064516129,
+  "top5": 0.9737903225806451,
+  "mean_confidence": 0.8600824475288391,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Dropped frames (fraction)",
+  "label": "40%",
+  "level": 0.4,
+  "accuracy": 0.8689516129032258,
+  "top5": 0.969758064516129,
+  "mean_confidence": 0.8225288391113281,
+  "n": 496
+ },
+ {
+  "model": "BiGRU-OE",
+  "group": "Dropped frames (fraction)",
+  "label": "60%",
+  "level": 0.6,
+  "accuracy": 0.7721774193548387,
+  "top5": 0.9375,
+  "mean_confidence": 0.7111843228340149,
+  "n": 496
+ }
+]

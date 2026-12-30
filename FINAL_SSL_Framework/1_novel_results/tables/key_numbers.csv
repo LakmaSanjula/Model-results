@@ -1,0 +1,99 @@
+section,quantity,value
+recognition (5-fold CV),BiGRU: Top-1 accuracy,0.894927536231884
+recognition (5-fold CV),BiGRU: Top-5 accuracy,0.9766505636070854
+recognition (5-fold CV),BiGRU: Macro F1,0.8905952028538696
+recognition (5-fold CV),BiGRU: ECE (15 bins),0.09895012705570354
+recognition (5-fold CV),BiGRU: AURC,0.016593693191575366
+recognition (5-fold CV),BiGRU-OE: Top-1 accuracy,0.9025764895330113
+recognition (5-fold CV),BiGRU-OE: Top-5 accuracy,0.9710144927536232
+recognition (5-fold CV),BiGRU-OE: Macro F1,0.8980528643171625
+recognition (5-fold CV),BiGRU-OE: ECE (15 bins),0.04718232051065964
+recognition (5-fold CV),BiGRU-OE: AURC,0.013960600869545925
+recognition (5-fold CV),ST-GCN: Top-1 accuracy,0.8413848631239935
+recognition (5-fold CV),ST-GCN: Top-5 accuracy,0.9690016103059581
+recognition (5-fold CV),ST-GCN: Macro F1,0.8379820240789189
+recognition (5-fold CV),ST-GCN: ECE (15 bins),0.17923805282875632
+recognition (5-fold CV),ST-GCN: AURC,0.03714839885739126
+unknown signs,BiGRU: chosen score,energy
+unknown signs,BiGRU: AUROC known vs unknown (test signs),0.8453001462170961
+unknown signs,BiGRU: unknown test signs passing the check,0.6233201581027668
+unknown signs,BiGRU-OE: chosen score,energy
+unknown signs,BiGRU-OE: AUROC known vs unknown (test signs),0.9190834234656954
+unknown signs,BiGRU-OE: unknown test signs passing the check,0.4434782608695652
+unknown signs,ST-GCN: chosen score,centre
+unknown signs,ST-GCN: AUROC known vs unknown (test signs),0.8321421035456652
+unknown signs,ST-GCN: unknown test signs passing the check,0.7387351778656126
+candidate sets,BiGRU-OE fixed top-5: coverage,0.9710144927536232
+candidate sets,BiGRU-OE fixed top-5: mean set size,5.0
+candidate sets,BiGRU-OE fixed top-5: worst-sign coverage,0.84375
+candidate sets,BiGRU-OE marginal: coverage,0.9814814814814815
+candidate sets,BiGRU-OE marginal: mean set size,3.61634460547504
+candidate sets,BiGRU-OE marginal: worst-sign coverage,0.875
+candidate sets,BiGRU-OE classwise: coverage,0.9979871175523349
+candidate sets,BiGRU-OE classwise: mean set size,79.42713365539453
+candidate sets,BiGRU-OE classwise: worst-sign coverage,0.9696969696969697
+candidate sets,BiGRU-OE clustered: coverage,0.9842995169082126
+candidate sets,BiGRU-OE clustered: mean set size,5.2898550724637685
+candidate sets,BiGRU-OE clustered: worst-sign coverage,0.8846153846153846
+routing policy,BiGRU · accept threshold only: known: auto-accepted,0.8752012882447665
+routing policy,BiGRU · accept threshold only: known: error among auto-accepted,0.042778288868445265
+routing policy,BiGRU · accept threshold only: unknown (test): auto-accepted as a wrong word,0.41620553359683793
+routing policy,"BiGRU · accept threshold only: error among auto-accepted, 20% unknown",0.14448875251802323
+routing policy,BiGRU · accept threshold only: known asked: true sign among chips,0.8612903225806452
+routing policy,BiGRU · accept threshold only: known asked: chips shown (mean),4.932258064516129
+routing policy,BiGRU · + unknown check: known: auto-accepted,0.8752012882447665
+routing policy,BiGRU · + unknown check: known: error among auto-accepted,0.04415823367065318
+routing policy,BiGRU · + unknown check: unknown (test): auto-accepted as a wrong word,0.4142292490118577
+routing policy,"BiGRU · + unknown check: error among auto-accepted, 20% unknown",0.14529083593831793
+routing policy,BiGRU · + unknown check: known asked: true sign among chips,0.8580645161290322
+routing policy,BiGRU · + unknown check: known asked: chips shown (mean),4.938709677419355
+routing policy,BiGRU · + unknown check + ST-GCN veto: known: auto-accepted,0.8007246376811594
+routing policy,BiGRU · + unknown check + ST-GCN veto: known: error among auto-accepted,0.02212166918049271
+routing policy,BiGRU · + unknown check + ST-GCN veto: unknown (test): auto-accepted as a wrong word,0.2391304347826087
+routing policy,"BiGRU · + unknown check + ST-GCN veto: error among auto-accepted, 20% unknown",0.09005847953216374
+routing policy,BiGRU · + unknown check + ST-GCN veto: known asked: true sign among chips,0.8767676767676768
+routing policy,BiGRU · + unknown check + ST-GCN veto: known asked: chips shown (mean),4.387878787878788
+routing policy,ST-GCN · + unknown check: known: auto-accepted,0.6847826086956522
+routing policy,ST-GCN · + unknown check: known: error among auto-accepted,0.04409171075837742
+routing policy,ST-GCN · + unknown check: unknown (test): auto-accepted as a wrong word,0.2482213438735178
+routing policy,"ST-GCN · + unknown check: error among auto-accepted, 20% unknown",0.12351886154479434
+routing policy,ST-GCN · + unknown check: known asked: true sign among chips,0.9054916985951469
+routing policy,ST-GCN · + unknown check: known asked: chips shown (mean),4.582375478927203
+routing policy,BiGRU-OE · accept threshold only: known: auto-accepted,0.8844605475040258
+routing policy,BiGRU-OE · accept threshold only: known: error among auto-accepted,0.04369594902139281
+routing policy,BiGRU-OE · accept threshold only: unknown (test): auto-accepted as a wrong word,0.25691699604743085
+routing policy,"BiGRU-OE · accept threshold only: error among auto-accepted, 20% unknown",0.10844070673559138
+routing policy,BiGRU-OE · accept threshold only: known asked: true sign among chips,0.7979094076655052
+routing policy,BiGRU-OE · accept threshold only: known asked: chips shown (mean),4.843205574912892
+routing policy,BiGRU-OE · + unknown check: known: auto-accepted,0.8844605475040258
+routing policy,BiGRU-OE · + unknown check: known: error among auto-accepted,0.04369594902139281
+routing policy,BiGRU-OE · + unknown check: unknown (test): auto-accepted as a wrong word,0.25612648221343876
+routing policy,"BiGRU-OE · + unknown check: error among auto-accepted, 20% unknown",0.10825494084872243
+routing policy,BiGRU-OE · + unknown check: known asked: true sign among chips,0.7979094076655052
+routing policy,BiGRU-OE · + unknown check: known asked: chips shown (mean),4.843205574912892
+routing policy,BiGRU-OE · + unknown check + ST-GCN veto (proposed): known: auto-accepted,0.7987117552334944
+routing policy,BiGRU-OE · + unknown check + ST-GCN veto (proposed): known: error among auto-accepted,0.023185483870967742
+routing policy,BiGRU-OE · + unknown check + ST-GCN veto (proposed): unknown (test): auto-accepted as a wrong word,0.13873517786561265
+routing policy,"BiGRU-OE · + unknown check + ST-GCN veto (proposed): error among auto-accepted, 20% unknown",0.06383800945910933
+routing policy,BiGRU-OE · + unknown check + ST-GCN veto (proposed): known asked: true sign among chips,0.862
+routing policy,BiGRU-OE · + unknown check + ST-GCN veto (proposed): known asked: chips shown (mean),4.022
+HITL,"A: known top-1, round 0 -> last",0.822 -> 0.854
+HITL,"A: unknown auto-accepted, round 0 -> last",0.150 -> 0.219
+HITL,"A: error among auto-accepted, 20% unknown, round 0 -> last",0.076 -> 0.097
+HITL,A: user questions in total,266.3333333333333
+HITL,"B: known top-1, round 0 -> last",0.859 -> 0.859
+HITL,"B: unknown auto-accepted, round 0 -> last",0.115 -> 0.115
+HITL,"B: error among auto-accepted, 20% unknown, round 0 -> last",0.065 -> 0.065
+HITL,B: user questions in total,249.0
+HITL,"C: known top-1, round 0 -> last",0.859 -> 0.896
+HITL,"C: unknown auto-accepted, round 0 -> last",0.115 -> 0.201
+HITL,"C: error among auto-accepted, 20% unknown, round 0 -> last",0.065 -> 0.085
+HITL,C: user questions in total,218.33333333333334
+HITL,"D: known top-1, round 0 -> last",0.859 -> 0.890
+HITL,"D: unknown auto-accepted, round 0 -> last",0.115 -> 0.146
+HITL,"D: error among auto-accepted, 20% unknown, round 0 -> last",0.065 -> 0.076
+HITL,D: user questions in total,240.33333333333334
+HITL,"E: known top-1, round 0 -> last",0.859 -> 0.876
+HITL,"E: unknown auto-accepted, round 0 -> last",0.115 -> 0.119
+HITL,"E: error among auto-accepted, 20% unknown, round 0 -> last",0.065 -> 0.063
+HITL,E: user questions in total,240.33333333333334
